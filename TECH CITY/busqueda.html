@@ -293,7 +293,7 @@
     <!-- SCRIPT PRINCIPAL: Carga index.html (con fallback al catálogo completo) y renderiza tarjetas horizontales -->
     <script>
 document.addEventListener('DOMContentLoaded', () => {
-  const CATALOGO_GLOBAL = [{"nombre": "Rapoo 9050s", "precio": "$45.00", "img": "cards\\rapoo 9050s.webp", "link": "producto\\rapoo-9050s\\index.html", "categoria": "Mouse"}, {"nombre": "8BitDo Panther Retro 87 X Mecha Break", "precio": "$130.00", "img": "cards/8bitdo mecha breaks.webp", "link": "producto/8bitdo mecha break kb/index.html", "categoria": "Teclado"}, {"nombre": "GameSir G7 PRO X AIMLABS", "precio": "$130.00", "img": "cards/g7 pro aimlabs xbox.webp", "link": "producto/gamesir g7 pro aimlabs xbx/index.html", "categoria": "Mando"}, {"nombre": "AULA SC620", "precio": "$42.00", "img": "cards/aula sc620 white.webp", "link": "producto/aula sc620/black.html", "categoria": "Mouse"}, {"nombre": "ATK A9 DRAGONFLY", "precio": "$45.00", "img": "cards/atk dragonfly a9.webp", "link": "producto/atk a9 dragonfly/index.html", "categoria": "Mouse"}, {"nombre": "GameSir X5 LITE X ZZZ", "precio": "$59.99", "img": "cards/x5 lite zzz.webp", "link": "producto/gamesir x5 lite zzz/index old.html", "categoria": "Mando"}, {"nombre": "AOC GK 210 BT", "precio": "$40.00", "img": "cards/aoc gk210 bt.webp", "link": "producto/aoc gk 210/index.html", "categoria": "Teclado"}, {"nombre": "AJAZZ NJ08", "precio": "$35.00", "img": "cards/ajazz nj08 black.webp", "link": "producto/ajjaz nj08/black.html", "categoria": "Teclado"}, {"nombre": "ATK N9 PRO", "precio": "$70.00", "img": "cards/atk n9 pro.webp", "link": "producto/atk n9 pro/index.html", "categoria": "Mouse"}, {"nombre": "GameSir G7 HE Blue", "precio": "$65.00", "img": "cards/g7 blue.webp", "link": "producto/gamesir g7 blue/index.html", "categoria": "Mando"}, {"nombre": "Scuf NOMAD", "precio": "$60.00", "img": "cards/scuf nomad.webp", "link": "producto/scuf nomad/index.html", "categoria": "Mando"}, {"nombre": "8BitDo Pro N64 BT", "precio": "$70.00", "img": "cards/8bitdo 64.webp", "link": "producto/8bitdo 64/index.html", "categoria": "Mando"}, {"nombre": "Easy SMX X05 PRO", "precio": "$50.00", "img": "cards/easy smx x05 pro white.webp", "link": "producto/easy smx x05 pro white/index.html", "categoria": "Mando"}, {"nombre": "Easy SMX X05 PRO", "precio": "$50.00", "img": "cards/easy smx xo05 pro black.webp", "link": "producto/easy smx x05 pro/index.html", "categoria": "Mando"}, {"nombre": "Easy SMX X05 PRO", "precio": "$50.00", "img": "cards/easy smx x05 pro morado.webp", "link": "producto/easy smx x05 pro morado/index.html", "categoria": "Mando"}, {"nombre": "Logitech G335", "precio": "$60.00", "img": "cards/logitech g335.webp", "link": "producto/logitech g335/index.html", "categoria": "Auriculares"}, {"nombre": "GameSir Tegenaria Lite", "precio": "$31.99", "img": "cards/gamesir tegenaria w.webp", "link": "producto/gamesir tegenaria/index.html", "categoria": "Mouse"}, {"nombre": "Logitech G502 HERO", "precio": "$60.00", "img": "cards/g502 hero.webp", "link": "producto/logitech g502 hero/index.html", "categoria": "Mouse"}, {"nombre": "Ajazz AJ139 PRO", "precio": "$36.00", "img": "cards/ajazz aj139 pro.webp", "link": "producto/ajazz aj139 pro/index.html", "categoria": "Mouse"}, {"nombre": "Machenike M7 PRO", "precio": "$36.00", "img": "cards/machenike m7 pro.webp", "link": "producto/machenike m7 pro/index.html", "categoria": "Mouse"}, {"nombre": "ATK X VXE Dragonfly R1 S", "precio": "$35.99", "img": "cards/atk vx3.webp", "link": "producto/atk vxe/index.html", "categoria": "Mouse"}, {"nombre": "Razer DeathAdder Essential", "precio": "$29.99", "img": "cards/razer deathadder essential.webp", "link": "producto/razer deathadder essential/index.html", "categoria": "Mouse"}, {"nombre": "Logitech G PRO X", "precio": "$99.99", "img": "cards/logitech g pro x wired tkl.webp", "link": "producto/logitech g pro x tkl/index.html", "categoria": "Teclado"}, {"nombre": "AOC GK330", "precio": "$65.00", "img": "cards/aoc gk330.webp", "link": "producto/aoc kb/index.html", "categoria": "Teclado"}, {"nombre": "Red Dragon Fizz", "precio": "$59.99", "img": "cards/red dragon k617.webp", "link": "producto/red dragon k617/index.html", "categoria": "Teclado"}, {"nombre": "Red Dragon Fizz", "precio": "$59.99", "img": "cards/red dragon k617 pink.webp", "link": "producto/red dragon k617 pink/index.html", "categoria": "Teclado"}, {"nombre": "Newmen GM326", "precio": "$50.00", "img": "cards/newmen 2.webp", "link": "producto/newmen tkl/index.html", "categoria": "Teclado"}, {"nombre": "Newmen GM611", "precio": "$40.00", "img": "cards/newmen.webp", "link": "producto/newmen 60/index.html", "categoria": "Teclado"}, {"nombre": "ATK A9 PRO", "precio": "$70.00", "img": "cards/atk n9 pro.webp", "link": "producto/atk n9 pro/index.html", "categoria": "Mouse"}, {"nombre": "AOC Captain 300", "precio": "$55.00", "img": "cards/aoc captain 300.webp", "link": "producto/aoc captain 300/index.html", "categoria": "Auriculares"}, {"nombre": "AOC CM 7009", "precio": "$35.00", "img": "cards/aoc auriculares.webp", "link": "producto/aoc 7009/index.html", "categoria": "Auriculares"}, {"nombre": "Rcege Alfombrilla Gamer XL", "precio": "$24.99", "img": "cards/mousepad recgee blanco.webp", "link": "producto/Rcege XL/index.html", "categoria": "Accesorios"}, {"nombre": "Rcege Alfombrilla Gamer XL", "precio": "$24.99", "img": "cards/mousepad recgee negro.webp", "link": "producto/Rcege XL black/index.html", "categoria": "Accesorios"}, {"nombre": "Maono Wave T1", "precio": "$56.00", "img": "cards/maono wave t1.webp", "link": "producto/maono wave t1/index.html", "categoria": "Accesorios"}, {"nombre": "Asus Rog Sheath", "precio": "$49.99", "img": "cards/asus rog shee.webp", "link": "producto/asus rog sheath/index.html", "categoria": "Accesorios"}, {"nombre": "8bitDo Pro 3", "precio": "$90.00", "img": "cards/8bitdo pro 3.webp", "link": "producto/8bitdo pro 3 bt/index.html", "categoria": "Mando"}, {"nombre": "Logitech G Pro X SE", "precio": "$110.00", "img": "cards/g pro x.webp", "link": "producto/logitech g pro x/index.html", "categoria": "Auriculares"}, {"nombre": "Razer Basilisk V3", "precio": "$65.00", "img": "cards/razer basilisk v3.webp", "link": "producto/razer basilisk v3/index.html", "categoria": "Mouse"}, {"nombre": "GameSir Galileo G8", "precio": "$120.00", "img": "cards/galileo g8.webp", "link": "producto/gamesir galileo g8/index.html", "categoria": "Mando"}, {"nombre": "GameSir X5 LITE", "precio": "$49.99", "img": "cards/x5 lite.webp", "link": "producto/gamesir x5 lite/index.html", "categoria": "Mando"}, {"nombre": "Gamesir Nova v2", "precio": "$50.00", "img": "cards/gamesir nova 2 w.webp", "link": "producto/gamesir nova lite 2/index.html", "categoria": "Mando"}, {"nombre": "Logitech G PRO X Superlight", "precio": "$90.00", "img": "cards/logitech g pro superlight magenta.webp", "link": "producto/g pro x superlight pink/index.html", "categoria": "Mouse"}, {"nombre": "Red Dragon K582 RGB", "precio": "$55.00", "img": "cards/k582.webp", "link": "producto/red dragon k582 rgb/index.html", "categoria": "Teclado"}, {"nombre": "Logitech G435 Lightspeed", "precio": "$70.00", "img": "cards/logitech g435.webp", "link": "producto/logitech g435/index.html", "categoria": "Auriculares"}, {"nombre": "Razer Black Shark V2 PRO", "precio": "$90.00", "img": "cards/razer blackshark v2 pro.webp", "link": "producto/razer black shark v2 pro/index.html", "categoria": "Auriculares"}, {"nombre": "Weseary WG1", "precio": "$36.00", "img": "cards/weseary.webp", "link": "producto/weseary hphones/index.html", "categoria": "Auriculares"}, {"nombre": "Red Dragon Shiva 98", "precio": "$46.00", "img": "cards/red dragon shiva.webp", "link": "producto/red dragon shiva 98/index.html", "categoria": "Teclado"}, {"nombre": "Red Dragon M612 Predator", "precio": "$25.00", "img": "cards/red dragon m612 predator.webp", "link": "producto/red dragon m612/index.html", "categoria": "Mouse"}, {"nombre": "HyperX Cloud Stinger 2", "precio": "$49.00", "img": "cards/hyperx cloud stinger 2.webp", "link": "producto/hyperx cloud stinger 2/index.html", "categoria": "Auriculares"}, {"nombre": "Asus TUF Gaming M3 gen II", "precio": "$50.00", "img": "cards/asus tuf m3.webp", "link": "producto/asus tuf m3 gen 2/index.html", "categoria": "Mouse"}, {"nombre": "Steel Series APEX 3 TKL", "precio": "$50.00", "img": "cards/steelseries tkl.webp", "link": "producto/steel series apex 3 tkl/index.html", "categoria": "Teclado"}, {"nombre": "Attack shark x11", "precio": "$45.00", "img": "cards/attackshark x11.webp", "link": "producto/attackshark x11/index.html", "categoria": "Mouse"}, {"nombre": "GameSir Nova Lite", "precio": "$35.00", "img": "cards/nova lite 1.webp", "link": "producto/gamesir nova lite 1/index.html", "categoria": "Mando"}, {"nombre": "EVGA X12", "precio": "$30.00", "img": "cards/evga x12.webp", "link": "producto/evga x12/index.html", "categoria": "Mouse"}, {"nombre": "Easy SMX D10 Black", "precio": "$75.00", "img": "cards/easy smx.webp", "link": "producto/easy smx d10/index.html", "categoria": "Mando"}, {"nombre": "GameSir G7 PRO", "precio": "$130.00", "img": "cards/gamesir g7 pro.webp", "link": "producto/gamesir g7 pro/index.html", "categoria": "Mando"}, {"nombre": "Ram DDR4 Corsair Vengeance LPX 2x16", "precio": "$99.00", "img": "cards/ram corsair lpx.webp", "link": "producto/ram ddr4 corsair lpx/2x16.html", "categoria": "Componentes"}, {"nombre": "GameSir Cyclone 2", "precio": "$80.00", "img": "cards/gamesir cyclone 2.webp", "link": "producto/gamesir cyclone 2/index.html", "categoria": "Mandos Pro"}, {"nombre": "Logitech G502 X", "precio": "$99.00", "img": "cards/g502x.webp", "link": "producto/logitech g502 X/index.html", "categoria": "Mouse Gamer"}, {"nombre": "Logitech G PRO X Superlight", "precio": "$90.00", "img": "cards/logitech g pro superlight.webp", "link": "producto/logitech g pro x superlight/index.html", "categoria": "Mouse Gamer"}, {"nombre": "AULA S99", "precio": "$50.00", "img": "cards/aula s99.webp", "link": "producto/aula s99/index.html", "categoria": "Teclado Gamer"}, {"nombre": "Magegee MKbox Hall Effect", "precio": "$50.00", "img": "cards/magegee 60 he mkbox.webp", "link": "producto/mage gee 65/index.html", "categoria": "Teclado Gamer"}, {"nombre": "Fantech Maxfit 61", "precio": "$40.00", "img": "cards/fantech maxfit 61.webp", "link": "producto/fantech maxfit 61/index.html", "categoria": "Teclado Gamer"}, {"nombre": "Razer Black Shark V2X", "precio": "Conectividad Multiplataformas", "img": "cards/razer blackshark v2x.webp", "link": "producto/razer black shark v2x/index.html", "categoria": "Audífonos Gamers"}, {"nombre": "Ram DDR4 Corsair Vengeance LPX 2x8 GB", "precio": "$50.00", "img": "cards/ram corsair lpx.webp", "link": "producto/ram ddr4 corsair lpx 2x8/index.html", "categoria": "Componentes"}, {"nombre": "Ram DDR4 Corsair Vengeance RGB 2x8 GB", "precio": "$60.00", "img": "cards/comp gris 2.webp", "link": "producto/ram ddr4 corsair rgb 2x8/index.html", "categoria": "Componentes"}];
+  const CATALOGO_GLOBAL = [{"nombre": "Rapoo 9050s", "precio": "$45.00", "img": "cards/rapoo 9050s.webp", "link": "producto/rapoo-9050s\\index.html", "categoria": "Mouse"}, {"nombre": "8BitDo Panther Retro 87 X Mecha Break", "precio": "$130.00", "img": "cards/8bitdo mecha breaks.webp", "link": "producto/8bitdo mecha break kb/index.html", "categoria": "Teclado"}, {"nombre": "GameSir G7 PRO X AIMLABS", "precio": "$130.00", "img": "cards/g7 pro aimlabs xbox.webp", "link": "producto/gamesir g7 pro aimlabs xbx/index.html", "categoria": "Mando"}, {"nombre": "AULA SC620", "precio": "$42.00", "img": "cards/aula sc620 white.webp", "link": "producto/aula sc620/black.html", "categoria": "Mouse"}, {"nombre": "ATK A9 DRAGONFLY", "precio": "$45.00", "img": "cards/atk dragonfly a9.webp", "link": "producto/atk a9 dragonfly/index.html", "categoria": "Mouse"}, {"nombre": "GameSir X5 LITE X ZZZ", "precio": "$59.99", "img": "cards/x5 lite zzz.webp", "link": "producto/gamesir x5 lite zzz/index old.html", "categoria": "Mando"}, {"nombre": "AOC GK 210 BT", "precio": "$40.00", "img": "cards/aoc gk210 bt.webp", "link": "producto/aoc gk 210/index.html", "categoria": "Teclado"}, {"nombre": "AJAZZ NJ08", "precio": "$35.00", "img": "cards/ajazz nj08 black.webp", "link": "producto/ajjaz nj08/black.html", "categoria": "Teclado"}, {"nombre": "ATK N9 PRO", "precio": "$70.00", "img": "cards/atk n9 pro.webp", "link": "producto/atk n9 pro/index.html", "categoria": "Mouse"}, {"nombre": "GameSir G7 HE Blue", "precio": "$65.00", "img": "cards/g7 blue.webp", "link": "producto/gamesir g7 blue/index.html", "categoria": "Mando"}, {"nombre": "Scuf NOMAD", "precio": "$60.00", "img": "cards/scuf nomad.webp", "link": "producto/scuf nomad/index.html", "categoria": "Mando"}, {"nombre": "8BitDo Pro N64 BT", "precio": "$70.00", "img": "cards/8bitdo 64.webp", "link": "producto/8bitdo 64/index.html", "categoria": "Mando"}, {"nombre": "Easy SMX X05 PRO", "precio": "$50.00", "img": "cards/easy smx x05 pro white.webp", "link": "producto/easy smx x05 pro white/index.html", "categoria": "Mando"}, {"nombre": "Easy SMX X05 PRO", "precio": "$50.00", "img": "cards/easy smx xo05 pro black.webp", "link": "producto/easy smx x05 pro/index.html", "categoria": "Mando"}, {"nombre": "Easy SMX X05 PRO", "precio": "$50.00", "img": "cards/easy smx x05 pro morado.webp", "link": "producto/easy smx x05 pro morado/index.html", "categoria": "Mando"}, {"nombre": "Logitech G335", "precio": "$60.00", "img": "cards/logitech g335.webp", "link": "producto/logitech g335/index.html", "categoria": "Auriculares"}, {"nombre": "GameSir Tegenaria Lite", "precio": "$31.99", "img": "cards/gamesir tegenaria w.webp", "link": "producto/gamesir tegenaria/index.html", "categoria": "Mouse"}, {"nombre": "Logitech G502 HERO", "precio": "$60.00", "img": "cards/g502 hero.webp", "link": "producto/logitech g502 hero/index.html", "categoria": "Mouse"}, {"nombre": "Ajazz AJ139 PRO", "precio": "$36.00", "img": "cards/ajazz aj139 pro.webp", "link": "producto/ajazz aj139 pro/index.html", "categoria": "Mouse"}, {"nombre": "Machenike M7 PRO", "precio": "$36.00", "img": "cards/machenike m7 pro.webp", "link": "producto/machenike m7 pro/index.html", "categoria": "Mouse"}, {"nombre": "ATK X VXE Dragonfly R1 S", "precio": "$35.99", "img": "cards/atk vx3.webp", "link": "producto/atk vxe/index.html", "categoria": "Mouse"}, {"nombre": "Razer DeathAdder Essential", "precio": "$29.99", "img": "cards/razer deathadder essential.webp", "link": "producto/razer deathadder essential/index.html", "categoria": "Mouse"}, {"nombre": "Logitech G PRO X", "precio": "$99.99", "img": "cards/logitech g pro x wired tkl.webp", "link": "producto/logitech g pro x tkl/index.html", "categoria": "Teclado"}, {"nombre": "AOC GK330", "precio": "$65.00", "img": "cards/aoc gk330.webp", "link": "producto/aoc kb/index.html", "categoria": "Teclado"}, {"nombre": "Red Dragon Fizz", "precio": "$59.99", "img": "cards/red dragon k617.webp", "link": "producto/red dragon k617/index.html", "categoria": "Teclado"}, {"nombre": "Red Dragon Fizz", "precio": "$59.99", "img": "cards/red dragon k617 pink.webp", "link": "producto/red dragon k617 pink/index.html", "categoria": "Teclado"}, {"nombre": "Newmen GM326", "precio": "$50.00", "img": "cards/newmen 2.webp", "link": "producto/newmen tkl/index.html", "categoria": "Teclado"}, {"nombre": "Newmen GM611", "precio": "$40.00", "img": "cards/newmen.webp", "link": "producto/newmen 60/index.html", "categoria": "Teclado"}, {"nombre": "ATK A9 PRO", "precio": "$70.00", "img": "cards/atk n9 pro.webp", "link": "producto/atk n9 pro/index.html", "categoria": "Mouse"}, {"nombre": "AOC Captain 300", "precio": "$55.00", "img": "cards/aoc captain 300.webp", "link": "producto/aoc captain 300/index.html", "categoria": "Auriculares"}, {"nombre": "AOC CM 7009", "precio": "$35.00", "img": "cards/aoc auriculares.webp", "link": "producto/aoc 7009/index.html", "categoria": "Auriculares"}, {"nombre": "Rcege Alfombrilla Gamer XL", "precio": "$24.99", "img": "cards/mousepad recgee blanco.webp", "link": "producto/Rcege XL/index.html", "categoria": "Accesorios"}, {"nombre": "Rcege Alfombrilla Gamer XL", "precio": "$24.99", "img": "cards/mousepad recgee negro.webp", "link": "producto/Rcege XL black/index.html", "categoria": "Accesorios"}, {"nombre": "Maono Wave T1", "precio": "$56.00", "img": "cards/maono wave t1.webp", "link": "producto/maono wave t1/index.html", "categoria": "Accesorios"}, {"nombre": "Asus Rog Sheath", "precio": "$49.99", "img": "cards/asus rog shee.webp", "link": "producto/asus rog sheath/index.html", "categoria": "Accesorios"}, {"nombre": "8bitDo Pro 3", "precio": "$90.00", "img": "cards/8bitdo pro 3.webp", "link": "producto/8bitdo pro 3 bt/index.html", "categoria": "Mando"}, {"nombre": "Logitech G Pro X SE", "precio": "$110.00", "img": "cards/g pro x.webp", "link": "producto/logitech g pro x/index.html", "categoria": "Auriculares"}, {"nombre": "Razer Basilisk V3", "precio": "$65.00", "img": "cards/razer basilisk v3.webp", "link": "producto/razer basilisk v3/index.html", "categoria": "Mouse"}, {"nombre": "GameSir Galileo G8", "precio": "$120.00", "img": "cards/galileo g8.webp", "link": "producto/gamesir galileo g8/index.html", "categoria": "Mando"}, {"nombre": "GameSir X5 LITE", "precio": "$49.99", "img": "cards/x5 lite.webp", "link": "producto/gamesir x5 lite/index.html", "categoria": "Mando"}, {"nombre": "Gamesir Nova v2", "precio": "$50.00", "img": "cards/gamesir nova 2 w.webp", "link": "producto/gamesir nova lite 2/index.html", "categoria": "Mando"}, {"nombre": "Logitech G PRO X Superlight", "precio": "$90.00", "img": "cards/logitech g pro superlight magenta.webp", "link": "producto/g pro x superlight pink/index.html", "categoria": "Mouse"}, {"nombre": "Red Dragon K582 RGB", "precio": "$55.00", "img": "cards/k582.webp", "link": "producto/red dragon k582 rgb/index.html", "categoria": "Teclado"}, {"nombre": "Logitech G435 Lightspeed", "precio": "$70.00", "img": "cards/logitech g435.webp", "link": "producto/logitech g435/index.html", "categoria": "Auriculares"}, {"nombre": "Razer Black Shark V2 PRO", "precio": "$90.00", "img": "cards/razer blackshark v2 pro.webp", "link": "producto/razer black shark v2 pro/index.html", "categoria": "Auriculares"}, {"nombre": "Weseary WG1", "precio": "$36.00", "img": "cards/weseary.webp", "link": "producto/weseary hphones/index.html", "categoria": "Auriculares"}, {"nombre": "Red Dragon Shiva 98", "precio": "$46.00", "img": "cards/red dragon shiva.webp", "link": "producto/red dragon shiva 98/index.html", "categoria": "Teclado"}, {"nombre": "Red Dragon M612 Predator", "precio": "$25.00", "img": "cards/red dragon m612 predator.webp", "link": "producto/red dragon m612/index.html", "categoria": "Mouse"}, {"nombre": "HyperX Cloud Stinger 2", "precio": "$49.00", "img": "cards/hyperx cloud stinger 2.webp", "link": "producto/hyperx cloud stinger 2/index.html", "categoria": "Auriculares"}, {"nombre": "Asus TUF Gaming M3 gen II", "precio": "$50.00", "img": "cards/asus tuf m3.webp", "link": "producto/asus tuf m3 gen 2/index.html", "categoria": "Mouse"}, {"nombre": "Steel Series APEX 3 TKL", "precio": "$50.00", "img": "cards/steelseries tkl.webp", "link": "producto/steel series apex 3 tkl/index.html", "categoria": "Teclado"}, {"nombre": "Attack shark x11", "precio": "$45.00", "img": "cards/attackshark x11.webp", "link": "producto/attackshark x11/index.html", "categoria": "Mouse"}, {"nombre": "GameSir Nova Lite", "precio": "$35.00", "img": "cards/nova lite 1.webp", "link": "producto/gamesir nova lite 1/index.html", "categoria": "Mando"}, {"nombre": "EVGA X12", "precio": "$30.00", "img": "cards/evga x12.webp", "link": "producto/evga x12/index.html", "categoria": "Mouse"}, {"nombre": "Easy SMX D10 Black", "precio": "$75.00", "img": "cards/easy smx.webp", "link": "producto/easy smx d10/index.html", "categoria": "Mando"}, {"nombre": "GameSir G7 PRO", "precio": "$130.00", "img": "cards/gamesir g7 pro.webp", "link": "producto/gamesir g7 pro/index.html", "categoria": "Mando"}, {"nombre": "Ram DDR4 Corsair Vengeance LPX 2x16", "precio": "$99.00", "img": "cards/ram corsair lpx.webp", "link": "producto/ram ddr4 corsair lpx/2x16.html", "categoria": "Componentes"}, {"nombre": "GameSir Cyclone 2", "precio": "$80.00", "img": "cards/gamesir cyclone 2.webp", "link": "producto/gamesir cyclone 2/index.html", "categoria": "Mandos Pro"}, {"nombre": "Logitech G502 X", "precio": "$99.00", "img": "cards/g502x.webp", "link": "producto/logitech g502 X/index.html", "categoria": "Mouse Gamer"}, {"nombre": "Logitech G PRO X Superlight", "precio": "$90.00", "img": "cards/logitech g pro superlight.webp", "link": "producto/logitech g pro x superlight/index.html", "categoria": "Mouse Gamer"}, {"nombre": "AULA S99", "precio": "$50.00", "img": "cards/aula s99.webp", "link": "producto/aula s99/index.html", "categoria": "Teclado Gamer"}, {"nombre": "Magegee MKbox Hall Effect", "precio": "$50.00", "img": "cards/magegee 60 he mkbox.webp", "link": "producto/mage gee 65/index.html", "categoria": "Teclado Gamer"}, {"nombre": "Fantech Maxfit 61", "precio": "$40.00", "img": "cards/fantech maxfit 61.webp", "link": "producto/fantech maxfit 61/index.html", "categoria": "Teclado Gamer"}, {"nombre": "Razer Black Shark V2X", "precio": "Conectividad Multiplataformas", "img": "cards/razer blackshark v2x.webp", "link": "producto/razer black shark v2x/index.html", "categoria": "Audífonos Gamers"}, {"nombre": "Ram DDR4 Corsair Vengeance LPX 2x8 GB", "precio": "$50.00", "img": "cards/ram corsair lpx.webp", "link": "producto/ram ddr4 corsair lpx 2x8/index.html", "categoria": "Componentes"}, {"nombre": "Ram DDR4 Corsair Vengeance RGB 2x8 GB", "precio": "$60.00", "img": "cards/comp gris 2.webp", "link": "producto/ram ddr4 corsair rgb 2x8/index.html", "categoria": "Componentes"}];
 
   // Sinónimos, variantes fonéticas y errores comunes de escritura por categoría/término
   const REGLAS_ALIAS = [
@@ -513,228 +513,67 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
-    <!-- SCRIPT: Redirigir el buscador a busqueda.html al pulsar Enter -->
+    <!-- SCRIPT: Leer ?q= y renderizar resultados horizontales en busqueda.html -->
     <script>
-document.addEventListener('DOMContentLoaded', () => {
-  const CATALOGO_GLOBAL = [{"nombre": "Rapoo 9050s", "precio": "$45.00", "img": "cards\\rapoo 9050s.webp", "link": "producto\\rapoo-9050s\\index.html", "categoria": "Mouse"}, {"nombre": "8BitDo Panther Retro 87 X Mecha Break", "precio": "$130.00", "img": "cards/8bitdo mecha breaks.webp", "link": "producto/8bitdo mecha break kb/index.html", "categoria": "Teclado"}, {"nombre": "GameSir G7 PRO X AIMLABS", "precio": "$130.00", "img": "cards/g7 pro aimlabs xbox.webp", "link": "producto/gamesir g7 pro aimlabs xbx/index.html", "categoria": "Mando"}, {"nombre": "AULA SC620", "precio": "$42.00", "img": "cards/aula sc620 white.webp", "link": "producto/aula sc620/black.html", "categoria": "Mouse"}, {"nombre": "ATK A9 DRAGONFLY", "precio": "$45.00", "img": "cards/atk dragonfly a9.webp", "link": "producto/atk a9 dragonfly/index.html", "categoria": "Mouse"}, {"nombre": "GameSir X5 LITE X ZZZ", "precio": "$59.99", "img": "cards/x5 lite zzz.webp", "link": "producto/gamesir x5 lite zzz/index old.html", "categoria": "Mando"}, {"nombre": "AOC GK 210 BT", "precio": "$40.00", "img": "cards/aoc gk210 bt.webp", "link": "producto/aoc gk 210/index.html", "categoria": "Teclado"}, {"nombre": "AJAZZ NJ08", "precio": "$35.00", "img": "cards/ajazz nj08 black.webp", "link": "producto/ajjaz nj08/black.html", "categoria": "Teclado"}, {"nombre": "ATK N9 PRO", "precio": "$70.00", "img": "cards/atk n9 pro.webp", "link": "producto/atk n9 pro/index.html", "categoria": "Mouse"}, {"nombre": "GameSir G7 HE Blue", "precio": "$65.00", "img": "cards/g7 blue.webp", "link": "producto/gamesir g7 blue/index.html", "categoria": "Mando"}, {"nombre": "Scuf NOMAD", "precio": "$60.00", "img": "cards/scuf nomad.webp", "link": "producto/scuf nomad/index.html", "categoria": "Mando"}, {"nombre": "8BitDo Pro N64 BT", "precio": "$70.00", "img": "cards/8bitdo 64.webp", "link": "producto/8bitdo 64/index.html", "categoria": "Mando"}, {"nombre": "Easy SMX X05 PRO", "precio": "$50.00", "img": "cards/easy smx x05 pro white.webp", "link": "producto/easy smx x05 pro white/index.html", "categoria": "Mando"}, {"nombre": "Easy SMX X05 PRO", "precio": "$50.00", "img": "cards/easy smx xo05 pro black.webp", "link": "producto/easy smx x05 pro/index.html", "categoria": "Mando"}, {"nombre": "Easy SMX X05 PRO", "precio": "$50.00", "img": "cards/easy smx x05 pro morado.webp", "link": "producto/easy smx x05 pro morado/index.html", "categoria": "Mando"}, {"nombre": "Logitech G335", "precio": "$60.00", "img": "cards/logitech g335.webp", "link": "producto/logitech g335/index.html", "categoria": "Auriculares"}, {"nombre": "GameSir Tegenaria Lite", "precio": "$31.99", "img": "cards/gamesir tegenaria w.webp", "link": "producto/gamesir tegenaria/index.html", "categoria": "Mouse"}, {"nombre": "Logitech G502 HERO", "precio": "$60.00", "img": "cards/g502 hero.webp", "link": "producto/logitech g502 hero/index.html", "categoria": "Mouse"}, {"nombre": "Ajazz AJ139 PRO", "precio": "$36.00", "img": "cards/ajazz aj139 pro.webp", "link": "producto/ajazz aj139 pro/index.html", "categoria": "Mouse"}, {"nombre": "Machenike M7 PRO", "precio": "$36.00", "img": "cards/machenike m7 pro.webp", "link": "producto/machenike m7 pro/index.html", "categoria": "Mouse"}, {"nombre": "ATK X VXE Dragonfly R1 S", "precio": "$35.99", "img": "cards/atk vx3.webp", "link": "producto/atk vxe/index.html", "categoria": "Mouse"}, {"nombre": "Razer DeathAdder Essential", "precio": "$29.99", "img": "cards/razer deathadder essential.webp", "link": "producto/razer deathadder essential/index.html", "categoria": "Mouse"}, {"nombre": "Logitech G PRO X", "precio": "$99.99", "img": "cards/logitech g pro x wired tkl.webp", "link": "producto/logitech g pro x tkl/index.html", "categoria": "Teclado"}, {"nombre": "AOC GK330", "precio": "$65.00", "img": "cards/aoc gk330.webp", "link": "producto/aoc kb/index.html", "categoria": "Teclado"}, {"nombre": "Red Dragon Fizz", "precio": "$59.99", "img": "cards/red dragon k617.webp", "link": "producto/red dragon k617/index.html", "categoria": "Teclado"}, {"nombre": "Red Dragon Fizz", "precio": "$59.99", "img": "cards/red dragon k617 pink.webp", "link": "producto/red dragon k617 pink/index.html", "categoria": "Teclado"}, {"nombre": "Newmen GM326", "precio": "$50.00", "img": "cards/newmen 2.webp", "link": "producto/newmen tkl/index.html", "categoria": "Teclado"}, {"nombre": "Newmen GM611", "precio": "$40.00", "img": "cards/newmen.webp", "link": "producto/newmen 60/index.html", "categoria": "Teclado"}, {"nombre": "ATK A9 PRO", "precio": "$70.00", "img": "cards/atk n9 pro.webp", "link": "producto/atk n9 pro/index.html", "categoria": "Mouse"}, {"nombre": "AOC Captain 300", "precio": "$55.00", "img": "cards/aoc captain 300.webp", "link": "producto/aoc captain 300/index.html", "categoria": "Auriculares"}, {"nombre": "AOC CM 7009", "precio": "$35.00", "img": "cards/aoc auriculares.webp", "link": "producto/aoc 7009/index.html", "categoria": "Auriculares"}, {"nombre": "Rcege Alfombrilla Gamer XL", "precio": "$24.99", "img": "cards/mousepad recgee blanco.webp", "link": "producto/Rcege XL/index.html", "categoria": "Accesorios"}, {"nombre": "Rcege Alfombrilla Gamer XL", "precio": "$24.99", "img": "cards/mousepad recgee negro.webp", "link": "producto/Rcege XL black/index.html", "categoria": "Accesorios"}, {"nombre": "Maono Wave T1", "precio": "$56.00", "img": "cards/maono wave t1.webp", "link": "producto/maono wave t1/index.html", "categoria": "Accesorios"}, {"nombre": "Asus Rog Sheath", "precio": "$49.99", "img": "cards/asus rog shee.webp", "link": "producto/asus rog sheath/index.html", "categoria": "Accesorios"}, {"nombre": "8bitDo Pro 3", "precio": "$90.00", "img": "cards/8bitdo pro 3.webp", "link": "producto/8bitdo pro 3 bt/index.html", "categoria": "Mando"}, {"nombre": "Logitech G Pro X SE", "precio": "$110.00", "img": "cards/g pro x.webp", "link": "producto/logitech g pro x/index.html", "categoria": "Auriculares"}, {"nombre": "Razer Basilisk V3", "precio": "$65.00", "img": "cards/razer basilisk v3.webp", "link": "producto/razer basilisk v3/index.html", "categoria": "Mouse"}, {"nombre": "GameSir Galileo G8", "precio": "$120.00", "img": "cards/galileo g8.webp", "link": "producto/gamesir galileo g8/index.html", "categoria": "Mando"}, {"nombre": "GameSir X5 LITE", "precio": "$49.99", "img": "cards/x5 lite.webp", "link": "producto/gamesir x5 lite/index.html", "categoria": "Mando"}, {"nombre": "Gamesir Nova v2", "precio": "$50.00", "img": "cards/gamesir nova 2 w.webp", "link": "producto/gamesir nova lite 2/index.html", "categoria": "Mando"}, {"nombre": "Logitech G PRO X Superlight", "precio": "$90.00", "img": "cards/logitech g pro superlight magenta.webp", "link": "producto/g pro x superlight pink/index.html", "categoria": "Mouse"}, {"nombre": "Red Dragon K582 RGB", "precio": "$55.00", "img": "cards/k582.webp", "link": "producto/red dragon k582 rgb/index.html", "categoria": "Teclado"}, {"nombre": "Logitech G435 Lightspeed", "precio": "$70.00", "img": "cards/logitech g435.webp", "link": "producto/logitech g435/index.html", "categoria": "Auriculares"}, {"nombre": "Razer Black Shark V2 PRO", "precio": "$90.00", "img": "cards/razer blackshark v2 pro.webp", "link": "producto/razer black shark v2 pro/index.html", "categoria": "Auriculares"}, {"nombre": "Weseary WG1", "precio": "$36.00", "img": "cards/weseary.webp", "link": "producto/weseary hphones/index.html", "categoria": "Auriculares"}, {"nombre": "Red Dragon Shiva 98", "precio": "$46.00", "img": "cards/red dragon shiva.webp", "link": "producto/red dragon shiva 98/index.html", "categoria": "Teclado"}, {"nombre": "Red Dragon M612 Predator", "precio": "$25.00", "img": "cards/red dragon m612 predator.webp", "link": "producto/red dragon m612/index.html", "categoria": "Mouse"}, {"nombre": "HyperX Cloud Stinger 2", "precio": "$49.00", "img": "cards/hyperx cloud stinger 2.webp", "link": "producto/hyperx cloud stinger 2/index.html", "categoria": "Auriculares"}, {"nombre": "Asus TUF Gaming M3 gen II", "precio": "$50.00", "img": "cards/asus tuf m3.webp", "link": "producto/asus tuf m3 gen 2/index.html", "categoria": "Mouse"}, {"nombre": "Steel Series APEX 3 TKL", "precio": "$50.00", "img": "cards/steelseries tkl.webp", "link": "producto/steel series apex 3 tkl/index.html", "categoria": "Teclado"}, {"nombre": "Attack shark x11", "precio": "$45.00", "img": "cards/attackshark x11.webp", "link": "producto/attackshark x11/index.html", "categoria": "Mouse"}, {"nombre": "GameSir Nova Lite", "precio": "$35.00", "img": "cards/nova lite 1.webp", "link": "producto/gamesir nova lite 1/index.html", "categoria": "Mando"}, {"nombre": "EVGA X12", "precio": "$30.00", "img": "cards/evga x12.webp", "link": "producto/evga x12/index.html", "categoria": "Mouse"}, {"nombre": "Easy SMX D10 Black", "precio": "$75.00", "img": "cards/easy smx.webp", "link": "producto/easy smx d10/index.html", "categoria": "Mando"}, {"nombre": "GameSir G7 PRO", "precio": "$130.00", "img": "cards/gamesir g7 pro.webp", "link": "producto/gamesir g7 pro/index.html", "categoria": "Mando"}, {"nombre": "Ram DDR4 Corsair Vengeance LPX 2x16", "precio": "$99.00", "img": "cards/ram corsair lpx.webp", "link": "producto/ram ddr4 corsair lpx/2x16.html", "categoria": "Componentes"}, {"nombre": "GameSir Cyclone 2", "precio": "$80.00", "img": "cards/gamesir cyclone 2.webp", "link": "producto/gamesir cyclone 2/index.html", "categoria": "Mandos Pro"}, {"nombre": "Logitech G502 X", "precio": "$99.00", "img": "cards/g502x.webp", "link": "producto/logitech g502 X/index.html", "categoria": "Mouse Gamer"}, {"nombre": "Logitech G PRO X Superlight", "precio": "$90.00", "img": "cards/logitech g pro superlight.webp", "link": "producto/logitech g pro x superlight/index.html", "categoria": "Mouse Gamer"}, {"nombre": "AULA S99", "precio": "$50.00", "img": "cards/aula s99.webp", "link": "producto/aula s99/index.html", "categoria": "Teclado Gamer"}, {"nombre": "Magegee MKbox Hall Effect", "precio": "$50.00", "img": "cards/magegee 60 he mkbox.webp", "link": "producto/mage gee 65/index.html", "categoria": "Teclado Gamer"}, {"nombre": "Fantech Maxfit 61", "precio": "$40.00", "img": "cards/fantech maxfit 61.webp", "link": "producto/fantech maxfit 61/index.html", "categoria": "Teclado Gamer"}, {"nombre": "Razer Black Shark V2X", "precio": "Conectividad Multiplataformas", "img": "cards/razer blackshark v2x.webp", "link": "producto/razer black shark v2x/index.html", "categoria": "Audífonos Gamers"}, {"nombre": "Ram DDR4 Corsair Vengeance LPX 2x8 GB", "precio": "$50.00", "img": "cards/ram corsair lpx.webp", "link": "producto/ram ddr4 corsair lpx 2x8/index.html", "categoria": "Componentes"}, {"nombre": "Ram DDR4 Corsair Vengeance RGB 2x8 GB", "precio": "$60.00", "img": "cards/comp gris 2.webp", "link": "producto/ram ddr4 corsair rgb 2x8/index.html", "categoria": "Componentes"}];
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const rawQ = (params.get('q') || '').trim();
 
-  // Sinónimos, variantes fonéticas y errores comunes de escritura por categoría/término
-  const REGLAS_ALIAS = [
-    {
-      terminos: ['mouse', 'raton', 'ratón', 'maus', 'mause', 'mous', 'mousse', 'ratones', 'puntero', 'logitech', 'razer', 'atk', 'ajazz', 'rapoo', 'aula', 'machenike', 'attack shark', 'attackshark', 'evga', 'redragon', 'red dragon'],
-      categorias: ['mouse', 'mouse gamer']
-    },
-    {
-      terminos: ['mando', 'mandos', 'control', 'controles', 'joystick', 'joysticks', 'gamepad', 'gamepads', 'mando pro', 'mandos pro', 'gamesir', 'game sir', 'gamesr', '8bitdo', '8 bitdo', 'scuf', 'easysmx', 'easy smx', 'nova', 'galileo', 'cyclone', 'tegenaria'],
-      categorias: ['mando', 'mando pro', 'mandos pro']
-    },
-    {
-      terminos: ['auricular', 'auriculares', 'audifono', 'audifonos', 'audífono', 'audífonos', 'casco', 'cascos', 'headset', 'headsets', 'diadema', 'diademas', 'hyperx', 'cloud stinger', 'weseary', 'g435', 'g335', 'blackshark', 'black shark'],
-      categorias: ['auriculares', 'audífonos gamers', 'audifonos gamers']
-    },
-    {
-      terminos: ['teclado', 'teclados', 'keybord', 'keyboar', 'keyborad', 'tecldo', 'tecaldo', 'mecanico', 'mecánico', 'tkl', '60%', '61', '87', '98', 's99', 'apex 3', 'shiva', 'k582', 'k617', 'fizz', 'newmen', 'fantech', 'magegee', 'aoc gk'],
-      categorias: ['teclado', 'teclado gamer']
-    },
-    {
-      terminos: ['accesorio', 'accesorios', 'mousepad', 'mouse pad', 'alfombrilla', 'alfombrillas', 'microfono', 'micrófono', 'mic', 'maono', 'sheath', 'rcege', 'recgee', 'soporte'],
-      categorias: ['accesorios']
-    },
-    {
-      terminos: ['componente', 'componentes', 'ram', 'ddr4', 'memoria', 'memorias', 'corsair', 'vengeance', 'lpx', 'rgb', 'pc'],
-      categorias: ['componentes']
-    }
-  ];
+      const inputPC = document.getElementById('buscadorPC');
+      const inputMovil = document.getElementById('buscadorMovil');
+      if (inputPC && rawQ) inputPC.value = rawQ;
+      if (inputMovil && rawQ) inputMovil.value = rawQ;
 
-  function normalizar(texto) {
-    return (texto || '')
-      .toLowerCase()
-      .normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .replace(/[^a-z0-9\s]/g, ' ')
-      .replace(/\s+/g, ' ')
-      .trim();
-  }
+      const cargandoEl = document.getElementById('cargando');
+      const vacioEl = document.getElementById('estadoVacio');
+      const contenedor = document.getElementById('contenedorResultados');
+      const subtitulo = document.getElementById('subtituloBusqueda');
+      const tituloSpan = document.querySelector('#tituloBusqueda span');
 
-  function distanciaLevenshtein(a, b) {
-    if (a === b) return 0;
-    if (!a.length) return b.length;
-    if (!b.length) return a.length;
-    const dp = Array.from({ length: a.length + 1 }, (_, i) => [i]);
-    for (let j = 1; j <= b.length; j++) dp[0][j] = j;
-    for (let i = 1; i <= a.length; i++) {
-      for (let j = 1; j <= b.length; j++) {
-        const costo = a[i - 1] === b[j - 1] ? 0 : 1;
-        dp[i][j] = Math.min(
-          dp[i - 1][j] + 1,
-          dp[i][j - 1] + 1,
-          dp[i - 1][j - 1] + costo
-        );
+      if (tituloSpan) tituloSpan.textContent = rawQ || 'Todo';
+      if (cargandoEl) cargandoEl.style.display = 'none';
+
+      let filtrados = [];
+      if (window.TC_BUSCADOR && typeof window.TC_BUSCADOR.filtrarCatalogo === 'function') {
+        filtrados = rawQ ? window.TC_BUSCADOR.filtrarCatalogo(rawQ) : [];
       }
-    }
-    return dp[a.length][b.length];
-  }
 
-  function coincidePalabra(queryNorm, targetNorm) {
-    if (!queryNorm || !targetNorm) return false;
-    if (targetNorm.includes(queryNorm)) return true;
-
-    const palabrasTarget = targetNorm.split(' ');
-    for (const palabra of palabrasTarget) {
-      if (palabra.startsWith(queryNorm)) return true;
-      // Tolerancia a typos para consultas de 3+ letras
-      if (queryNorm.length >= 3) {
-        const maxDist = queryNorm.length <= 4 ? 1 : 2;
-        if (distanciaLevenshtein(queryNorm, palabra.slice(0, Math.max(queryNorm.length, palabra.length))) <= maxDist) {
-          return true;
-        }
-        if (palabra.length >= 3 && distanciaLevenshtein(queryNorm, palabra) <= maxDist) {
-          return true;
-        }
+      if (subtitulo) {
+        subtitulo.textContent = `${filtrados.length} producto${filtrados.length !== 1 ? 's' : ''} encontrado${filtrados.length !== 1 ? 's' : ''}`;
       }
-    }
-    return false;
-  }
 
-  function expandirConsulta(rawQuery) {
-    const q = normalizar(rawQuery);
-    const tokens = new Set(q ? [q] : []);
-    const categoriasPreferidas = new Set();
-
-    for (const regla of REGLAS_ALIAS) {
-      const matchRegla = regla.terminos.some(t => {
-        const tNorm = normalizar(t);
-        if (!tNorm) return false;
-        if (q === tNorm || q.includes(tNorm) || tNorm.includes(q)) return true;
-        if (q.length >= 3 && tNorm.length >= 3) {
-          const dist = distanciaLevenshtein(q, tNorm);
-          if (dist <= (Math.min(q.length, tNorm.length) <= 4 ? 1 : 2)) return true;
-        }
-        return false;
-      });
-
-      if (matchRegla) {
-        regla.terminos.forEach(t => tokens.add(normalizar(t)));
-        regla.categorias.forEach(c => categoriasPreferidas.add(normalizar(c)));
+      if (!filtrados.length) {
+        if (contenedor) contenedor.innerHTML = '';
+        if (vacioEl) vacioEl.style.display = 'block';
+        return;
       }
-    }
 
-    return { q, tokens: Array.from(tokens), categoriasPreferidas };
-  }
-
-  const vistos = new Set(CATALOGO_GLOBAL.map(p => (p.nombre + '|' + p.link).toLowerCase()));
-  const productosLocales = Array.from(document.querySelectorAll('.producto-item')).map(card => {
-    const nombre = card.querySelector('h3')?.textContent.trim() || '';
-    const precio = card.querySelector('.precio-nuevo, .precio-base, .precio')?.textContent.trim() || '';
-    const img = card.querySelector('img')?.getAttribute('src') || card.querySelector('img')?.src || '';
-    const link = card.querySelector('a.producto-img-link')?.getAttribute('href') || '#';
-    const categoria = card.getAttribute('data-categoria') || 'Tech';
-    return { nombre, precio, img, link, categoria };
-  });
-
-  const productos = [...CATALOGO_GLOBAL];
-  for (const p of productosLocales) {
-    const clave = (p.nombre + '|' + p.link).toLowerCase();
-    if (p.nombre && !vistos.has(clave)) {
-      vistos.add(clave);
-      productos.push(p);
-    }
-  }
-
-  function filtrarCatalogo(termino) {
-    const { q, tokens, categoriasPreferidas } = expandirConsulta(termino);
-    if (!q || q.length < 2) return [];
-
-    return productos
-      .map(p => {
-        const nomNorm = normalizar(p.nombre);
-        const catNorm = normalizar(p.categoria);
-        let score = 0;
-
-        if (nomNorm.includes(q)) score += 100;
-        if (catNorm.includes(q) || categoriasPreferidas.has(catNorm)) score += 60;
-
-        for (const tk of tokens) {
-          if (!tk) continue;
-          if (nomNorm.includes(tk)) score += 40;
-          if (catNorm.includes(tk)) score += 30;
-          if (coincidePalabra(tk, nomNorm)) score += 20;
-          if (coincidePalabra(tk, catNorm)) score += 15;
-        }
-
-        return { p, score };
-      })
-      .filter(entry => entry.score > 0)
-      .sort((a, b) => b.score - a.score)
-      .map(entry => entry.p);
-  }
-
-  window.TC_BUSCADOR = { filtrarCatalogo, expandirConsulta, normalizar };
-
-  const contenedor = document.createElement('div');
-  contenedor.id = 'resultadosBusqueda';
-  contenedor.className = 'resultados-busqueda';
-
-  function buscar(termino, wrapperPadre) {
-    if (!wrapperPadre) return;
-    const query = (termino || '').trim();
-    if (query.length < 2) {
-      contenedor.innerHTML = '';
-      contenedor.style.display = 'none';
-      return;
-    }
-
-    const filtrados = filtrarCatalogo(query);
-
-    if (filtrados.length === 0) {
-      contenedor.innerHTML = '<p class="sin-resultados">No se encontraron productos.</p>';
-    } else {
-      contenedor.innerHTML = filtrados.slice(0, 12).map(p => `
-        <a href="${p.link}" class="resultado-item">
-          <img src="${p.img}" alt="${p.nombre}">
-          <div>
-            <h4>${p.nombre}</h4>
-            <div class="resultado-precios">
-              <span class="resultado-categoria">${p.categoria} |</span>
-              <span class="resultado-precio">${p.precio}</span>
-            </div>
-          </div>
-        </a>
-      `).join('');
-    }
-
-    if (!wrapperPadre.contains(contenedor)) {
-      wrapperPadre.appendChild(contenedor);
-    }
-    contenedor.style.display = 'block';
-  }
-
-  ['buscadorMovil', 'buscadorPC'].forEach(id => {
-    const input = document.getElementById(id);
-    if (!input) return;
-
-    input.addEventListener('input', e => {
-      const wrapper = e.target.closest('.hdr-buscador') || e.target.closest('.hm-buscador-fijo');
-      buscar(e.target.value, wrapper);
-    });
-
-    input.addEventListener('keydown', e => {
-      if (e.key === 'Enter') {
-        const termino = e.target.value.trim();
-        if (!termino) return;
-        e.preventDefault();
-        window.location.href = 'busqueda.html?q=' + encodeURIComponent(termino);
+      if (vacioEl) vacioEl.style.display = 'none';
+      if (contenedor) {
+        contenedor.innerHTML = filtrados.map(p => {
+          const img = String(p.img || '').replace(/\\+/g, '/').replace(/^\/+/, '');
+          const link = String(p.link || '#').replace(/\\+/g, '/').replace(/^\/+/, '');
+          return `
+            <article class="producto-card-horizontal">
+              <a href="${link}" class="card-link-principal">
+                <div class="img-container">
+                  <img src="${img}" alt="${p.nombre}">
+                </div>
+                <div class="info">
+                  <span class="categoria-tag">${p.categoria} |</span>
+                  <h3>${p.nombre}</h3>
+                </div>
+              </a>
+              <div class="card-acciones">
+                <p class="precio">${p.precio}</p>
+                <a href="${link}" class="btn-ver">Ver producto</a>
+              </div>
+            </article>
+          `;
+        }).join('');
       }
     });
-  });
-
-  document.addEventListener('click', (e) => {
-    if (!e.target.closest('.hdr-buscador') && !e.target.closest('.hm-buscador-fijo')) {
-      contenedor.style.display = 'none';
-    }
-  });
-});
-</script>
+    </script>
 
     <!-- Scripts para el menú móvil -->
     <script>

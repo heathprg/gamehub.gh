@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECH CITY</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="header.css"> 
+    <link rel="icon" href="favicon.png"> 
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <meta property="og:title" content="TECH CITY - Tienda Online de Periféricos y PC Gamer " />
+    <meta property="og:description" content="Tu setup merece lo mejor y nosotros lo tenemos." />
+    <meta property="og:image" content="https://heathprg.github.io/gamehub.gh/TECH%20CITY/logo.png" />
+    <meta property="og:url" content="https://heathprg.github.io/gamehub.gh/TECH%20CITY/index.html" />
+</head>
+
+<body>
+
+    <!-- HEADER PC -->
+    <div class="hdr-pc">
+      <div class="hdr-in">
+        <a class="hdr-logo" href="index.html"><img src="cards/logo tech city big.png" alt="Tech City"></a>
+        <nav class="hdr-menu" aria-label="Principal">
+          <ul>
+            <li><a href="index.html#nuevos-lanzamientos">Nuevos lanzamientos</a></li>
+            <li class="has-drop">
+              <a href="index.html#seccion-productos" aria-haspopup="true">Categorías</a>
+              <ul class="hdr-drop">
+                <li><a href="index.html#seccion-productos">Todos los productos</a></li>
+                <li><a href="mouse.html">Mouse Gamer</a></li>
+                <li><a href="mando.html">Mando Pro</a></li>
+                <li><a href="auriculares.html">Audífonos Gamers</a></li>
+                <li><a href="teclado.html">Teclado Gamer</a></li>
+                <li><a href="acce.html">Accesorios</a></li>
+                <li><a href="comp.html">Componentes</a></li>
+              </ul>
+            </li>
+            <li><a href="garantia.html">Garantía</a></li>
+            <li><a
+      href="https://wa.me/56135231?text=Hola%2C%20quiero%20comprar%20en%20Tech%20City."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="tu-clase-del-header"
+    >Contacto
+    </a></li>
+          </ul>
+        </nav>
+        <div class="hdr-right">
+          <!-- BUSCADOR PC -->
+          <div class="hdr-buscador">
+            <span class="hdr-buscador-icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10.5" cy="10.5" r="7.5"></circle>
+                <line x1="16" y1="16" x2="21" y2="21"></line>
+              </svg>
+            </span>
+            <input type="text" id="buscadorPC" placeholder="Buscar..." aria-label="Buscar producto">
+          </div>
+          <button type="button" class="hdr-btn" data-abrir-comunidad aria-haspopup="dialog">Comunidad</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- HEADER MÓVIL -->
+    <header class="hdr-movil">
+      <nav class="hm-nav">
+        <a class="hm-logo" href="index.html">
+          <img src="cards/logo tech city big.png" alt="Tech City Logo">
+        </a>
+
+        <button type="button" class="hm-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="hmMenu">
+          <span class="hm-bar"></span>
+          <span class="hm-bar"></span>
+          <span class="hm-bar"></span>
+        </button>
+      </nav>
+
+      <!-- BUSCADOR FIJO EN EL HEADER MÓVIL -->
+      <div class="hm-buscador-fijo">
+        <div class="hm-buscador-input-wrapper">
+          <span class="hm-buscador-icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="10.5" cy="10.5" r="7.5"></circle>
+              <line x1="16" y1="16" x2="21" y2="21"></line>
+            </svg>
+          </span>
+          <input type="text" id="buscadorMovil" placeholder="Buscar producto..." aria-label="Buscar producto">
+        </div>
+      </div>
+
+      <!-- Panel desplegable (Menú) -->
+      <div class="hm-menu" id="hmMenu" hidden>
+        <ul class="hm-lista">
+          <li><a href="index.html#nuevos-lanzamientos">Nuevos lanzamientos</a></li>
+
+          <li class="hm-item-drop">
+            <button type="button" class="hm-drop-btn" aria-expanded="false">
+              Categorías 
+              <span class="hm-chevron">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <ul class="hm-sub">
+              <li><a href="index.html#seccion-productos">Todos los productos</a></li>
+              <li><a href="mouse.html">Mouse Gamer</a></li>
+              <li><a href="mando.html">Mando Pro</a></li>
+              <li><a href="auriculares.html">Audífonos Gamers</a></li>
+              <li><a href="teclado.html">Teclado Gamer</a></li>
+              <li><a href="acce.html">Accesorios</a></li>
+              <li><a href="comp.html">Componentes</a></li>
+            </ul>
+          </li>
+
+          <li><a href="garantia.html">Garantía</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+
+        <div class="hm-footer">
+          <button type="button" class="hm-btn-comunidad" data-abrir-comunidad>Comunidad</button>
+          <div class="hm-social">
+            <a href="https://www.instagram.com/techcity.cuba/" target="_blank" rel="noopener" aria-label="Instagram">
+              <img src="cards/isnta 2.png" alt="Instagram">
+            </a>
+            <a href="https://wa.me/qr/MKHI67WXDVL7F1" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <img src="cards/whatsapp.png" alt="WhatsApp">
+            </a>
+            <a href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt" target="_blank" rel="noopener" aria-label="Grupo WhatsApp">
+              <img src="cards/icono de grupo.png" alt="Grupo WhatsApp">
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MODAL COMUNIDAD -->
+    <dialog id="modalComunidad" class="cm-modal" aria-labelledby="cmTitulo">
+      <div class="cm-box">
+        <button type="button" class="cm-cerrar" data-cerrar aria-label="Cerrar">&times;</button>
+        <span class="cm-eyebrow">// Comunidad</span>
+        <h2 class="cm-titulo" id="cmTitulo">Únete a Tech City</h2>
+        <p class="cm-texto">Ofertas exclusivas, novedades y ayuda con tu setup. Elige por dónde quieres hablar con nosotros.</p>
+        <div class="cm-lista">
+          <a class="cm-item cm-item--grupo" href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt" target="_blank" rel="noopener">
+            <span><strong>Grupo de WhatsApp</strong><small>Ofertas exclusivas y novedades</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+          <a class="cm-item" href="https://wa.me/qr/MKHI67WXDVL7F1" target="_blank" rel="noopener">
+            <span><strong>WhatsApp</strong><small>Escríbenos directamente</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+          <a class="cm-item" href="https://www.instagram.com/techcity.cuba/" target="_blank" rel="noopener">
+            <span><strong>Instagram</strong><small>@techcity.cuba</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+        </div>
+      </div>
+    </dialog>
+    <script>
+    (function () {
+      var d = document.getElementById('modalComunidad');
+      if (!d) return;
+      function abrir()  { if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', ''); }
+      function cerrar() { if (typeof d.close === 'function') d.close(); else d.removeAttribute('open'); }
+      document.querySelectorAll('[data-abrir-comunidad]').forEach(function (b) {
+        b.addEventListener('click', function (e) { e.preventDefault(); abrir(); });
+      });
+      document.querySelectorAll('[data-cerrar]').forEach(function (b) { b.addEventListener('click', cerrar); });
+      d.addEventListener('click', function (e) { if (e.target === d) cerrar(); });
+    })();
+    </script>
+
+    <main>
+        <!-- CARRUSEL -->
+        <section class="carrusel">
+            <div class="carrusel-inner">
+                <a href="index.html">
+                    <img src="cards/tech city banner 2026 final nueva medida copia.webp" alt="Fondo Ofertas" class="fondo">
+                </a>
+            </div>
+        </section>
+
+        <!-- CARRUSEL MÓVIL -->
+        <section class="carrusel-movil">
+            <div class="carrusel-inner-movil">
+                <a href="index.html">
+                    <img class="fondo-movil" src="cards/tech city banner 2026 final nueva medida cell.webp" alt="Fondo Ofertas Móvil">
+                </a>
+            </div>
+        </section>
+
+        <!-- BARRA DE BENEFICIOS -->
+        <section class="benefits-section">
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <p>MENSAJERÍA GRATUITA</p>
+                    <span class="tech-plus">+</span>
+                </div>
+                <div class="benefit-item">
+                    <p>GARANTÍA REAL</p>
+                    <span class="tech-plus">+</span>
+                </div>
+                <div class="benefit-item">
+                    <p>PRODUCTOS PREMIUM</p>
+                    <span class="tech-plus">+</span>
+                </div>
+                <div class="benefit-item">
+                    <p>ATENCIÓN 24/7</p>
+                    <span class="tech-plus">+</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN NEW DROPS (NUEVOS LANZAMIENTOS) -->
+        <section class="nl-seccion" id="nuevos-lanzamientos">
+            <div class="nl-header">
+                <div class="nl-header-left">
+                    <h2>NUEVOS LANZAMIENTOS</h2>
+                    <span class="nl-arrow">→</span>
+                </div>
+            </div>
+
+            <div class="nl-grid">
+                <article class="nl-tarjeta">
+                    <div class="nl-imagen">
+                        <a href="producto/atk a9 dragonfly/index.html"><img src="cards/nuevos lanzamientos tarjeta atk dragonfly.webp" alt="ATK DRAGONFLY"></a>
+                    </div>
+                    <div class="nl-info">
+                        <div class="nl-detalles">
+                            <h3>ATK DRAGONFLY</h3>
+                            <p class="nl-precio">$45.00</p>
+                        </div>
+                        <button class="nl-btn-carrito" aria-label="Añadir al carrito">+</button>
+                    </div>
+                </article>
+
+                <article class="nl-tarjeta">
+                    <div class="nl-imagen">
+                        <a href="producto/gamesir g7 pro aimlabs xbx/index.html"><img src="cards/nuevos lanzamientos tarjeta g7 pro.webp" alt="GameSir G7 Pro"></a>
+                    </div>
+                    <div class="nl-info">
+                        <div class="nl-detalles">
+                            <h3>GAMESIR G7 PRO</h3>
+                            <p class="nl-precio">$130.00</p>
+                        </div>
+                        <button class="nl-btn-carrito" aria-label="Añadir al carrito">+</button>
+                    </div>
+                </article>
+
+                <article class="nl-tarjeta">
+                    <div class="nl-imagen">
+                        <a href="producto/8bitdo mecha break kb/index.html"><img src="cards/nuevos lanzamientos 8btido retro 87.webp" alt="8BitDo Retro 87"></a>
+                    </div>
+                    <div class="nl-info">
+                        <div class="nl-detalles">
+                            <h3>8BITDO RETRO 87</h3>
+                            <p class="nl-precio">$130.00</p>
+                        </div>
+                        <button class="nl-btn-carrito" aria-label="Añadir al carrito">+</button>
+                    </div>
+                </article>
+
+                <article class="nl-tarjeta">
+                    <div class="nl-imagen">
+                        <a href="producto/logitech g pro x/index.html"><img src="cards/nuevos lanzamientos tarjeta g pro x.webp" alt="Logitech G Pro X"></a>
+                    </div>
+                    <div class="nl-info">
+                        <div class="nl-detalles">
+                            <h3>LOGITECH G PRO X</h3>
+                            <p class="nl-precio">$110.00</p>
+                        </div>
+                        <button class="nl-btn-carrito" aria-label="Añadir al carrito">+</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <div class="category-selector-container">
+  <button type="button" class="category-selector-btn" id="btnCategorias" aria-expanded="false" aria-controls="menuCategorias">
+    <span id="textoCategoriaActiva">Todos los productos</span>
+    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="6 9 12 15 18 9"></polyline>
+    </svg>
+  </button>
+
+  <div class="category-dropdown" id="menuCategorias" hidden>
+    <a href="index.html#seccion-productos" class="category-item active">Todos los productos</a>
+    <a href="mouse.html" class="category-item">Mouse Gamer</a>
+    <a href="mando.html" class="category-item">Mando Pro</a>
+    <a href="auriculares.html" class="category-item">Audífonos Gamers</a>
+    <a href="teclado.html" class="category-item">Teclado Gamer</a>
+    <a href="acce.html" class="category-item">Accesorios</a>
+    <a href="comp.html" class="category-item">Componentes</a>
+  </div>
+</div>
+
+        <!-- SECCIÓN PRODUCTOS Y CATEGORÍAS -->
+        <section class="productos-section" id="seccion-productos">
+            
+            <div class="category-slider-container">
+                <button class="nav-arrow prev" aria-label="Anterior">
+                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+
+                <div class="category-scroll" id="categoryScroll">
+                    <a href="#" class="category-pill active">Todos los productos</a>
+                    <a href="mouse.html" class="category-pill">Mouse Gamer</a>
+                    <a href="mando.html" class="category-pill">Mando Pro</a>
+                    <a href="auriculares.html" class="category-pill">Audífonos Gamers</a>
+                    <a href="teclado.html" class="category-pill">Teclado Gamer</a>
+                    <a href="acce.html" class="category-pill">Accesorios</a>
+                    <a href="comp.html" class="category-pill">Componentes</a>
+                </div>
+
+                <button class="nav-arrow next" aria-label="Siguiente">
+                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+            </div>
+
+            <!-- AQUÍ EMPIEZA EL CONTENEDOR QUE AGRUPA TODAS LAS TARJETAS -->
+            <div class="grid-productos">
+
+                <div class="productos">
+    <article class="producto-item" data-categoria="Teclado">
+        <a href="producto/8bitdo mecha break kb/index.html" class="producto-img-link">
+            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+            <img src="cards/8bitdo mecha breaks.webp" alt="8BitDo Panther">
+        </a>
+        <div class="producto-info">
+            <div class="producto-textos">
+                <h3>8BitDo Panther Retro 87 X Mecha Break</h3>
+                <p class="precio"><span class="precio-base">$130.00</span></p>
+            </div>
+            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+        </div>
+    </article>
+</div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/gamesir g7 pro aimlabs xbx/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/g7 pro aimlabs xbox.webp" alt="GameSir G7 PRO">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>GameSir G7 PRO X AIMLABS</h3>
+                                <p class="precio"><span class="precio-base">$130.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/aula sc620/black.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/aula sc620 white.webp" alt="AULA SC620">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>AULA SC620</h3>
+                                <p class="precio"><span class="precio-base">$42.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                        <div class="color-picker" data-product="atk-a9-pro">
+                            <span class="color-swatch color-blanco selected" data-color="Blanco" title="Blanco"></span>
+                            <span class="color-swatch color-negro" data-color="Negro" title="Negro"></span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/atk a9 dragonfly/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/atk dragonfly a9.webp" alt="ATK A9 DRAGONFLY">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>ATK A9 DRAGONFLY</h3>
+                                <p class="precio"><span class="precio-base">$45.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/gamesir x5 lite zzz/index old.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> PRECOMPRA</span>
+                            <img src="cards/x5 lite zzz.webp" alt="GameSir X5 LITE">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>GameSir X5 LITE X ZZZ</h3>
+                                <p class="precio"><span class="precio-base">$59.99</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Teclado">
+                        <a href="producto/aoc gk 210/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/aoc gk210 bt.webp" alt="AOC GK 210 BT">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>AOC GK 210 BT</h3>
+                                <p class="precio"><span class="precio-base">$40.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Teclado">
+                        <a href="producto/ajjaz nj08/black.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/ajazz nj08 black.webp" alt="AJAZZ NJ08">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>AJAZZ NJ08</h3>
+                                <p class="precio"><span class="precio-base">$35.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                        <div class="color-picker" data-product="p">
+                            <span class="color-swatch color-negro selected" data-color="Negro" title="Negro"></span>
+                            <span class="color-swatch color-blanco" data-color="Blanco" title="Blanco"></span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/atk n9 pro/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/atk n9 pro.webp" alt="ATK N9 PRO">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>ATK N9 PRO</h3>
+                                <p class="precio"><span class="precio-base">$70.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/gamesir g7 blue/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/g7 blue.webp" alt="GameSir G7 HE Blue">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>GameSir G7 HE Blue</h3>
+                                <p class="precio"><span class="precio-base">$65.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/scuf nomad/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/scuf nomad.webp" alt="Scuf NOMAD">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Scuf NOMAD</h3>
+                                <p class="precio"><span class="precio-base">$60.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/8bitdo 64/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/8bitdo 64.webp" alt="8BitDo Pro N64">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>8BitDo Pro N64 BT</h3>
+                                <p class="precio"><span class="precio-base">$70.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/easy smx x05 pro white/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+                            <img src="cards/easy smx x05 pro white.webp" alt="Easy SMX X05 PRO">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Easy SMX X05 PRO</h3>
+                                <p class="precio"><span class="precio-base">$50.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/easy smx x05 pro/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+                            <img src="cards/easy smx xo05 pro black.webp" alt="Easy SMX X05 PRO">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Easy SMX X05 PRO</h3>
+                                <p class="precio"><span class="precio-base">$50.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/easy smx x05 pro morado/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+                            <img src="cards/easy smx x05 pro morado.webp" alt="Easy SMX X05 PRO">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Easy SMX X05 PRO</h3>
+                                <p class="precio"><span class="precio-base">$50.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Auriculares">
+                        <a href="producto/logitech g335/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+                            <img src="cards/logitech g335.webp" alt="Logitech G335">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Logitech G335</h3>
+                                <p class="precio"><span class="precio-base">$60.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/gamesir tegenaria/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+                            <img src="cards/gamesir tegenaria w.webp" alt="GameSir Tegenaria Lite">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>GameSir Tegenaria Lite</h3>
+                                <p class="precio"><span class="precio-base">$31.99</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/logitech g502 hero/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/g502 hero.webp" alt="Logitech G502 HERO">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Logitech G502 HERO</h3>
+                                <p class="precio"><span class="precio-base">$60.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/ajazz aj139 pro/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/ajazz aj139 pro.webp" alt="Ajazz AJ139 PRO">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Ajazz AJ139 PRO</h3>
+                                <p class="precio"><span class="precio-base">$36.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/machenike m7 pro/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/machenike m7 pro.webp" alt="Machenike M7 PRO">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Machenike M7 PRO</h3>
+                                <p class="precio"><span class="precio-base">$36.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/atk vxe/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/atk vx3.webp" alt="ATK X VXE Dragonfly R1 S">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>ATK X VXE Dragonfly R1 S</h3>
+                                <p class="precio"><span class="precio-base">$35.99</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/razer deathadder essential/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/razer deathadder essential.webp" alt="Razer DeathAdder Essential">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Razer DeathAdder Essential</h3>
+                                <p class="precio"><span class="precio-base">$29.99</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Teclado">
+                        <a href="producto/logitech g pro x tkl/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/logitech g pro x wired tkl.webp" alt="Logitech G PRO X">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Logitech G PRO X</h3>
+                                <p class="precio"><span class="precio-base">$99.99</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Teclado">
+                        <a href="producto/aoc kb/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/aoc gk330.webp" alt="AOC GK330">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>AOC GK330</h3>
+                                <p class="precio"><span class="precio-base">$65.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Teclado">
+                        <a href="producto/red dragon k617/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+                            <img src="cards/red dragon k617.webp" alt="Red Dragon Fizz">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Red Dragon Fizz</h3>
+                                <p class="precio"><span class="precio-base">$59.99</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Teclado">
+                        <a href="producto/red dragon k617 pink/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+                            <img src="cards/red dragon k617 pink.webp" alt="Red Dragon Fizz Pink">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Red Dragon Fizz</h3>
+                                <p class="precio"><span class="precio-base">$59.99</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Teclado">
+                        <a href="producto/newmen tkl/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/newmen 2.webp" alt="Newmen GM326">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Newmen GM326</h3>
+                                <p class="precio"><span class="precio-base">$50.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Teclado">
+                        <a href="producto/newmen 60/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+                            <img src="cards/newmen.webp" alt="Newmen GM611">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Newmen GM611</h3>
+                                <p class="precio"><span class="precio-base">$40.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/atk n9 pro/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/atk n9 pro.webp" alt="ATK A9 PRO">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>ATK A9 PRO</h3>
+                                <p class="precio"><span class="precio-base">$70.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Auriculares">
+                        <a href="producto/aoc captain 300/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/aoc captain 300.webp" alt="AOC Captain 300">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>AOC Captain 300</h3>
+                                <p class="precio"><span class="precio-base">$55.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Auriculares">
+                        <a href="producto/aoc 7009/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/aoc auriculares.webp" alt="AOC CM 7009">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>AOC CM 7009</h3>
+                                <p class="precio"><span class="precio-base">$35.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Accesorios">
+                        <a href="producto/Rcege XL/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/mousepad recgee blanco.webp" alt="Rcege Alfombrilla XL">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Rcege Alfombrilla Gamer XL</h3>
+                                <p class="precio"><span class="precio-base">$24.99</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Accesorios">
+                        <a href="producto/Rcege XL black/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/mousepad recgee negro.webp" alt="Rcege Alfombrilla XL Negra">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Rcege Alfombrilla Gamer XL</h3>
+                                <p class="precio"><span class="precio-base">$24.99</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Accesorios">
+                        <a href="producto/maono wave t1/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+                            <img src="cards/maono wave t1.webp" alt="Maono Wave T1">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Maono Wave T1</h3>
+                                <p class="precio"><span class="precio-base">$56.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Accesorios">
+                        <a href="producto/asus rog sheath/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+                            <img src="cards/asus rog shee.webp" alt="Asus Rog Sheath">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Asus Rog Sheath</h3>
+                                <p class="precio"><span class="precio-base">$49.99</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/8bitdo pro 3 bt/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/8bitdo pro 3.webp" alt="8bitDo Pro 3">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>8bitDo Pro 3</h3>
+                                <p class="precio"><span class="precio-base">$90.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+    <article class="producto-item" data-categoria="Auriculares">
+        <a href="producto/logitech g pro x/index.html" class="producto-img-link">
+            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+            <img src="cards/g pro x.webp" alt="Logitech G Pro X SE">
+        </a>
+        <div class="producto-info">
+            <div class="producto-textos">
+                <h3>Logitech G Pro X SE</h3>
+                <p class="precio">
+                    <span class="precio-base-oferta">$120.00</span>
+                    <span class="precio-nuevo">$110.00</span>
+                    <span class="discount-tag">-10% OFF</span>
+                </p>
+            </div>
+            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+        </div>
+    </article>
+</div>
+
+                <div class="productos">
+    <article class="producto-item" data-categoria="Mouse">
+        <a href="producto/razer basilisk v3/index.html" class="producto-img-link">
+            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+            <img src="cards/razer basilisk v3.webp" alt="Razer Basilisk V3">
+        </a>
+        <div class="producto-info">
+            <div class="producto-textos">
+                <h3>Razer Basilisk V3</h3>
+                <p class="precio">
+                    <span class="precio-base-oferta">$80.00</span>
+                    <span class="precio-nuevo">$65.00</span>
+                    <span class="discount-tag">-19% OFF</span>
+                </p>
+            </div>
+            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+        </div>
+    </article>
+</div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/gamesir galileo g8/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/galileo g8.webp" alt="GameSir Galileo G8">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>GameSir Galileo G8</h3>
+                                <p class="precio"><span class="precio-base">$120.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/gamesir x5 lite/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/x5 lite.webp" alt="GameSir X5 LITE">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>GameSir X5 LITE</h3>
+                                <p class="precio"><span class="precio-base">$49.99</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/gamesir nova lite 2/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> RE STOCK</span>
+                            <img id="imgProducto" src="cards/gamesir nova 2 w.webp" alt="Gamesir Nova v2">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Gamesir Nova v2</h3>
+                                <p class="precio"><span class="precio-base">$50.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/g pro x superlight pink/index.html" class="producto-img-link">
+                            <img src="cards/logitech g pro superlight magenta.webp" alt="Logitech G PRO X Superlight">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Logitech G PRO X Superlight</h3>
+                                <p class="precio"><span class="precio-base">$90.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Teclado">
+                        <a href="producto/red dragon k582 rgb/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/k582.webp" alt="Red Dragon K582 RGB">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Red Dragon K582 RGB</h3>
+                                <p class="precio"><span class="precio-base">$55.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Auriculares">
+                        <a href="producto/logitech g435/index.html" class="producto-img-link">
+                            <img src="cards/logitech g435.webp" alt="Logitech G435 Lightspeed">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Logitech G435 Lightspeed</h3>
+                                <p class="precio"><span class="precio-base">$70.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Auriculares">
+                        <a href="producto/razer black shark v2 pro/index.html" class="producto-img-link">
+                            <img src="cards/razer blackshark v2 pro.webp" alt="Razer Black Shark V2 PRO">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Razer Black Shark V2 PRO</h3>
+                                <p class="precio"><span class="precio-base">$90.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Auriculares">
+                        <a href="producto/weseary hphones/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/weseary.webp" alt="Weseary WG1">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Weseary WG1</h3>
+                                <p class="precio"><span class="precio-base">$36.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Teclado">
+                        <a href="producto/red dragon shiva 98/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/red dragon shiva.webp" alt="Red Dragon Shiva 98">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Red Dragon Shiva 98</h3>
+                                <p class="precio"><span class="precio-base">$46.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+    <article class="producto-item" data-categoria="Mouse">
+        <a href="producto/red dragon m612/index.html" class="producto-img-link">
+            <span class="tag-oferta"><span class="estrella"></span> OFERTA</span>
+            <img src="cards/red dragon m612 predator.webp" alt="Red Dragon M612 Predator">
+        </a>
+        <div class="producto-info">
+            <div class="producto-textos">
+                <h3>Red Dragon M612 Predator</h3>
+                <p class="precio">
+                    <span class="precio-base-oferta">$30.00</span>
+                    <span class="precio-nuevo">$25.00</span>
+                    <span class="discount-tag">-17% OFF</span>
+                </p>
+            </div>
+            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+        </div>
+    </article>
+</div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Auriculares">
+                        <a href="producto/hyperx cloud stinger 2/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/hyperx cloud stinger 2.webp" alt="HyperX Cloud Stinger 2">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>HyperX Cloud Stinger 2</h3>
+                                <p class="precio"><span class="precio-base">$49.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/asus tuf m3 gen 2/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/asus tuf m3.webp" alt="Asus TUF Gaming M3 gen II">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Asus TUF Gaming M3 gen II</h3>
+                                <p class="precio"><span class="precio-base">$50.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Teclado">
+                        <a href="producto/steel series apex 3 tkl/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/steelseries tkl.webp" alt="Steel Series APEX 3 TKL">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Steel Series APEX 3 TKL</h3>
+                                <p class="precio"><span class="precio-base">$50.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/attackshark x11/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/attackshark x11.webp" alt="Attack shark x11">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Attack shark x11</h3>
+                                <p class="precio"><span class="precio-base">$45.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/gamesir nova lite 1/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/nova lite 1.webp" alt="GameSir Nova Lite">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>GameSir Nova Lite</h3>
+                                <p class="precio"><span class="precio-base">$35.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mouse">
+                        <a href="producto/evga x12/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/evga x12.webp" alt="EVGA X12">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>EVGA X12</h3>
+                                <p class="precio"><span class="precio-base">$30.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/easy smx d10/index.html" class="producto-img-link">
+                            <img src="cards/easy smx.webp" alt="Easy SMX D10 Black">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Easy SMX D10 Black</h3>
+                                <p class="precio"><span class="precio-base">$75.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Mando">
+                        <a href="producto/gamesir g7 pro/index.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/gamesir g7 pro.webp" alt="GameSir G7 PRO">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>GameSir G7 PRO</h3>
+                                <p class="precio"><span class="precio-base">$130.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="productos">
+                    <article class="producto-item" data-categoria="Componentes">
+                        <a href="producto/ram ddr4 corsair lpx/2x16.html" class="producto-img-link">
+                            <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
+                            <img src="cards/ram corsair lpx.webp" alt="Ram DDR4 Corsair">
+                        </a>
+                        <div class="producto-info">
+                            <div class="producto-textos">
+                                <h3>Ram DDR4 Corsair Vengeance LPX 2x16</h3>
+                                <p class="precio"><span class="precio-base">$99.00</span></p>
+                            </div>
+                            <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+                        </div>
+                    </article>
+                </div>
+
+            </div> <!-- FIN DE .grid-productos -->
+        </section>
+
+        <!-- SECCIÓN NUESTRO TEAM -->
+<section class="team-section">
+  <div class="team-header">
+    <h2>NUESTRO TEAM</h2>
+    <span class="header-arrow">→</span>
+    <p class="team-subtitle">Los Gamers detrás de Tech City</p>
+  </div>
+
+  <div class="team-grid">
+    
+    <!-- Miembro 1 -->
+    <div class="team-card">
+      <div class="team-img-container">
+        <img src="cards/avatares yo.webp" alt="Nombre del Staff">
+      </div>
+      <div class="team-info">
+        <h3>Fabian / Heath </h3>
+        <p>CEO</p>
+      </div>
+    </div>
+
+    <!-- Miembro 2 -->
+    <div class="team-card">
+      <div class="team-img-container">
+        <img src="cards/avatares adriel.webp" alt="Nombre del Staff">
+      </div>
+      <div class="team-info">
+        <h3>Adriel</h3>
+        <p>Colaborador</p>
+      </div>
+    </div>
+
+    <!-- Miembro 3 -->
+    <div class="team-card">
+      <div class="team-img-container">
+        <img src="cards/avatares team yai.webp" alt="Nombre del Staff">
+      </div>
+      <div class="team-info">
+        <h3>YAI</h3>
+        <p>Modelo</p>
+      </div>
+    </div>
+
+    <!-- Miembro 4 -->
+    <div class="team-card">
+      <div class="team-img-container">
+        <img src="cards/avatares chad gpt.webp" alt="Nombre del Staff">
+      </div>
+      <div class="team-info">
+        <h3>Chad GPT</h3>
+        <p>Assets</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+        <!-- LLAMADA A LA ACCIÓN -->
+<section class="llamada-accion">
+    <span class="cta-eyebrow">// COMUNIDAD Y SOPORTE</span>
+    <h2>¿Buscas algo específico?</h2>
+    <p>Únete a nuestra comunidad para ofertas exclusivas o escríbenos directamente si necesitas ayuda con tu setup.</p>
+    <div class="cta-botones">
+        <a href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?s=cl&p=i&iam=2" class="btn-cta-primario" target="_blank" rel="noopener">Unirse al Grupo</a>
+        <a href="https://wa.me/qr/MKHI67WXDVL7F1" class="btn-cta-secundario" target="_blank" rel="noopener">Contactar</a>
+    </div>
+</section>
+</main>
+
+<footer class="footer-techcity">
+    <div class="footer-contenido">
+        <div class="footer-brand">
+            <span class="footer-logo">TECH<span>CITY</span></span>
+            <p>Hardware, periféricos y setups de alto rendimiento.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Tienda</h4>
+            <ul>
+                <li><a href="index.html#seccion-productos">Todos los productos</a></li>
+                <li><a href="mouse.html">Mouse Gamer</a></li>
+                <li><a href="mando.html">Mando Pro</a></li>
+                <li><a href="auriculares.html">Audífonos Gamers</a></li>
+                <li><a href="teclado.html">Teclado Gamer</a></li>
+                <li><a href="acce.html">Accesorios</a></li>
+                <li><a href="comp.html">Componentes</a></li>
+            </ul>
+        </div>
+        <div class="footer-links">
+            <h4>Soporte</h4>
+            <ul>
+                <li><a href="https://wa.me/qr/MKHI67WXDVL7F1" target="_blank" rel="noopener">WhatsApp</a></li>
+                <li><a href="garantia.html">Garantía</a></li>
+                <li><a href="envios.html">Envíos</a></li>
+                <li><a href="consumer.html">Derechos del consumidor</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 TECH CITY. Todos los derechos reservados.</p>
+        <span class="pixel-heart" aria-hidden="true">
+            <svg viewBox="0 0 11 10" width="14" height="13" fill="currentColor">
+                <rect x="1" y="0" width="3" height="1"/>
+                <rect x="7" y="0" width="3" height="1"/>
+                <rect x="0" y="1" width="5" height="1"/>
+                <rect x="6" y="1" width="5" height="1"/>
+                <rect x="0" y="2" width="11" height="3"/>
+                <rect x="1" y="5" width="9" height="1"/>
+                <rect x="2" y="6" width="7" height="1"/>
+                <rect x="3" y="7" width="5" height="1"/>
+                <rect x="4" y="8" width="3" height="1"/>
+                <rect x="5" y="9" width="1" height="1"/>
+            </svg>
+        </span>
+    </div>
+</footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Animación de aparición para las tarjetas de productos
+            const productos = document.querySelectorAll('.producto-item');
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    } else {
+                        entry.target.classList.remove('visible');
+                    }
+                });
+            }, { threshold: 0.2 });
+            productos.forEach(producto => observer.observe(producto));
+
+            // Animación para los banners de nuevos lanzamientos
+            const lanzamientos = document.querySelectorAll('.lanzamiento');
+            const observerLanzamientos = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animar');
+                    } else {
+                        entry.target.classList.remove('animar');
+                    }
+                });
+            }, { threshold: 0.2 });
+            lanzamientos.forEach((lanzamiento) => observerLanzamientos.observe(lanzamiento));
+
+            // Lógica del carrusel de categorías
+            const scrollContainer = document.getElementById('categoryScroll');
+            const btnPrev = document.querySelector('.nav-arrow.prev');
+            const btnNext = document.querySelector('.nav-arrow.next');
+            
+            if (btnNext && btnPrev && scrollContainer) {
+                btnNext.addEventListener('click', () => {
+                    scrollContainer.scrollBy({ left: 300, behavior: 'smooth' });
+                });
+                btnPrev.addEventListener('click', () => {
+                    scrollContainer.scrollBy({ left: -300, behavior: 'smooth' });
+                });
+            }
+
+            // Lógica de los botones (Pills)
+            const pills = document.querySelectorAll('.category-pill');
+            pills.forEach(pill => {
+                pill.addEventListener('click', function() {
+                    pills.forEach(p => p.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+        });
+    </script>
+    <script>
+        (function () {
+  const header = document.querySelector('.hdr-movil');
+  if (!header) return;
+
+  const toggle  = header.querySelector('.hm-toggle');
+  const menu    = header.querySelector('.hm-menu');
+  const dropBtn = header.querySelector('.hm-drop-btn');
+  const dropItem= header.querySelector('.hm-item-drop');
+  const sub     = header.querySelector('.hm-sub');
+
+  // Abrir/cerrar el menú principal
+  toggle.addEventListener('click', () => {
+    const abierto = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!abierto));
+    if (abierto) {
+      menu.hidden = true;
+      // Al cerrar, reseteamos el acordeón
+      dropBtn.setAttribute('aria-expanded', 'false');
+      sub.style.maxHeight = '0px';
+      dropItem.classList.remove('abierto');
+    } else {
+      menu.hidden = false;
+    }
+  });
+
+  // Acordeón de categorías
+  dropBtn.addEventListener('click', () => {
+    const abierto = dropBtn.getAttribute('aria-expanded') === 'true';
+    dropBtn.setAttribute('aria-expanded', String(!abierto));
+    if (abierto) {
+      sub.style.maxHeight = '0px';
+      dropItem.classList.remove('abierto');
+    } else {
+      sub.style.maxHeight = sub.scrollHeight + 'px';
+      dropItem.classList.add('abierto');
+    }
+  });
+
+  // Cierra el menú al hacer clic en un enlace
+  header.querySelectorAll('.hm-menu a').forEach(a => {
+    a.addEventListener('click', () => {
+      toggle.setAttribute('aria-expanded', 'false');
+      menu.hidden = true;
+      dropBtn.setAttribute('aria-expanded', 'false');
+      sub.style.maxHeight = '0px';
+      dropItem.classList.remove('abierto');
+    });
+  });
+
+  // Cierra el menú si se agranda la pantalla a escritorio
+  window.addEventListener('resize', () => {
+    if (window.innerWidth >= 1025) {
+      toggle.setAttribute('aria-expanded', 'false');
+      menu.hidden = true;
+    }
+  });
+})();
+    </script>
+
+   <!-- SCRIPT DEL BUSCADOR CORREGIDO -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  
+  // 1. Capturamos los productos (leyendo el nuevo atributo data-categoria)
+  const productos = Array.from(document.querySelectorAll('.producto-item')).map(card => {
+    const nombre = card.querySelector('h3')?.textContent.trim() || '';
+    const precio = card.querySelector('.precio, .precio-base, .precio-nuevo')?.textContent.trim() || '';
+    const img = card.querySelector('img')?.src || '';
+    const link = card.querySelector('a.producto-img-link')?.href || '#';
+    
+    // Leemos la categoría del HTML. Si no tiene, ponemos "Tech" por defecto.
+    const categoria = card.getAttribute('data-categoria') || 'Tech';
+    
+    return { nombre, precio, img, link, categoria };
+  });
+
+  // 2. Creamos el contenedor de resultados
+  const contenedor = document.createElement('div');
+  contenedor.id = 'resultadosBusqueda';
+  contenedor.className = 'resultados-busqueda';
+
+  // 3. Función de búsqueda
+  function buscar(termino, wrapperPadre) {
+    const query = termino.toLowerCase().trim();
+    
+    if (query.length < 2) {
+      contenedor.innerHTML = '';
+      contenedor.style.display = 'none';
+      return;
+    }
+
+    const filtrados = productos.filter(p => 
+    p.nombre.toLowerCase().includes(query) || 
+    p.categoria.toLowerCase().includes(query)
+);
+
+    if (filtrados.length === 0) {
+      contenedor.innerHTML = '<p class="sin-resultados">No se encontraron productos.</p>';
+    } else {
+      contenedor.innerHTML = filtrados.map(p => `
+        <a href="${p.link}" class="resultado-item">
+          <img src="${p.img}" alt="${p.nombre}">
+          <div>
+            <h4>${p.nombre}</h4>
+            <div class="resultado-precios">
+              <span class="resultado-categoria">${p.categoria} |</span>
+              <span class="resultado-precio">${p.precio}</span>
+            </div>
+          </div>
+        </a>
+      `).join('');
+    }
+
+    // Movemos el contenedor al buscador que esté activo (móvil o PC)
+    if (!wrapperPadre.contains(contenedor)) {
+      wrapperPadre.appendChild(contenedor);
+    }
+    
+    contenedor.style.display = 'block';
+  }
+
+  // 4. Escuchamos los inputs
+  
+  // Redirigir a busqueda.html?q=... al pulsar Enter
+  ['buscadorMovil', 'buscadorPC'].forEach(id => {
+    const input = document.getElementById(id);
+    if (input) {
+      input.addEventListener('keydown', e => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const termino = e.target.value.trim();
+          if (termino.length > 0) {
+            window.location.href = 'busqueda.html?q=' + encodeURIComponent(termino);
+          }
+        }
+      });
+    }
+  });
+
+  ['buscadorMovil', 'buscadorPC'].forEach(id => {
+    const input = document.getElementById(id);
+    if (input) {
+      input.addEventListener('input', e => {
+        const wrapper = e.target.closest('.hdr-buscador') || e.target.closest('.hm-buscador-fijo');
+        buscar(e.target.value, wrapper);
+      });
+    }
+  });
+
+  // 5. Cerrar resultados al hacer clic fuera
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.hdr-buscador') && !e.target.closest('.hm-buscador-fijo')) {
+      contenedor.style.display = 'none';
+    }
+  });
+});
+</script>
+
+    <!-- SCRIPT PARA OCULTAR EL HEADER AL BAJAR -->
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const header = document.querySelector('.hdr-movil');
+      if (!header) return;
+
+      let lastScrollY = window.scrollY;
+      const umbral = 60; 
+
+      window.addEventListener('scroll', () => {
+        if (window.innerWidth >= 1025) return;
+
+        const currentScrollY = window.scrollY;
+
+        if (currentScrollY < lastScrollY) {
+          header.classList.remove('hdr-oculto');
+        } 
+        else if (currentScrollY > lastScrollY && currentScrollY > umbral) {
+          header.classList.add('hdr-oculto');
+          
+          const toggle = header.querySelector('.hm-toggle');
+          const menu = header.querySelector('.hm-menu');
+          if (toggle && menu && !menu.hidden) {
+            toggle.setAttribute('aria-expanded', 'false');
+            menu.hidden = true;
+          }
+        }
+
+        lastScrollY = currentScrollY;
+      });
+    });
+    </script>
+
+    <script>
+(function () {
+  var btn = document.getElementById('btnCategorias');
+  var menu = document.getElementById('menuCategorias');
+  var texto = document.getElementById('textoCategoriaActiva');
+  if (!btn || !menu) return;
+
+  // El texto del botón es el de la opción marcada como "active"
+  var activa = menu.querySelector('.category-item.active');
+  if (activa && texto) texto.textContent = activa.textContent.trim();
+
+  function abrir(v) { menu.hidden = !v; btn.setAttribute('aria-expanded', v ? 'true' : 'false'); }
+
+  btn.addEventListener('click', function (e) { e.stopPropagation(); abrir(menu.hidden); });
+  document.addEventListener('click', function (e) { if (!menu.contains(e.target)) abrir(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { abrir(false); btn.focus(); } });
+  menu.querySelectorAll('.category-item').forEach(function (a) {
+    a.addEventListener('click', function () { abrir(false); });
+  });
+})();
+</script>
+</body>
+</html>
