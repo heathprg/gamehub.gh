@@ -1739,3 +1739,12 @@ header img {
     padding: 26px 20px;
   }
 }
+
+@media screen and (max-width: 1024px) {
+  #buscadorMovil,
+  #buscadorPC,
+  .hm-buscador-fijo input,
+  .hdr-buscador input {
+    font-size: 16px !important;
+  }
+}
