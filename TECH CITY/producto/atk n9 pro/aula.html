@@ -1,192 +1,1074 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
+<!DOCTYPE html><html lang="es"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AULA SC620 - TECH CITY</title>
     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../header.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;display=swap" rel="stylesheet">
     <link rel="icon" href="https://heathprg.github.io/gamehub.gh/TECH%20CITY/favicon.png"> 
-    <meta property="og:title" content="AULA SC620 - TECH CITY" />
-    <meta property="og:description" content="Mouse Gamer Inalámbrico - Sensor PAW3311, 12,000 DPI, Diseño Honeycomb Ultraligero de 67g, Conectividad Tri-Modo (2.4G/Bluetooth/USB-C), Batería de 400mAh" />
-    <meta property="og:image" content="https://heathprg.github.io/gamehub.gh/TECH%20CITY/cards/aula%20sc620.webp" />
-    <meta property="og:url" content="https://heathprg.github.io/gamehub.gh/TECH%20CITY/producto/aula%20sc620/index.html" />
+    <meta property="og:title" content="AULA SC620 - TECH CITY">
+    <style>
+      /* ESTILOS SECCIÓN DE RESEÑAS (TECH CITY) */
+.product-reviews-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 10px;
+  font-size: 0.9rem;
+  opacity: 0.92;
+  color: inherit;
+  text-decoration: none;
+}
+.product-reviews-top-stars {
+  color: #f5b301;
+  letter-spacing: 1.5px;
+  font-size: 1rem;
+}
+.product-reviews-top-count {
+  font-size: 0.86rem;
+  opacity: 0.88;
+}
+.resenas-avatar-label {
+  font-size: 0.85rem;
+  opacity: 0.88;
+  margin-bottom: -4px;
+}
+.avatar-selector {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.avatar-opcion {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.avatar-opcion input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.avatar-circulo {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  background: rgba(0, 0, 0, 0.35);
+}
+.avatar-circulo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.avatar-opcion input[type="radio"]:checked + .avatar-circulo {
+  border-color: #e11d48;
+  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.28);
+  transform: scale(1.05);
+}
+.resena-autor-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.resena-avatar-img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  flex-shrink: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.seccion-resenas {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 32px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: 'Montserrat', sans-serif;
+}
+.resenas-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.resenas-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+}
+.resenas-resumen {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+.resenas-estrellas-promedio {
+  color: #f5b301;
+  font-size: 1.15rem;
+  letter-spacing: 2px;
+}
+.resenas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 28px;
+  align-items: start;
+}
+@media (max-width: 768px) {
+  .resenas-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.resenas-form-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+}
+.resenas-form-card h3 {
+  margin: 0 0 14px;
+  font-size: 1.05rem;
+}
+.resenas-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.resenas-form input,
+.resenas-form select,
+.resenas-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.25);
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.92rem;
+}
+.resenas-form textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+.resenas-form button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #e11d48;
+  color: #fff;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+.resenas-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.resenas-estado {
+  margin: 4px 0 0;
+  font-size: 0.88rem;
+  min-height: 1.2em;
+}
+.resenas-estado.ok { color: #25d366; }
+.resenas-estado.error { color: #ff5c77; }
+.resenas-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.resena-item {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 12px;
+  padding: 16px;
+}
+.resena-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.resena-autor {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.resena-fecha {
+  font-size: 0.78rem;
+  opacity: 0.65;
+}
+.resena-estrellas {
+  color: #f5b301;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+.resena-comentario {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  opacity: 0.92;
+}
+.resenas-vacio {
+  opacity: 0.75;
+  font-size: 0.95rem;
+}
+    </style>
 </head>
 <body>
-    
 
-    <header>
-         <nav>
-            <div class="logo">
-                <a href="../../index.html"><img src="../../cards/logo tech city big.png" alt=""></a>
-            </div>
-            <ul>
-  <li>
-    <a href="https://www.instagram.com/techcity.cuba/">
-      <img src="../../cards/isnta 2.png" alt="Instagram">
-    </a>
-  </li>
-  <li>
-    <a href="https://wa.me/qr/MKHI67WXDVL7F1">
-      <img src="../../cards/whatsapp.png" alt="WhatsApp">
-    </a>
-  </li>
-  <li>
-    <a href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt">
-      <img src="../../cards/icono de grupo.png" alt="Grupo WhatsApp">
-    </a>
-  </li>
-</ul>
-
+    <!-- HEADER PC -->
+    <div class="hdr-pc">
+      <div class="hdr-in">
+        <a class="hdr-logo" href="../../index.html"><img src="../../cards/logo tech city big.png" alt="Tech City"></a>
+        <nav class="hdr-menu" aria-label="Principal">
+          <ul>
+            <li><a href="../../index.html#nuevos-lanzamientos">Nuevos lanzamientos</a></li>
+            <li class="has-drop">
+              <a href="../../index.html#seccion-productos" aria-haspopup="true">Categorías</a>
+              <ul class="hdr-drop">
+                <li><a href="../../index.html#seccion-productos">Todos los productos</a></li>
+                <li><a href="../../mouse.html">Mouse Gamer</a></li>
+                <li><a href="../../mando.html">Mando Pro</a></li>
+                <li><a href="../../auriculares.html">Audífonos Gamers</a></li>
+                <li><a href="../../teclado.html">Teclado Gamer</a></li>
+                <li><a href="../../acce.html">Accesorios</a></li>
+                <li><a href="../../comp.html">Componentes</a></li>
+              </ul>
+            </li>
+            <li><a href="../../garantia.html">Garantía</a></li>
+            <li><a href="../../index.html#contacto">Contacto</a></li>
+          </ul>
         </nav>
+        <div class="hdr-right">
+          <!-- BUSCADOR PC -->
+          <div class="hdr-buscador">
+            <span class="hdr-buscador-icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10.5" cy="10.5" r="7.5"></circle>
+                <line x1="16" y1="16" x2="21" y2="21"></line>
+              </svg>
+            </span>
+            <input type="text" id="buscadorPC" placeholder="Buscar..." aria-label="Buscar producto">
+          </div>
+          <button type="button" class="hdr-btn" data-abrir-comunidad="" aria-haspopup="dialog">Comunidad</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- HEADER MÓVIL -->
+    <header class="hdr-movil">
+      <nav class="hm-nav">
+        <a class="hm-logo" href="../../index.html">
+          <img src="../../cards/logo tech city big.png" alt="Tech City Logo">
+        </a>
+
+        <button type="button" class="hm-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="hmMenu">
+          <span class="hm-bar"></span>
+          <span class="hm-bar"></span>
+          <span class="hm-bar"></span>
+        </button>
+      </nav>
+
+      <!-- BUSCADOR FIJO EN EL HEADER MÓVIL -->
+      <div class="hm-buscador-fijo">
+        <div class="hm-buscador-input-wrapper">
+          <span class="hm-buscador-icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="10.5" cy="10.5" r="7.5"></circle>
+              <line x1="16" y1="16" x2="21" y2="21"></line>
+            </svg>
+          </span>
+          <input type="text" id="buscadorMovil" placeholder="Buscar producto..." aria-label="Buscar producto">
+        </div>
+      </div>
+
+      <!-- Panel desplegable (Menú) -->
+      <div class="hm-menu" id="hmMenu" hidden="">
+        <ul class="hm-lista">
+          <li><a href="../../index.html#nuevos-lanzamientos">Nuevos lanzamientos</a></li>
+
+          <li class="hm-item-drop">
+            <button type="button" class="hm-drop-btn" aria-expanded="false">
+              Categorías
+              <span class="hm-chevron">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <ul class="hm-sub">
+              <li><a href="../../index.html#seccion-productos">Todos los productos</a></li>
+              <li><a href="../../mouse.html">Mouse Gamer</a></li>
+              <li><a href="../../mando.html">Mando Pro</a></li>
+              <li><a href="../../auriculares.html">Audífonos Gamers</a></li>
+              <li><a href="../../teclado.html">Teclado Gamer</a></li>
+              <li><a href="../../acce.html">Accesorios</a></li>
+              <li><a href="../../comp.html">Componentes</a></li>
+            </ul>
+          </li>
+
+          <li><a href="../../garantia.html">Garantía</a></li>
+          <li><a href="../../index.html#contacto">Contacto</a></li>
+        </ul>
+
+        <div class="hm-footer">
+          <button type="button" class="hm-btn-comunidad" data-abrir-comunidad="">Comunidad</button>
+          <div class="hm-social">
+            <a href="https://www.instagram.com/techcity.cuba/" target="_blank" rel="noopener" aria-label="Instagram">
+              <img src="../../cards/isnta 2.png" alt="Instagram">
+            </a>
+            <a href="https://wa.me/qr/MKHI67WXDVL7F1" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <img src="../../cards/whatsapp.png" alt="WhatsApp">
+            </a>
+            <a href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt" target="_blank" rel="noopener" aria-label="Grupo WhatsApp">
+              <img src="../../cards/icono de grupo.png" alt="Grupo WhatsApp">
+            </a>
+          </div>
+        </div>
+      </div>
     </header>
 
-   <!-- PRODUCT SECTION -->
-<section class="product-container">
-  <div class="product-gallery">
-    <img src="producto.webp" alt="Producto principal" class="main-image" id="mainImage">
-    <div class="thumbnails">
-      <img src="producto.webp" alt="Vista 1" class="thumb">
-      <img src="producto 2.webp" alt="Vista 2" class="thumb">
-      <img src="producto 3.webp" alt="Vista 3" class="thumb">
-      <img src="producto 4.webp" alt="Vista 4" class="thumb">
-      <img src="producto 5.webp" alt="Vista 5" class="thumb">
-      <img src="producto 6.webp" alt="Vista 5" class="thumb">
-      <img src="producto 7.webp" alt="Vista 5" class="thumb">
-      <img src="producto 8.webp" alt="Vista 5" class="thumb">
+    <!-- MODAL COMUNIDAD -->
+    <dialog id="modalComunidad" class="cm-modal" aria-labelledby="cmTitulo">
+      <div class="cm-box">
+        <button type="button" class="cm-cerrar" data-cerrar="" aria-label="Cerrar">×</button>
+        <span class="cm-eyebrow">// Comunidad</span>
+        <h2 class="cm-titulo" id="cmTitulo">Únete a Tech City</h2>
+        <p class="cm-texto">Ofertas exclusivas, novedades y ayuda con tu setup. Elige por dónde quieres hablar con nosotros.</p>
+        <div class="cm-lista">
+          <a class="cm-item cm-item--grupo" href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt" target="_blank" rel="noopener">
+            <span><strong>Grupo de WhatsApp</strong><small>Ofertas exclusivas y novedades</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+          <a class="cm-item" href="https://wa.me/qr/MKHI67WXDVL7F1" target="_blank" rel="noopener">
+            <span><strong>WhatsApp</strong><small>Escríbenos directamente</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+          <a class="cm-item" href="https://www.instagram.com/techcity.cuba/" target="_blank" rel="noopener">
+            <span><strong>Instagram</strong><small>@techcity.cuba</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+        </div>
+      </div>
+    </dialog>
+    <script>
+    (function () {
+      var d = document.getElementById('modalComunidad');
+      if (!d) return;
+      function abrir()  { if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', ''); }
+      function cerrar() { if (typeof d.close === 'function') d.close(); else d.removeAttribute('open'); }
+      document.querySelectorAll('[data-abrir-comunidad]').forEach(function (b) {
+        b.addEventListener('click', function (e) { e.preventDefault(); abrir(); });
+      });
+      document.querySelectorAll('[data-cerrar]').forEach(function (b) { b.addEventListener('click', cerrar); });
+      d.addEventListener('click', function (e) { if (e.target === d) cerrar(); });
+    })();
+    </script>
 
-      
-      
+   <section class="product-container">
+      <div class="product-gallery">
+        <div class="galeria-scroll" id="galeriaScroll"><img src="producto.webp" alt="Vista 1" class="main-image active"><img src="producto 2.webp" alt="Vista 2" class="main-image "><img src="producto 3.webp" alt="Vista 3" class="main-image "><img src="producto 4.webp" alt="Vista 4" class="main-image "><img src="producto 5.webp" alt="Vista 5" class="main-image "><img src="producto 6.webp" alt="Vista 6" class="main-image "><img src="producto 7.webp" alt="Vista 7" class="main-image "><img src="producto 8.webp" alt="Vista 8" class="main-image "></div>
+        <div class="thumbnails-scroll">
+          <div class="thumbnails"><img src="producto.webp" alt="Vista 1" class="thumb active"><img src="producto 2.webp" alt="Vista 2" class="thumb "><img src="producto 3.webp" alt="Vista 3" class="thumb "><img src="producto 4.webp" alt="Vista 4" class="thumb "><img src="producto 5.webp" alt="Vista 5" class="thumb "><img src="producto 6.webp" alt="Vista 6" class="thumb "><img src="producto 7.webp" alt="Vista 7" class="thumb "><img src="producto 8.webp" alt="Vista 8" class="thumb "></div>
+        </div>
+      </div>
+
+      <div class="product-info">
+        <h2 class="product-title">AULA SC620</h2>
+        <a href="#seccion-resenas" class="product-reviews-top" id="product-reviews-top">
+          <span class="product-reviews-top-stars" id="top-reviews-stars">☆☆☆☆☆</span>
+          <span class="product-reviews-top-count" id="top-reviews-count">Cargando reseñas...</span>
+        </a>
+        <p class="product-description">Mouse gaming inalámbrico ultraligero con diseño de panal. Sensor PAW3311 de hasta 12,000 DPI, polling rate de 1000Hz, conectividad tri-modo (2.4G, Bluetooth y USB-C) y batería recargable de 400mAh.</p>
+
+        
+        
+
+        <p class="price">$70.00 USD</p>
+
+        <!-- TARJETA DE MÁS VENDIDO (la app la quita si el producto no está marcado) -->
+        
+
+        <div class="envio-gratis-box">
+            <div class="envio-icono">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="1" y="3" width="15" height="13"></rect>
+                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                    <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                    <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                </svg>
+            </div>
+            <div class="envio-textos">
+                <p class="envio-titulo" id="envio-titulo-dinamico">Calculando fecha de entrega...</p>
+                <p class="envio-subtitulo" id="envio-subtitulo-dinamico">Calculando tiempo restante...</p>
+            </div>
+        </div>
+
+        <button class="add-to-cart" id="btnComprar">COMPRAR AHORA</button>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="caracteristicas">Características</button>
+          <button class="tab" data-tab="especificaciones">Especificaciones</button>
+          <button class="tab" data-tab="promociones">Extra</button>
+        </div>
+
+        <div class="tab-content" id="caracteristicas"><ul><li>Sensor óptico PAW3311: Precisión y seguimiento suave para gaming competitivo</li><li>Hasta 12,000 DPI ajustables: 6 niveles preconfigurados para adaptar la sensibilidad</li><li>Polling rate de 1000Hz: Respuesta ultrarrápida en modo cableado y 2.4G</li><li>Conectividad tri-modo: 2.4GHz inalámbrico, Bluetooth 5.0 y USB-C cableado</li><li>Diseño honeycomb ultraligero: Solo 67g para movimientos rápidos sin fatiga</li><li>Batería recargable de 400mAh: Uso inalámbrico prolongado con carga vía USB-C</li><li>Iluminación RGB personalizable: Efectos dinámicos que se filtran por el panal</li><li>Botones programables y botón Fire dedicado para acciones rápidas en juegos</li></ul></div>
+        <div class="tab-content" id="especificaciones" style="display: none;"><ul><li>Sensor: Óptico PAW3311</li><li>DPI: Ajustable hasta 12,000 (6 niveles)</li><li>Polling Rate: 1000Hz (USB-C / 2.4G), 125Hz (Bluetooth)</li><li>Botones: 7 botones (incluye botón Fire)</li><li>Peso: Aproximadamente 67g</li><li>Batería: 400mAh recargable</li><li>Conexión: 2.4GHz Wireless, Bluetooth 5.0, USB-C cableado</li><li>Compatibilidad: Windows, macOS, Android</li><li>Iluminación: RGB</li><li>Dimensiones: 122 x 64 x 40 mm</li><li>Switches: Huano (vida útil ~20 millones de clics)</li></ul></div>
+        <div class="tab-content" id="promociones" style="display: none;"><ul class="lista-extra">
+        <li id="texto-garantia"> Garantía: 6 meses ✅</li>
+        <li>🎁 Envío gratis (Para entregas a menos de 10km): ✅</li>
+        <li>💳 Pago por transferencia disponible: ❌ </li></ul></div>
+      </div>
+   </section>
+
+   <section class="seccion-similares">
+      <div class="top-header">
+          <h2>PRODUCTOS SIMILARES</h2>
+          <p>Otros auriculares que podrían interesarte</p>
+      </div>
+      <div class="scroll-horizontal" id="contenedor-similares"><a href="../aoc%207009/index.html" class="tarjeta-similar"><div class="img-box"><img src="../../cards/aoc%20auriculares.webp" alt="AOC CM7009"></div><h3>AOC CM7009</h3><p class="precio-similar">$35.00 USD</p></a><a href="../aoc%20captain%20300/index.html" class="tarjeta-similar"><div class="img-box"><img src="../../cards/aoc%20captain%20300.webp" alt="AOC Captain 300"></div><h3>AOC Captain 300</h3><p class="precio-similar">$45.00 USD</p></a><a href="../hyperx%20cloud%20stinger%202/index.html" class="tarjeta-similar"><div class="img-box"><img src="../../cards/hyperx%20cloud%20stinger%202.webp" alt="HyperX Cloud Stinger 2"></div><h3>HyperX Cloud Stinger 2</h3><p class="precio-similar">$49.00 USD</p></a><a href="../logitech%20g%20pro%20x/index.html" class="tarjeta-similar"><div class="img-box"><img src="../../cards/g%20pro%20x.webp" alt="Logitech G Pro X"></div><h3>Logitech G Pro X</h3><p class="precio-similar">$110.00 USD</p></a><a href="../logitech%20g335/index.html" class="tarjeta-similar"><div class="img-box"><img src="../../cards/logitech%20g335.webp" alt="Logitech G335"></div><h3>Logitech G335</h3><p class="precio-similar">$60.00 USD</p></a><a href="../logitech%20g435/index.html" class="tarjeta-similar"><div class="img-box"><img src="../../cards/logitech%20g435.webp" alt="Logitech G435 Lightspeed"></div><h3>Logitech G435 Lightspeed</h3><p class="precio-similar">$70.00 USD</p></a></div>
+   </section>
+
+   <section class="seccion-similares" style="margin-top: 0; border-top: none;">
+      <div class="top-header">
+          <h2 id="titulo-marca">MÁS DE AULA</h2>
+          <p>Descubre otros productos de la marca</p>
+      </div>
+      <div class="scroll-horizontal" id="contenedor-marca"><a href="../aula%20sc620/black.html" class="tarjeta-similar"><div class="img-box"><img src="../../cards/aula%20sc620%20white.webp" alt="AULA SC620"></div><h3>AULA SC620</h3><p class="precio-similar">$42.00 USD</p></a></div>
+   </section>
+
+   <!-- SECCIÓN DE RESEÑAS (SUPABASE) -->
+<section class="seccion-resenas" id="seccion-resenas" data-product-id="atk-n9-pro-aula-html">
+  <div class="resenas-header">
+    <h2>RESEÑAS DE CLIENTES</h2>
+    <div class="resenas-resumen" id="reviews-summary">
+      <span class="resenas-estrellas-promedio" id="reviews-avg-stars">☆☆☆☆☆</span>
+      <span id="reviews-count">Cargando reseñas...</span>
     </div>
   </div>
-  <div class="product-info">
-    <h2 class="product-title">AULA SC620</h2>
-    <p class="product-description">
-      Mouse gaming inalámbrico ultraligero con diseño de panal. Sensor PAW3311 de hasta 12,000 DPI, polling rate de 1000Hz, conectividad tri-modo (2.4G, Bluetooth y USB-C) y batería recargable de 400mAh.
-    </p>
 
-    <div class="color-selector">
-    <input type="radio" name="color" id="negro" value="negro" checked>
-    <label for="negro">
-      <img src="black.webp" alt="Casco negro">
-    </label>
+  <div class="resenas-grid">
+    <div class="resenas-form-card">
+      <h3>Deja tu opinión</h3>
+      <form class="resenas-form" id="review-form">
+        <input type="text" id="author-name" placeholder="Tu nombre" maxlength="60" required="">
+        <span class="resenas-avatar-label">Elige tu avatar</span>
+        <div class="avatar-selector" id="avatar-selector" role="radiogroup" aria-label="Elige tu avatar"></div>
+        <select id="rating" aria-label="Calificación" required="">
+          <option value="5">★★★★★ (5 estrellas)</option>
+          <option value="4">★★★★☆ (4 estrellas)</option>
+          <option value="3">★★★☆☆ (3 estrellas)</option>
+          <option value="2">★★☆☆☆ (2 estrellas)</option>
+          <option value="1">★☆☆☆☆ (1 estrella)</option>
+        </select>
+        <textarea id="comment" placeholder="Cuéntanos qué tal te fue con este producto..." maxlength="600" required=""></textarea>
+        <button type="submit" id="review-submit-btn">Enviar reseña</button>
+        <p class="resenas-estado" id="review-status" aria-live="polite"></p>
+      </form>
+    </div>
 
-    <input type="radio" name="color" id="blanco" value="blanco">
-    <label for="blanco">
-      <a href="white.html"><img src="white.webp" alt="Casco blanco"></a>
-    </label>
-
-  </div>
-
-     <p>
-       <span class="price">$70.00</span>
-        </p>
-        
-    <!-- <p class="price">$70 USD</p> -->
-    <button class="add-to-cart">COMPRAR AHORA</button>
-    <script>
-  const phone = "56135231"; 
-  const productTitle = document.title; 
-  const message = `Hola, me interesa el siguiente producto: ${productTitle}`;
-  const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
-
-  
-  document.querySelector(".add-to-cart").addEventListener("click", function() {
-    window.open(url, "_blank"); 
-  });
-</script>
-
-    <div class="tabs">
-  <button class="tab active" data-tab="caracteristicas">Características</button>
-  <button class="tab" data-tab="especificaciones">Especificaciones</button>
-  <button class="tab" data-tab="promociones">Extra</button>
-</div>
-
-<div class="tab-content" id="caracteristicas">
-  <ul>
-    <li>Sensor óptico PAW3311: Precisión y seguimiento suave para gaming competitivo</li>
-    <li>Hasta 12,000 DPI ajustables: 6 niveles preconfigurados para adaptar la sensibilidad</li>
-    <li>Polling rate de 1000Hz: Respuesta ultrarrápida en modo cableado y 2.4G</li>
-    <li>Conectividad tri-modo: 2.4GHz inalámbrico, Bluetooth 5.0 y USB-C cableado</li>
-    <li>Diseño honeycomb ultraligero: Solo 67g para movimientos rápidos sin fatiga</li>
-    <li>Batería recargable de 400mAh: Uso inalámbrico prolongado con carga vía USB-C</li>
-    <li>Iluminación RGB personalizable: Efectos dinámicos que se filtran por el panal</li>
-    <li>Botones programables y botón Fire dedicado para acciones rápidas en juegos</li>
-  </ul>
-</div>
-
-<div class="tab-content" id="especificaciones" style="display: none;">
-     <ul>
-    <li>Sensor: Óptico PAW3311</li>
-    <li>DPI: Ajustable hasta 12,000 (6 niveles)</li>
-    <li>Polling Rate: 1000Hz (USB-C / 2.4G), 125Hz (Bluetooth)</li>
-    <li>Botones: 7 botones (incluye botón Fire)</li>
-    <li>Peso: Aproximadamente 67g</li>
-    <li>Batería: 400mAh recargable</li>
-    <li>Conexión: 2.4GHz Wireless, Bluetooth 5.0, USB-C cableado</li>
-    <li>Compatibilidad: Windows, macOS, Android</li>
-    <li>Iluminación: RGB</li>
-    <li>Dimensiones: 122 x 64 x 40 mm</li>
-    <li>Switches: Huano (vida útil ~20 millones de clics)</li>
-</ul>
-
-</div>
-
-<div class="tab-content" id="promociones" style="display: none;">
-  <ul>
-    <li>🛡️ Garantía: 3 meses ✅</li>
-    <li>🎁 Envío gratis: ✅</li>
-    <li>💳 Pago por transferencia disponible: ❌ </li>
-    <li>Link de Descarga del software </li>
-  </ul>
-</div>
-
+    <div class="resenas-lista" id="reviews-list">
+      <p class="resenas-vacio">Cargando reseñas...</p>
+    </div>
   </div>
 </section>
 
-
-
+            <footer class="footer-techcity">
+        <div class="footer-contenido">
+            <div class="footer-brand">
+                <span class="footer-logo">TECH<span>CITY</span></span>
+                <p>Hardware, periféricos y setups de alto rendimiento. Eleva tu experiencia gamer con nosotros.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Tienda</h4>
+                <ul>
+                    <li><a href="../../index.html">Inicio</a></li>
+                    <li><a href="../../mouse.html">Mouses</a></li>
+                    <li><a href="../../teclado.html">Teclados</a></li>
+                    <li><a href="../../auriculares.html">Audífonos</a></li>
+                    <li><a href="../../mando.html">Mandos Pro</a></li>
+                    <li><a href="../../acce.html">Accesorios</a></li>
+                    <li><a href="../../comp.html">Componentes</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="https://wa.me/56135231" target="_blank" rel="noopener">Contacto</a></li>
+                    <li><a href="../../garantia.html">Garantía</a></li>
+                    <li><a href="../../envios.html">Envíos y Entregas</a></li>
+                    <li><a href="../../consumer.html">Derechos del consumidor</a></li>
+                </ul>
+            </div>
+        </div>
         
-    </main>
-
-    <footer>
-        <p>&copy; 2025 TECH CITY. Todos los derechos reservados.</p>
-        <ul>
-             <li><a href="consumer/index.html">Derechos del consumidor</a></li>
-            <li><a href="#">Términos de Servicio</a></li>
-        </ul>
+        <div class="footer-bottom">
+            <p>© 2025 TECH CITY. Todos los derechos reservados.</p>
+            <p class="footer-hecho">Hecho con <svg class="pixel-heart" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5.75 4.5h5V7h2.5V4.5h5V7h2.5v5h-2.5v2.5h-2.5V17h-2.5v2.5h-2.5V17h-2.5v-2.5h-2.5V12h-2.5V7h2.5Z"></path></svg> para gamers</p>
+        </div>
     </footer>
 
+    <div class="modal-checkout" id="modalCheckout">
+        <div class="modal-contenido">
+            <span class="modal-cerrar" id="cerrarModal">×</span>
+            <h3>Resumen de tu Pedido</h3>
+            <p>Estás a punto de reservar este producto:</p>
+            
+            <div class="modal-producto">
+                <img src="" alt="Producto" id="modalImagen">
+                <div>
+                    <h4 id="modalNombre">Producto</h4>
+                    <p id="modalPrecio">$0.00 USD</p>
+                </div>
+            </div>
+
+            <div class="modal-beneficios">
+                <p>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#25d366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    <span id="modal-garantia">Garantía: Calculando...</span>
+                </p>
+                <p>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#25d366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                    <span>Envío Gratis (Menos de 10km)</span>
+                </p>
+                <p>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#25d366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                    <span>Aceptamos pago en USD, EUR, CUP (tasa de cambio propia)</span>
+                </p>
+            </div>
+
+            <p class="modal-aviso-final">Serás redirigido a WhatsApp para coordinar los detalles de tu entrega.</p>
+
+            <a href="#" id="btnFinalWhatsApp" class="btn-whatsapp-final" target="_blank">
+                <span>Confirmar Reserva</span>
+                <svg viewBox="0 0 448 512" width="20" height="20" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path></svg>
+            </a>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+          const galeria = document.getElementById('galeriaScroll');
+          const mainImages = document.querySelectorAll('.main-image');
+          const thumbnails = document.querySelectorAll('.thumb');
+
+          if (thumbnails.length > 0) {
+              thumbnails[0].classList.add('active');
+          }
+
+          thumbnails.forEach((thumb, index) => {
+              thumb.addEventListener('click', () => {
+                  thumbnails.forEach(t => t.classList.remove('active'));
+                  thumb.classList.add('active');
+                  mainImages.forEach(img => img.classList.remove('active'));
+                  mainImages[index].classList.add('active');
+                  if (window.innerWidth <= 768) {
+                      const targetImage = mainImages[index];
+                      galeria.scrollTo({
+                          left: targetImage.offsetLeft - galeria.offsetLeft,
+                          behavior: 'smooth'
+                      });
+                  }
+              });
+          });
+
+          if (galeria) {
+              galeria.addEventListener('scroll', () => {
+                  if (window.innerWidth > 768) return; 
+                  const scrollPosition = galeria.scrollLeft + (galeria.clientWidth / 2);
+                  mainImages.forEach((img, index) => {
+                      const imgCenter = img.offsetLeft + (img.clientWidth / 2);
+                      if (Math.abs(scrollPosition - imgCenter) < img.clientWidth / 2) {
+                          thumbnails.forEach(t => t.classList.remove('active'));
+                          if (thumbnails[index]) thumbnails[index].classList.add('active');
+                      }
+                  });
+              });
+          }
+      });
+    </script>
 
     <script>
-  const mainImage = document.getElementById('mainImage');
-  const thumbnails = document.querySelectorAll('.thumb');
+      const tabs = document.querySelectorAll('.tab');
+      const contents = document.querySelectorAll('.tab-content');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+          contents.forEach(content => content.style.display = 'none');
+          const target = tab.getAttribute('data-tab');
+          document.getElementById(target).style.display = 'block';
+        });
+      });
+    </script>
 
-  thumbnails.forEach(thumb => {
-    thumb.addEventListener('click', () => {
-      mainImage.src = thumb.src;
-    });
-  });
-</script>
+    <script>
+        function configurarProducto() {
+            const precioElemento = document.querySelector('.price');
+            const titulo = document.getElementById('envio-titulo-dinamico');
+            const subtitulo = document.getElementById('envio-subtitulo-dinamico');
+            if (!precioElemento || !titulo || !subtitulo) return;
 
-<script>
-  const tabs = document.querySelectorAll('.tab');
-  const contents = document.querySelectorAll('.tab-content');
+            const ahora = new Date();
+            const horaCorte = new Date();
+            horaCorte.setHours(17, 30, 0, 0); 
 
-  tabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      // Quitar clase activa de todos los botones
-      tabs.forEach(t => t.classList.remove('active'));
-      tab.classList.add('active');
+            if (ahora >= horaCorte) {
+                titulo.innerHTML = 'Recíbelo <strong>mañana</strong>';
+                subtitulo.innerHTML = 'Tu pedido será procesado a primera hora.';
+            } else {
+                const diferencia = horaCorte - ahora;
+                const horasRestantes = Math.floor(diferencia / (1000 * 60 * 60));
+                const minutosRestantes = Math.floor((diferencia % (1000 * 60 * 60)) / (1000 * 60));
+                titulo.innerHTML = 'Recíbelo <strong>hoy mismo</strong>';
+                if (horasRestantes > 0) {
+                    subtitulo.innerHTML = `Pide en las próximas <strong>${horasRestantes}h ${minutosRestantes}m</strong> - Envío Gratis (Menos de 10km)`;
+                } else {
+                    subtitulo.innerHTML = `¡Date prisa! Quedan <strong>${minutosRestantes}m</strong> - Envío Gratis (Menos de 10km)`;
+                }
+            }
 
-      // Ocultar todos los contenidos
-      contents.forEach(content => content.style.display = 'none');
+            const precioTexto = precioElemento.innerText;
+            const numeroPrecio = parseFloat(precioTexto.replace(/[^0-9.]/g, ''));
+            let mesesGarantia = (numeroPrecio >= 60) ? "6 meses" : "3 meses";
+            
+            const textoGarantia = document.getElementById('texto-garantia');
+            if (textoGarantia) textoGarantia.innerText = ` Garantía: ${mesesGarantia} ✅`;
+            
+            const modalGarantia = document.getElementById('modal-garantia');
+            if (modalGarantia) modalGarantia.innerText = ` Garantía: ${mesesGarantia}`;
+        }
+        configurarProducto();
+        setInterval(configurarProducto, 60000);
+    </script>
 
-      // Mostrar el contenido correspondiente
-      const target = tab.getAttribute('data-tab');
-      document.getElementById(target).style.display = 'block';
-    });
-  });
-</script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btnComprar = document.getElementById('btnComprar');
+            const modal = document.getElementById('modalCheckout');
+            const btnCerrar = document.getElementById('cerrarModal');
+            const btnFinal = document.getElementById('btnFinalWhatsApp');
+            
+            if (!btnComprar || !modal) return;
 
-</body>
-</html>
+            btnComprar.addEventListener('click', () => {
+                const nombreProducto = document.querySelector('.product-title').innerText;
+                const precioProducto = document.querySelector('.price').innerText;
+                const imgProducto = document.querySelector('.main-image').src; 
+                const phone = "56135231";
+
+                document.getElementById('modalNombre').innerText = nombreProducto;
+                document.getElementById('modalPrecio').innerText = precioProducto;
+                document.getElementById('modalImagen').src = imgProducto;
+                
+                const mensaje = `Hola, me interesa el siguiente producto:\n\n📦 *${nombreProducto}*\n💰 Precio: ${precioProducto}`;
+                const url = `https://wa.me/${phone}?text=${encodeURIComponent(mensaje)}`;
+                
+                btnFinal.href = url;
+                modal.classList.add('activo');
+            });
+
+            btnCerrar.addEventListener('click', () => {
+                modal.classList.remove('activo');
+            });
+
+            window.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.remove('activo');
+                }
+            });
+        });
+    </script>
+
+    <!-- MENÚ MÓVIL -->
+    <script>
+    (function () {
+      const header = document.querySelector('.hdr-movil');
+      if (!header) return;
+      const toggle   = header.querySelector('.hm-toggle');
+      const menu     = header.querySelector('.hm-menu');
+      const dropBtn  = header.querySelector('.hm-drop-btn');
+      const dropItem = header.querySelector('.hm-item-drop');
+      const sub      = header.querySelector('.hm-sub');
+
+      function resetAcordeon() {
+        dropBtn.setAttribute('aria-expanded', 'false');
+        sub.style.maxHeight = '0px';
+        dropItem.classList.remove('abierto');
+      }
+
+      toggle.addEventListener('click', () => {
+        const abierto = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!abierto));
+        if (abierto) { menu.hidden = true; resetAcordeon(); }
+        else { menu.hidden = false; }
+      });
+
+      dropBtn.addEventListener('click', () => {
+        const abierto = dropBtn.getAttribute('aria-expanded') === 'true';
+        dropBtn.setAttribute('aria-expanded', String(!abierto));
+        if (abierto) { sub.style.maxHeight = '0px'; dropItem.classList.remove('abierto'); }
+        else { sub.style.maxHeight = sub.scrollHeight + 'px'; dropItem.classList.add('abierto'); }
+      });
+
+      header.querySelectorAll('.hm-menu a').forEach(a => {
+        a.addEventListener('click', () => {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.hidden = true;
+          resetAcordeon();
+        });
+      });
+
+      window.addEventListener('resize', () => {
+        if (window.innerWidth >= 1025) {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.hidden = true;
+        }
+      });
+    })();
+    </script>
+
+    <!-- BUSCADOR (lee las tarjetas del index.html de la tienda) -->
+    <script>
+    (function () {
+      const urlIndex = new URL('../../index.html', window.location.href);
+      let productos = null, cargando = null;
+
+      function cargar() {
+        if (productos) return Promise.resolve(productos);
+        if (!cargando) {
+          cargando = fetch(urlIndex)
+            .then(r => r.text())
+            .then(html => {
+              const doc = new DOMParser().parseFromString(html, 'text/html');
+              productos = Array.from(doc.querySelectorAll('.producto-item')).map(card => {
+                const a = card.querySelector('a.producto-img-link');
+                const img = card.querySelector('img');
+                return {
+                  nombre: card.querySelector('h3')?.textContent.trim() || '',
+                  precio: card.querySelector('.precio-nuevo, .precio-base')?.textContent.trim() || '',
+                  img: img ? new URL(img.getAttribute('src'), urlIndex).href : '',
+                  link: a ? new URL(a.getAttribute('href'), urlIndex).href : '#',
+                  categoria: card.getAttribute('data-categoria') || 'Tech'
+                };
+              });
+              return productos;
+            })
+            .catch(() => { cargando = null; return []; });
+        }
+        return cargando;
+      }
+
+      const contenedor = document.createElement('div');
+      contenedor.id = 'resultadosBusqueda';
+      contenedor.className = 'resultados-busqueda';
+
+      async function buscar(termino, wrapper) {
+        const query = termino.toLowerCase().trim();
+        if (query.length < 2) {
+          contenedor.innerHTML = '';
+          contenedor.style.display = 'none';
+          return;
+        }
+        const lista = await cargar();
+        const filtrados = lista.filter(p =>
+          p.nombre.toLowerCase().includes(query) || p.categoria.toLowerCase().includes(query)
+        );
+        if (filtrados.length === 0) {
+          contenedor.innerHTML = '<p class="sin-resultados">No se encontraron productos.</p>';
+        } else {
+          contenedor.innerHTML = filtrados.map(p => `
+            <a href="${p.link}" class="resultado-item">
+              <img src="${p.img}" alt="${p.nombre}">
+              <div>
+                <h4>${p.nombre}</h4>
+                <div class="resultado-precios">
+                  <span class="resultado-categoria">${p.categoria} |</span>
+                  <span class="resultado-precio">${p.precio}</span>
+                </div>
+              </div>
+            </a>
+          `).join('');
+        }
+        if (!wrapper.contains(contenedor)) wrapper.appendChild(contenedor);
+        contenedor.style.display = 'block';
+      }
+
+      ['buscadorMovil', 'buscadorPC'].forEach(id => {
+        const input = document.getElementById(id);
+        if (!input) return;
+        input.addEventListener('input', e => {
+          const wrapper = e.target.closest('.hdr-buscador') || e.target.closest('.hm-buscador-fijo');
+          buscar(e.target.value, wrapper);
+        });
+      });
+
+      document.addEventListener('click', e => {
+        if (!e.target.closest('.hdr-buscador') && !e.target.closest('.hm-buscador-fijo')) {
+          contenedor.style.display = 'none';
+        }
+      });
+    })();
+    </script>
+
+    <!-- OCULTAR HEADER MÓVIL AL BAJAR -->
+    <script>
+    (function () {
+      const header = document.querySelector('.hdr-movil');
+      if (!header) return;
+      let lastScrollY = window.scrollY;
+      const umbral = 60;
+
+      window.addEventListener('scroll', () => {
+        if (window.innerWidth >= 1025) return;
+        const currentScrollY = window.scrollY;
+
+        if (currentScrollY < lastScrollY) {
+          header.classList.remove('hdr-oculto');
+        } else if (currentScrollY > lastScrollY && currentScrollY > umbral) {
+          header.classList.add('hdr-oculto');
+          const toggle = header.querySelector('.hm-toggle');
+          const menu = header.querySelector('.hm-menu');
+          if (toggle && menu && !menu.hidden) {
+            toggle.setAttribute('aria-expanded', 'false');
+            menu.hidden = true;
+          }
+        }
+        lastScrollY = currentScrollY;
+      });
+    })();
+    </script>
+
+    <!-- SELECTOR DE COLOR -->
+    <script>
+    (function () {
+      const sel = document.getElementById('color-select');
+      const radios = Array.from(document.querySelectorAll('.color-selector input[type="radio"]'));
+      if (!sel && radios.length === 0) return;
+
+      if (sel) sel.addEventListener('change', () => { if (sel.value) window.location.href = sel.value; });
+      radios.forEach(r => r.addEventListener('change', () => { if (r.checked && r.value) window.location.href = r.value; }));
+
+      window.addEventListener('pageshow', () => {
+        if (sel) {
+          const i = Array.from(sel.options).findIndex(o => o.defaultSelected);
+          if (i >= 0) sel.selectedIndex = i;
+        }
+        radios.forEach(r => { r.checked = r.defaultChecked; });
+      });
+    })();
+    </script>
+
+    <script type="module">
+      import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+      const SUPABASE_URL = 'https://gzvtzmvgcnvygbmmgyhx.supabase.co';
+      const SUPABASE_ANON_KEY = 'sb_publishable_J0desPbIol1F0vYDkzFeGQ_iAlVn3sc';
+
+      const AVATAR_OPTIONS = [
+        { id: 'avatares-mb', label: 'avatares mb', src: '../../avatares/avatares%20mb.webp' },
+        { id: 'avatares-mw', label: 'avatares mw', src: '../../avatares/avatares%20mw.webp' },
+        { id: 'avatares-wm', label: 'avatares wm', src: '../../avatares/avatares%20wm.webp' },
+        { id: 'avatares-ww', label: 'avatares ww', src: '../../avatares/avatares%20ww.webp' }
+      ];
+      const DEFAULT_AVATAR_ID = AVATAR_OPTIONS[0].id;
+
+      const seccionResenas = document.getElementById('seccion-resenas');
+      const rawProductId = seccionResenas?.dataset.productId?.trim();
+      const slugDesdeRuta = decodeURIComponent(window.location.pathname.split('/').filter(Boolean).slice(-2, -1)[0] || '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-|-$/g, '');
+      const slugDesdeTitulo = document.title
+        .replace(/\s*-\s*TECH CITY.*/i, '')
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-|-$/g, '');
+      const PRODUCT_ID = (rawProductId && rawProductId !== 'ID_DEL_PRODUCTO')
+        ? rawProductId
+        : (slugDesdeRuta || slugDesdeTitulo || 'producto');
+
+      const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+      function getAvatarById(avatarId) {
+        return AVATAR_OPTIONS.find((a) => a.id === avatarId) || AVATAR_OPTIONS[0];
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replaceAll('&', '&amp;')
+          .replaceAll('<', '&lt;')
+          .replaceAll('>', '&gt;')
+          .replaceAll('"', '&quot;')
+          .replaceAll("'", '&#039;');
+      }
+
+      function formatearFecha(iso) {
+        if (!iso) return '';
+        return new Date(iso).toLocaleDateString('es-ES', {
+          year: 'numeric',
+          month: 'short',
+          day: 'numeric'
+        });
+      }
+
+      function renderSelectorAvatares() {
+        const contenedor = document.getElementById('avatar-selector');
+        if (!contenedor || contenedor.children.length > 0) return;
+
+        contenedor.innerHTML = AVATAR_OPTIONS.map((av, idx) => `
+          <label class="avatar-opcion" title="${escapeHtml(av.label)}">
+            <input type="radio" name="avatar_choice" value="${escapeHtml(av.id)}" ${idx === 0 ? 'checked' : ''}>
+            <span class="avatar-circulo"><img src="${escapeHtml(av.src)}" alt="${escapeHtml(av.label)}"></span>
+          </label>
+        `).join('');
+      }
+
+      export async function cargarReseñas(productId) {
+        const listaEl = document.getElementById('reviews-list');
+        const countEl = document.getElementById('reviews-count');
+        const avgStarsEl = document.getElementById('reviews-avg-stars');
+        const topStarsEl = document.getElementById('top-reviews-stars');
+        const topCountEl = document.getElementById('top-reviews-count');
+
+        const { data, error } = await supabase
+          .from('reviews')
+          .select('id, author_name, avatar_id, rating, comment, created_at')
+          .eq('product_id', productId)
+          .order('created_at', { ascending: false });
+
+        if (error) {
+          console.error('Error cargando reseñas:', error.message);
+          listaEl.innerHTML = '<p class="resenas-vacio">No se pudieron cargar las reseñas en este momento.</p>';
+          countEl.textContent = 'Sin datos';
+          if (topCountEl) topCountEl.textContent = 'Sin datos';
+          return [];
+        }
+
+        if (!data || data.length === 0) {
+          avgStarsEl.textContent = '☆☆☆☆☆';
+          countEl.textContent = '0 reseñas';
+          if (topStarsEl) topStarsEl.textContent = '☆☆☆☆☆';
+          if (topCountEl) topCountEl.textContent = '0 reseñas';
+          listaEl.innerHTML = '<p class="resenas-vacio">Aún no hay reseñas para este producto. ¡Sé el primero en opinar!</p>';
+          return [];
+        }
+
+        const promedio = data.reduce((acc, r) => acc + Number(r.rating || 0), 0) / data.length;
+        const redondeado = Math.round(promedio);
+        const estrellasTexto = '★'.repeat(redondeado) + '☆'.repeat(5 - redondeado);
+        const resumenTexto = `${promedio.toFixed(1)} (${data.length} ${data.length === 1 ? 'reseña' : 'reseñas'})`;
+        avgStarsEl.textContent = estrellasTexto;
+        countEl.textContent = resumenTexto;
+        if (topStarsEl) topStarsEl.textContent = estrellasTexto;
+        if (topCountEl) topCountEl.textContent = resumenTexto;
+
+        listaEl.innerHTML = data
+          .map((r) => {
+            const estrellas = '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
+            const avatar = getAvatarById(r.avatar_id);
+            return `
+              <article class="resena-item">
+                <div class="resena-item-top">
+                  <div class="resena-autor-wrap">
+                    <img class="resena-avatar-img" src="${escapeHtml(avatar.src)}" alt="${escapeHtml(avatar.label)}">
+                    <span class="resena-autor">${escapeHtml(r.author_name)}</span>
+                  </div>
+                  <span class="resena-fecha">${escapeHtml(formatearFecha(r.created_at))}</span>
+                </div>
+                <div class="resena-estrellas" aria-label="${r.rating} de 5 estrellas">${estrellas}</div>
+                <p class="resena-comentario">${escapeHtml(r.comment)}</p>
+              </article>
+            `;
+          })
+          .join('');
+
+        return data;
+      }
+
+      export async function enviarReseña({ productId, authorName, avatarId, rating, comment }) {
+        const cleanName = authorName.trim();
+        const cleanComment = comment.trim();
+        const numericRating = Number(rating);
+        const cleanAvatar = getAvatarById(avatarId).id;
+
+        if (!cleanName || !cleanComment || numericRating < 1 || numericRating > 5) {
+          throw new Error('Completa todos los campos con una calificación válida del 1 al 5.');
+        }
+
+        const { error } = await supabase.from('reviews').insert([
+          {
+            product_id: productId,
+            author_name: cleanName,
+            avatar_id: cleanAvatar,
+            rating: numericRating,
+            comment: cleanComment,
+            approved: false
+          }
+        ]);
+
+        if (error) {
+          throw new Error(error.message);
+        }
+      }
+
+      renderSelectorAvatares();
+
+      const form = document.getElementById('review-form');
+      const statusEl = document.getElementById('review-status');
+      const submitBtn = document.getElementById('review-submit-btn');
+
+      if (form) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          statusEl.className = 'resenas-estado';
+          statusEl.textContent = 'Enviando reseña...';
+          submitBtn.disabled = true;
+
+          const selectedAvatar =
+            form.querySelector('input[name="avatar_choice"]:checked')?.value || DEFAULT_AVATAR_ID;
+
+          try {
+            await enviarReseña({
+              productId: PRODUCT_ID,
+              authorName: document.getElementById('author-name').value,
+              avatarId: selectedAvatar,
+              rating: document.getElementById('rating').value,
+              comment: document.getElementById('comment').value
+            });
+            form.reset();
+            const defaultRadio = form.querySelector(`input[name="avatar_choice"][value="${DEFAULT_AVATAR_ID}"]`);
+            if (defaultRadio) defaultRadio.checked = true;
+            statusEl.className = 'resenas-estado ok';
+            statusEl.textContent = '¡Gracias! Tu reseña fue enviada y aparecerá tras ser aprobada.';
+          } catch (err) {
+            statusEl.className = 'resenas-estado error';
+            statusEl.textContent = 'No se pudo enviar: ' + err.message;
+          } finally {
+            submitBtn.disabled = false;
+          }
+        });
+      }
+
+      cargarReseñas(PRODUCT_ID);
+    </script>
+
+
+
+</body></html>
