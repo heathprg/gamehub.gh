@@ -8,67 +8,53 @@
     <link rel="icon" href="favicon.png"> 
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
     <meta property="og:title" content="TECH CITY - Tienda Online de Periféricos y PC Gamer " />
-  <meta property="og:description" content="Tu setup merece lo mejor y nosotros lo tenemos." />
-  <meta property="og:image" content="https://heathprg.github.io/gamehub.gh/TECH%20CITY/logo.png" />
-  <meta property="og:url" content="https://heathprg.github.io/gamehub.gh/TECH%20CITY/index.html" />
-    </head>
+    <meta property="og:description" content="Tu setup merece lo mejor y nosotros lo tenemos." />
+    <meta property="og:image" content="https://heathprg.github.io/gamehub.gh/TECH%20CITY/logo.png" />
+    <meta property="og:url" content="https://heathprg.github.io/gamehub.gh/TECH%20CITY/index.html" />
+</head>
 
 <body>
     <header>
         <nav>
             <div class="logo">
-                <a href="index.html"><img src="cards\logo tech city big.png" alt=""></a>
+                <a href="index.html"><img src="cards/logo tech city big.png" alt=""></a>
             </div>
             <ul>
                 <li><a href="https://www.instagram.com/techcity.cuba/"><img src="cards/isnta 2.png" alt=""></a></li>
                 <li><a href="https://wa.me/qr/MKHI67WXDVL7F1"><img src="cards/whatsapp.png"></a></li>
                 <li><a href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt"><img src="cards/icono de grupo.png"></a></li>
-                
-                
             </ul>
         </nav>
-        
     </header>
 
     <main>
+        <!-- CARRUSEL -->
+        <section class="carrusel">
+            <div class="carrusel-inner">
+                <a href="index.html">
+                    <img src="cards/tech city banner 2026 final nueva medida copia.webp" alt="Fondo Ofertas" class="fondo">
+                </a>
+            </div>
+        </section>
 
-        
-        
-       <section class="carrusel">
-  <div class="carrusel-inner">
-    <a href="ofertas.html">
-      <img src="cards/tech city banner.webp" alt="Fondo" class="fondo">
-    </a>
+        <!-- CARRUSEL MÓVIL -->
+        <section class="carrusel-movil">
+            <div class="carrusel-inner-movil">
+                <a href="index.html">
+                    <img class="fondo-movil" src="cards/tech city banner 2026 final nueva medida cell.webp" alt="Fondo Ofertas Móvil">
+                </a>
+            </div>
+        </section>
 
-  </div>
-</section>
-
-
-           <section class="carrusel-movil">
-  <div class="carrusel-inner-movil">
-    <a href="ofertas.html">
-      <img class="fondo-movil" src="cards/tech city ofertas banner cell.webp" alt="Fondo ">
-    </a>
-    
-
-  </div>
-</section>
-
-            <section class="productos-section" id="seccion-productos">
-             
+<section class="productos-section" id="seccion-productos">
   
 <div class="category-slider-container">
-  <!-- Botón Izquierda -->
   <button class="nav-arrow prev" aria-label="Anterior">
     <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
   </button>
 
-  <!-- Lista de Categorías -->
   <div class="category-scroll" id="categoryScroll">
-    <!-- El botón con la clase "active" es el que se ve rojo -->
-     
     <a href="#" class="category-pill active">Componentes</a>
-    <!-- <a href="ofertas.html#seccion-productos" class="category-pill">Ofertas</a> -->
     <a href="index.html#seccion-productos" class="category-pill">Todos los productos</a>
     <a href="mando.html#seccion-productos" class="category-pill">Mando Pro</a>
     <a href="mouse.html#seccion-productos" class="category-pill">Mouse Gamer</a>
@@ -77,7 +63,6 @@
     <a href="acce.html#seccion-productos" class="category-pill">Accesorios</a>
   </div>
 
-  <!-- Botón Derecha -->
   <button class="nav-arrow next" aria-label="Siguiente">
     <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
   </button>
@@ -87,90 +72,128 @@
 
     <div class="productos">
   <article class="producto-item">
-    <a href="producto/ram ddr4 corsair lpx  2x8/index.html">
+    <a href="producto/ram ddr4 corsair lpx 2x8/index.html" class="producto-img-link">
       <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
       <img src="cards/ram corsair lpx.webp" alt="Producto">
     </a>
-    <h3>Ram DDR4 Corsair Vengeance LPX 2x8 GB </h3>
-    <p class="precio">
-      <span class="precio-base">$50.00</span>
-    </p>
+    <div class="producto-info">
+      <div class="producto-textos">
+        <h3>Ram DDR4 Corsair Vengeance LPX 2x8 GB</h3>
+        <p class="precio"><span class="precio-base">$50.00</span></p>
+      </div>
+      <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+    </div>
   </article>
 </div>
 
 <div class="productos">
   <article class="producto-item">
-    <a href="producto/ram ddr4 corsair rgb 2x8/index.html">
+    <a href="producto/ram ddr4 corsair rgb 2x8/index.html" class="producto-img-link">
       <span class="tag"><span class="estrella"></span> NUEVO EN TC</span>
       <img src="cards/comp gris 2.webp" alt="Producto">
     </a>
-    <h3>Ram DDR4 Corsair Vengeance RGB 2x8 GB </h3>
-    <p class="precio">
-      <span class="precio-base">$60.00</span>
-    </p>
+    <div class="producto-info">
+      <div class="producto-textos">
+        <h3>Ram DDR4 Corsair Vengeance RGB 2x8 GB</h3>
+        <p class="precio"><span class="precio-base">$60.00</span></p>
+      </div>
+      <button class="btn-carrito" aria-label="Añadir al carrito">+</button>
+    </div>
   </article>
 </div>
-  
-    </section>
 
+  </div> <!-- Cierre de grid-productos -->
+</section>
 
+<!-- SECCIÓN NUESTRO TEAM -->
+<section class="team-section">
+  <div class="team-header">
+    <h2>NUESTRO TEAM</h2>
+    <span class="header-arrow">→</span>
+    <p class="team-subtitle">Los Gamers detrás de Tech City</p>
+  </div>
+
+  <div class="team-grid">
     
-
-
-    <section class="nuevos-lanzamientos">
-  <h2>Nuevos Lanzamientos</h2>
-  <p class="subtitulo">Descubre lo más novedoso de Tech City</p>
-
-  <div class="grid-lanzamientos">
-    <div class="lanzamiento">
-      <a href="producto/gamesir cyclone 2/index.html"><img src="cards/cyclone banner.webp" alt="Banner 1"></a>
-      <div class="contenido">
-       
+    <!-- Miembro 1 -->
+    <div class="team-card">
+      <div class="team-img-container">
+        <img src="cards/avatares yo.webp" alt="Nombre del Staff">
+      </div>
+      <div class="team-info">
+        <h3>Fabian / Heath </h3>
+        <p>CEO</p>
       </div>
     </div>
 
-    <div class="lanzamiento">
-      <a href="producto/redragon H878/index.html"><img src="cards/banner h878.webp" alt="Banner 2"></a>
-      <div class="contenido">
+    <!-- Miembro 2 -->
+    <div class="team-card">
+      <div class="team-img-container">
+        <img src="cards/avatares adriel.webp" alt="Nombre del Staff">
+      </div>
+      <div class="team-info">
+        <h3>Adriel</h3>
+        <p>Colaborador</p>
+      </div>
+    </div>
+
+    <!-- Miembro 3 -->
+    <div class="team-card">
+      <div class="team-img-container">
+        <img src="cards/avatares team yai.webp" alt="Nombre del Staff">
+      </div>
+      <div class="team-info">
+        <h3>YAI</h3>
+        <p>Modelo</p>
+      </div>
+    </div>
+
+    <!-- Miembro 4 -->
+    <div class="team-card">
+      <div class="team-img-container">
+        <img src="cards/avatares chad gpt.webp" alt="Nombre del Staff">
+      </div>
+      <div class="team-info">
+        <h3>Chad GPT</h3>
+        <p>Assets</p>
       </div>
     </div>
   </div>
 </section>
 
-<script>
-  
-</script>
+        
 
-
-    <!-- Agrega más productos aquí -->
-  </div>
+        <!-- LLAMADA A LA ACCIÓN -->
+<section class="llamada-accion">
+    <span class="cta-eyebrow">// COMUNIDAD Y SOPORTE</span>
+    <h2>¿Buscas algo específico?</h2>
+    <p>Únete a nuestra comunidad para ofertas exclusivas o escríbenos directamente si necesitas ayuda con tu setup.</p>
+    <div class="cta-botones">
+        <a href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?s=cl&p=i&iam=2" class="btn-cta-primario" target="_blank" rel="noopener">Unirse al Grupo</a>
+        <a href="https://wa.me/qr/MKHI67WXDVL7F1" class="btn-cta-secundario" target="_blank" rel="noopener">Contactar</a>
+    </div>
 </section>
+</main>
 
-
-    
-
-
-
-
-
-            
-            </div>
-        </section>
-
-        <section class="llamada-accion">
-            <h2>¿Buscas algo específico?</h2>
-            <p>Explora nuestro catálogo completo o contáctanos.</p>
-            <a href="https://wa.me/qr/MKHI67WXDVL7F1" class="btn-secundario">Contactar</a>
-        </section>
-    </main>
-
-    <footer>
+<footer class="footer-techcity">
+    <div class="footer-contenido">
+        <div class="footer-brand">
+            <span class="footer-logo">TECH<span>CITY</span></span>
+            <p>Hardware, periféricos y setups de alto rendimiento.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Legal</h4>
+            <ul>
+                <li><a href="consumer/index.html">Derechos del consumidor</a></li>
+                <li><a href="#">Términos de Servicio</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
         <p>&copy; 2025 TECH CITY. Todos los derechos reservados.</p>
-        <ul>
-            <li><a href="consumer/index.html">Derechos del consumidor</a></li>
-            <li><a href="#">Términos de Servicio</a></li>
-        </ul>
-    </footer>
+    </div>
+</footer>
+
 
     <script>
   document.addEventListener('DOMContentLoaded', () => {
@@ -179,34 +202,30 @@
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          entry.target.classList.add('visible');   // dispara animación
+          entry.target.classList.add('visible');   
         } else {
-          entry.target.classList.remove('visible'); // la quita para reiniciar
+          entry.target.classList.remove('visible'); 
         }
       });
-    }, { threshold: 0.2 }); // se activa cuando el 20% es visible
+    }, { threshold: 0.2 }); 
 
     productos.forEach(producto => {
-      producto.classList.add('zoom'); // si quieres efecto zoom además del fade
+      producto.classList.add('zoom'); 
       observer.observe(producto);
     });
   });
 </script>
 
-
-
 <script>
-  // Espera a que el DOM esté listo
   document.addEventListener('DOMContentLoaded', () => {
     const lanzamientos = document.querySelectorAll('.lanzamiento');
 
-    // Observa cuando las tarjetas entran/salen del viewport
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add('animar');  // dispara animación
+          entry.target.classList.add('animar');  
         } else {
-          entry.target.classList.remove('animar'); // reinicia para que vuelva a animarse
+          entry.target.classList.remove('animar'); 
         }
       });
     }, { threshold: 0.2 });
@@ -221,7 +240,6 @@
   const btnNext = document.querySelector('.nav-arrow.next');
   const scrollAmount = 300; 
 
-  // Flechas de navegación
   btnNext.addEventListener('click', () => {
     scrollContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
   });
@@ -230,25 +248,15 @@
     scrollContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
   });
 
-  // Lógica de los botones (Pills)
   const pills = document.querySelectorAll('.category-pill');
   
   pills.forEach(pill => {
     pill.addEventListener('click', function(e) {
-      // --- YA NO HAY e.preventDefault() AQUÍ ---
-      
-      // Quitar 'active' de todos
       pills.forEach(p => p.classList.remove('active'));
-      
-      // Poner 'active' al clickeado
       this.classList.add('active');
-      
-      // NOTA: Al no haber preventDefault, el navegador 
-      // irá a index.html, mando.html, etc. automáticamente.
     });
   });
 </script>
-
 
 </body>
 </html>

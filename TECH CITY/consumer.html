@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derechos del Consumidor - TECH CITY</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="header.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://heathprg.github.io/gamehub.gh/TECH%20CITY/favicon.png">
+    <meta property="og:title" content="Derechos del Consumidor - TECH CITY" />
+    <style>
+      .tc-info-page {
+        max-width: 960px;
+        margin: 120px auto 70px;
+        padding: 0 20px;
+        color: #f2f2f7;
+        font-family: 'Montserrat', sans-serif;
+      }
+      .tc-info-hero {
+        background: linear-gradient(145deg, #17171f 0%, #101016 100%);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 18px;
+        padding: 36px 32px;
+        margin-bottom: 28px;
+      }
+      .tc-info-eyebrow {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        color: #00ff88;
+        margin-bottom: 10px;
+      }
+      .tc-info-hero h1 {
+        font-size: clamp(26px, 4vw, 38px);
+        font-weight: 800;
+        margin: 0 0 12px;
+        line-height: 1.15;
+      }
+      .tc-info-hero p {
+        color: #b8b8c7;
+        font-size: 15px;
+        line-height: 1.65;
+        margin: 0;
+      }
+      .tc-info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+        gap: 18px;
+        margin-bottom: 24px;
+      }
+      .tc-info-card {
+        background: #15151d;
+        border: 1px solid rgba(255, 255, 255, 0.07);
+        border-radius: 14px;
+        padding: 24px;
+      }
+      .tc-info-card h2 {
+        font-size: 17px;
+        font-weight: 700;
+        margin: 0 0 10px;
+        color: #ffffff;
+      }
+      .tc-info-card p, .tc-info-card li {
+        font-size: 14px;
+        line-height: 1.65;
+        color: #b8b8c7;
+      }
+      .tc-info-card ul {
+        margin: 8px 0 0;
+        padding-left: 18px;
+      }
+      .tc-info-card li {
+        margin-bottom: 6px;
+      }
+      .tc-info-cta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        background: #15151d;
+        border: 1px solid rgba(0, 255, 136, 0.25);
+        border-radius: 14px;
+        padding: 22px 26px;
+      }
+      .tc-info-cta p {
+        margin: 0;
+        font-size: 14px;
+        color: #d4d4e0;
+      }
+      .tc-info-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: #25d366;
+        color: #0b0b0f;
+        font-weight: 700;
+        font-size: 14px;
+        padding: 12px 20px;
+        border-radius: 10px;
+        text-decoration: none;
+        transition: transform 0.15s ease, opacity 0.15s ease;
+      }
+      .tc-info-btn:hover {
+        transform: translateY(-1px);
+        opacity: 0.92;
+      }
+      @media (max-width: 768px) {
+        .tc-info-page { margin-top: 135px; }
+        .tc-info-hero { padding: 26px 20px; }
+      }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER PC -->
+    <div class="hdr-pc">
+      <div class="hdr-in">
+        <a class="hdr-logo" href="index.html"><img src="cards/logo tech city big.png" alt="Tech City"></a>
+        <nav class="hdr-menu" aria-label="Principal">
+          <ul>
+            <li><a href="index.html#nuevos-lanzamientos">Nuevos lanzamientos</a></li>
+            <li class="has-drop">
+              <a href="index.html#seccion-productos" aria-haspopup="true">Categorías</a>
+              <ul class="hdr-drop">
+                <li><a href="index.html#seccion-productos">Todos los productos</a></li>
+                <li><a href="mouse.html">Mouse Gamer</a></li>
+                <li><a href="mando.html">Mando Pro</a></li>
+                <li><a href="auriculares.html">Audífonos Gamers</a></li>
+                <li><a href="teclado.html">Teclado Gamer</a></li>
+                <li><a href="acce.html">Accesorios</a></li>
+                <li><a href="comp.html">Componentes</a></li>
+              </ul>
+            </li>
+            <li><a href="garantia.html">Garantía</a></li>
+            <li><a href="https://wa.me/56135231" target="_blank" rel="noopener">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="hdr-right">
+          <div class="hdr-buscador">
+            <span class="hdr-buscador-icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10.5" cy="10.5" r="7.5"></circle>
+                <line x1="16" y1="16" x2="21" y2="21"></line>
+              </svg>
+            </span>
+            <input type="text" id="buscadorPC" placeholder="Buscar..." aria-label="Buscar producto">
+          </div>
+          <button type="button" class="hdr-btn" data-abrir-comunidad aria-haspopup="dialog">Comunidad</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- HEADER MÓVIL -->
+    <header class="hdr-movil">
+      <nav class="hm-nav">
+        <a class="hm-logo" href="index.html">
+          <img src="cards/logo tech city big.png" alt="Tech City Logo">
+        </a>
+        <button type="button" class="hm-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="hmMenu">
+          <span class="hm-bar"></span>
+          <span class="hm-bar"></span>
+          <span class="hm-bar"></span>
+        </button>
+      </nav>
+
+      <div class="hm-buscador-fijo">
+        <div class="hm-buscador-input-wrapper">
+          <span class="hm-buscador-icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="10.5" cy="10.5" r="7.5"></circle>
+              <line x1="16" y1="16" x2="21" y2="21"></line>
+            </svg>
+          </span>
+          <input type="text" id="buscadorMovil" placeholder="Buscar producto..." aria-label="Buscar producto">
+        </div>
+      </div>
+
+      <div class="hm-menu" id="hmMenu" hidden>
+        <ul class="hm-lista">
+          <li><a href="index.html#nuevos-lanzamientos">Nuevos lanzamientos</a></li>
+          <li class="hm-item-drop">
+            <button type="button" class="hm-drop-btn" aria-expanded="false">
+              Categorías
+              <span class="hm-chevron">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <ul class="hm-sub">
+              <li><a href="index.html#seccion-productos">Todos los productos</a></li>
+              <li><a href="mouse.html">Mouse Gamer</a></li>
+              <li><a href="mando.html">Mando Pro</a></li>
+              <li><a href="auriculares.html">Audífonos Gamers</a></li>
+              <li><a href="teclado.html">Teclado Gamer</a></li>
+              <li><a href="acce.html">Accesorios</a></li>
+              <li><a href="comp.html">Componentes</a></li>
+            </ul>
+          </li>
+          <li><a href="garantia.html">Garantía</a></li>
+          <li><a href="https://wa.me/56135231" target="_blank" rel="noopener">Contacto</a></li>
+        </ul>
+
+        <div class="hm-footer">
+          <button type="button" class="hm-btn-comunidad" data-abrir-comunidad>Comunidad</button>
+          <div class="hm-social">
+            <a href="https://www.instagram.com/techcity.cuba/" target="_blank" rel="noopener" aria-label="Instagram">
+              <img src="cards/isnta 2.png" alt="Instagram">
+            </a>
+            <a href="https://wa.me/56135231" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <img src="cards/whatsapp.png" alt="WhatsApp">
+            </a>
+            <a href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt" target="_blank" rel="noopener" aria-label="Grupo WhatsApp">
+              <img src="cards/icono de grupo.png" alt="Grupo WhatsApp">
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MODAL COMUNIDAD -->
+    <dialog id="modalComunidad" class="cm-modal" aria-labelledby="cmTitulo">
+      <div class="cm-box">
+        <button type="button" class="cm-cerrar" data-cerrar aria-label="Cerrar">&times;</button>
+        <span class="cm-eyebrow">// Comunidad</span>
+        <h2 class="cm-titulo" id="cmTitulo">Únete a Tech City</h2>
+        <p class="cm-texto">Ofertas exclusivas, novedades y ayuda con tu setup. Elige por dónde quieres hablar con nosotros.</p>
+        <div class="cm-lista">
+          <a class="cm-item cm-item--grupo" href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt" target="_blank" rel="noopener">
+            <span><strong>Grupo de WhatsApp</strong><small>Ofertas exclusivas y novedades</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+          <a class="cm-item" href="https://wa.me/56135231" target="_blank" rel="noopener">
+            <span><strong>WhatsApp</strong><small>Escríbenos directamente</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+          <a class="cm-item" href="https://www.instagram.com/techcity.cuba/" target="_blank" rel="noopener">
+            <span><strong>Instagram</strong><small>@techcity.cuba</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+        </div>
+      </div>
+    </dialog>
+
+    <main class="tc-info-page">
+      <section class="tc-info-hero">
+        <span class="tc-info-eyebrow">// Compromiso Tech City</span>
+        <h1>Derechos del Consumidor</h1>
+        <p>Tu compra está respaldada por información clara, garantía verificable y soporte directo en cada etapa.</p>
+      </section>
+
+      
+      <div class="tc-info-grid">
+        <article class="tc-info-card">
+          <h2>Transparencia en cada compra</h2>
+          <p>Todos nuestros periféricos y componentes se publican con sus especificaciones reales, precio final en USD y condiciones claras de entrega y garantía antes de confirmar tu reserva.</p>
+        </article>
+
+        <article class="tc-info-card">
+          <h2>Garantía respaldada</h2>
+          <ul>
+            <li><strong>Productos de $60 USD o más:</strong> 6 meses de garantía frente a defectos de fábrica.</li>
+            <li><strong>Productos menores a $60 USD:</strong> 3 meses de garantía frente a defectos de fábrica.</li>
+            <li>Consulta los detalles completos en nuestra sección de <a href="garantia.html" style="color:#00ff88;">Garantía</a>.</li>
+          </ul>
+        </article>
+
+        <article class="tc-info-card">
+          <h2>Verificación y soporte técnico</h2>
+          <p>Tienes derecho a recibir un producto nuevo, funcional y acorde a lo descrito. Si detectas algún fallo de fábrica dentro del período de cobertura, nuestro equipo gestiona la revisión, reemplazo o solución correspondiente.</p>
+        </article>
+
+        <article class="tc-info-card">
+          <h2>Atención directa sin intermediarios</h2>
+          <p>Ante cualquier consulta, reclamo o solicitud de soporte posventa, puedes comunicarte directamente con nuestro equipo por WhatsApp para recibir seguimiento personalizado.</p>
+        </article>
+      </div>
+
+
+      <div class="tc-info-cta">
+        <p>¿Tienes alguna duda sobre tu pedido o necesitas atención personalizada?</p>
+        <a class="tc-info-btn" href="https://wa.me/56135231" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+      </div>
+    </main>
+
+    <footer class="footer-techcity">
+        <div class="footer-contenido">
+            <div class="footer-brand">
+                <span class="footer-logo">TECH<span>CITY</span></span>
+                <p>Hardware, periféricos y setups de alto rendimiento. Eleva tu experiencia gamer con nosotros.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Tienda</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="mouse.html">Mouses</a></li>
+                    <li><a href="teclado.html">Teclados</a></li>
+                    <li><a href="auriculares.html">Audífonos</a></li>
+                    <li><a href="mando.html">Mandos Pro</a></li>
+                    <li><a href="acce.html">Accesorios</a></li>
+                    <li><a href="comp.html">Componentes</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="https://wa.me/56135231" target="_blank" rel="noopener">Contacto</a></li>
+                    <li><a href="garantia.html">Garantía</a></li>
+                    <li><a href="envios.html">Envíos y Entregas</a></li>
+                    <li><a href="consumer.html">Derechos del consumidor</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 TECH CITY. Todos los derechos reservados.</p>
+            <p class="footer-hecho">Hecho con <svg class="pixel-heart" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5.75 4.5h5V7h2.5V4.5h5V7h2.5v5h-2.5v2.5h-2.5V17h-2.5v2.5h-2.5V17h-2.5v-2.5h-2.5V12h-2.5V7h2.5Z"/></svg> para gamers</p>
+        </div>
+    </footer>
+
+    <script>
+    (function () {
+      var d = document.getElementById('modalComunidad');
+      if (!d) return;
+      function abrir()  { if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', ''); }
+      function cerrar() { if (typeof d.close === 'function') d.close(); else d.removeAttribute('open'); }
+      document.querySelectorAll('[data-abrir-comunidad]').forEach(function (b) {
+        b.addEventListener('click', function (e) { e.preventDefault(); abrir(); });
+      });
+      document.querySelectorAll('[data-cerrar]').forEach(function (b) { b.addEventListener('click', cerrar); });
+      d.addEventListener('click', function (e) { if (e.target === d) cerrar(); });
+    })();
+    </script>
+
+    <script>
+    (function () {
+      const header = document.querySelector('.hdr-movil');
+      if (!header) return;
+      const toggle   = header.querySelector('.hm-toggle');
+      const menu     = header.querySelector('.hm-menu');
+      const dropBtn  = header.querySelector('.hm-drop-btn');
+      const dropItem = header.querySelector('.hm-item-drop');
+      const sub      = header.querySelector('.hm-sub');
+
+      function resetAcordeon() {
+        dropBtn.setAttribute('aria-expanded', 'false');
+        sub.style.maxHeight = '0px';
+        dropItem.classList.remove('abierto');
+      }
+
+      toggle.addEventListener('click', () => {
+        const abierto = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!abierto));
+        if (abierto) { menu.hidden = true; resetAcordeon(); }
+        else { menu.hidden = false; }
+      });
+
+      dropBtn.addEventListener('click', () => {
+        const abierto = dropBtn.getAttribute('aria-expanded') === 'true';
+        dropBtn.setAttribute('aria-expanded', String(!abierto));
+        if (abierto) { sub.style.maxHeight = '0px'; dropItem.classList.remove('abierto'); }
+        else { sub.style.maxHeight = sub.scrollHeight + 'px'; dropItem.classList.add('abierto'); }
+      });
+
+      header.querySelectorAll('.hm-menu a').forEach(a => {
+        a.addEventListener('click', () => {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.hidden = true;
+          resetAcordeon();
+        });
+      });
+
+      window.addEventListener('resize', () => {
+        if (window.innerWidth >= 1025) {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.hidden = true;
+        }
+      });
+    })();
+    </script>
+
+    <script>
+    (function () {
+      const urlIndex = new URL('index.html', window.location.href);
+      let productos = null, cargando = null;
+
+      function cargar() {
+        if (productos) return Promise.resolve(productos);
+        if (!cargando) {
+          cargando = fetch(urlIndex)
+            .then(r => r.text())
+            .then(html => {
+              const doc = new DOMParser().parseFromString(html, 'text/html');
+              productos = Array.from(doc.querySelectorAll('.producto-item')).map(card => {
+                const a = card.querySelector('a.producto-img-link');
+                const img = card.querySelector('img');
+                return {
+                  nombre: card.querySelector('h3')?.textContent.trim() || '',
+                  precio: card.querySelector('.precio-nuevo, .precio-base')?.textContent.trim() || '',
+                  img: img ? new URL(img.getAttribute('src'), urlIndex).href : '',
+                  link: a ? new URL(a.getAttribute('href'), urlIndex).href : '#',
+                  categoria: card.getAttribute('data-categoria') || 'Tech'
+                };
+              });
+              return productos;
+            })
+            .catch(() => { cargando = null; return []; });
+        }
+        return cargando;
+      }
+
+      const contenedor = document.createElement('div');
+      contenedor.id = 'resultadosBusqueda';
+      contenedor.className = 'resultados-busqueda';
+
+      async function buscar(termino, wrapper) {
+        const query = termino.toLowerCase().trim();
+        if (query.length < 2) {
+          contenedor.innerHTML = '';
+          contenedor.style.display = 'none';
+          return;
+        }
+        const lista = await cargar();
+        const filtrados = lista.filter(p =>
+          p.nombre.toLowerCase().includes(query) || p.categoria.toLowerCase().includes(query)
+        );
+        if (filtrados.length === 0) {
+          contenedor.innerHTML = '<p class="sin-resultados">No se encontraron productos.</p>';
+        } else {
+          contenedor.innerHTML = filtrados.map(p => `
+            <a href="${p.link}" class="resultado-item">
+              <img src="${p.img}" alt="${p.nombre}">
+              <div>
+                <h4>${p.nombre}</h4>
+                <div class="resultado-precios">
+                  <span class="resultado-categoria">${p.categoria} |</span>
+                  <span class="resultado-precio">${p.precio}</span>
+                </div>
+              </div>
+            </a>
+          `).join('');
+        }
+        if (!wrapper.contains(contenedor)) wrapper.appendChild(contenedor);
+        contenedor.style.display = 'block';
+      }
+
+      ['buscadorMovil', 'buscadorPC'].forEach(id => {
+        const input = document.getElementById(id);
+        if (!input) return;
+        input.addEventListener('input', e => {
+          const wrapper = e.target.closest('.hdr-buscador') || e.target.closest('.hm-buscador-fijo');
+          buscar(e.target.value, wrapper);
+        });
+      });
+
+      document.addEventListener('click', e => {
+        if (!e.target.closest('.hdr-buscador') && !e.target.closest('.hm-buscador-fijo')) {
+          contenedor.style.display = 'none';
+        }
+      });
+    })();
+    </script>
+</body>
+</html>
