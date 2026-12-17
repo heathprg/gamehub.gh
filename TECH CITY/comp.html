@@ -137,6 +137,43 @@
       </div>
     </header>
 
+    <!-- MODAL COMUNIDAD -->
+    <dialog id="modalComunidad" class="cm-modal" aria-labelledby="cmTitulo">
+      <div class="cm-box">
+        <button type="button" class="cm-cerrar" data-cerrar aria-label="Cerrar">&times;</button>
+        <span class="cm-eyebrow">// Comunidad</span>
+        <h2 class="cm-titulo" id="cmTitulo">Únete a Tech City</h2>
+        <p class="cm-texto">Ofertas exclusivas, novedades y ayuda con tu setup. Elige por dónde quieres hablar con nosotros.</p>
+        <div class="cm-lista">
+          <a class="cm-item cm-item--grupo" href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt" target="_blank" rel="noopener">
+            <span><strong>Grupo de WhatsApp</strong><small>Ofertas exclusivas y novedades</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+          <a class="cm-item" href="https://wa.me/qr/MKHI67WXDVL7F1" target="_blank" rel="noopener">
+            <span><strong>WhatsApp</strong><small>Escríbenos directamente</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+          <a class="cm-item" href="https://www.instagram.com/techcity.cuba/" target="_blank" rel="noopener">
+            <span><strong>Instagram</strong><small>@techcity.cuba</small></span>
+            <span class="cm-flecha">→</span>
+          </a>
+        </div>
+      </div>
+    </dialog>
+    <script>
+    (function () {
+      var d = document.getElementById('modalComunidad');
+      if (!d) return;
+      function abrir()  { if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', ''); }
+      function cerrar() { if (typeof d.close === 'function') d.close(); else d.removeAttribute('open'); }
+      document.querySelectorAll('[data-abrir-comunidad]').forEach(function (b) {
+        b.addEventListener('click', function (e) { e.preventDefault(); abrir(); });
+      });
+      document.querySelectorAll('[data-cerrar]').forEach(function (b) { b.addEventListener('click', cerrar); });
+      d.addEventListener('click', function (e) { if (e.target === d) cerrar(); });
+    })();
+    </script>
+
     <main>
         <!-- CARRUSEL -->
         <section class="carrusel">
@@ -292,15 +329,43 @@
             <p>Hardware, periféricos y setups de alto rendimiento.</p>
         </div>
         <div class="footer-links">
-            <h4>Legal</h4>
+            <h4>Tienda</h4>
             <ul>
-                <li><a href="consumer/index.html">Derechos del consumidor</a></li>
-                <li><a href="#">Términos de Servicio</a></li>
+                <li><a href="index.html#seccion-productos">Todos los productos</a></li>
+                <li><a href="mouse.html">Mouse Gamer</a></li>
+                <li><a href="mando.html">Mando Pro</a></li>
+                <li><a href="auriculares.html">Audífonos Gamers</a></li>
+                <li><a href="teclado.html">Teclado Gamer</a></li>
+                <li><a href="acce.html">Accesorios</a></li>
+                <li><a href="comp.html">Componentes</a></li>
+            </ul>
+        </div>
+        <div class="footer-links">
+            <h4>Soporte</h4>
+            <ul>
+                <li><a href="https://wa.me/qr/MKHI67WXDVL7F1" target="_blank" rel="noopener">WhatsApp</a></li>
+                <li><a href="garantia.html">Garantía</a></li>
+                <li><a href="envios.html">Envíos</a></li>
+                <li><a href="consumer.html">Derechos del consumidor</a></li>
             </ul>
         </div>
     </div>
     <div class="footer-bottom">
         <p>&copy; 2025 TECH CITY. Todos los derechos reservados.</p>
+        <span class="pixel-heart" aria-hidden="true">
+            <svg viewBox="0 0 11 10" width="14" height="13" fill="currentColor">
+                <rect x="1" y="0" width="3" height="1"/>
+                <rect x="7" y="0" width="3" height="1"/>
+                <rect x="0" y="1" width="5" height="1"/>
+                <rect x="6" y="1" width="5" height="1"/>
+                <rect x="0" y="2" width="11" height="3"/>
+                <rect x="1" y="5" width="9" height="1"/>
+                <rect x="2" y="6" width="7" height="1"/>
+                <rect x="3" y="7" width="5" height="1"/>
+                <rect x="4" y="8" width="3" height="1"/>
+                <rect x="5" y="9" width="1" height="1"/>
+            </svg>
+        </span>
     </div>
 </footer>
 
@@ -350,13 +415,15 @@
   const btnNext = document.querySelector('.nav-arrow.next');
   const scrollAmount = 300; 
 
-  btnNext.addEventListener('click', () => {
-    scrollContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-  });
+  if (btnNext && btnPrev && scrollContainer) {
+    btnNext.addEventListener('click', () => {
+      scrollContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    });
 
-  btnPrev.addEventListener('click', () => {
-    scrollContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
-  });
+    btnPrev.addEventListener('click', () => {
+      scrollContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+    });
+  }
 
   const pills = document.querySelectorAll('.category-pill');
   
@@ -368,5 +435,116 @@
   });
 </script>
 
+    <script>
+(function () {
+  const header = document.querySelector('.hdr-movil');
+  if (!header) return;
+
+  const toggle  = header.querySelector('.hm-toggle');
+  const menu    = header.querySelector('.hm-menu');
+  const dropBtn = header.querySelector('.hm-drop-btn');
+  const dropItem= header.querySelector('.hm-item-drop');
+  const sub     = header.querySelector('.hm-sub');
+
+  // Abrir/cerrar el menú principal
+  toggle.addEventListener('click', () => {
+    const abierto = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!abierto));
+    if (abierto) {
+      menu.hidden = true;
+      // Al cerrar, reseteamos el acordeón
+      dropBtn.setAttribute('aria-expanded', 'false');
+      sub.style.maxHeight = '0px';
+      dropItem.classList.remove('abierto');
+    } else {
+      menu.hidden = false;
+    }
+  });
+
+  // Acordeón de categorías
+  dropBtn.addEventListener('click', () => {
+    const abierto = dropBtn.getAttribute('aria-expanded') === 'true';
+    dropBtn.setAttribute('aria-expanded', String(!abierto));
+    if (abierto) {
+      sub.style.maxHeight = '0px';
+      dropItem.classList.remove('abierto');
+    } else {
+      sub.style.maxHeight = sub.scrollHeight + 'px';
+      dropItem.classList.add('abierto');
+    }
+  });
+
+  // Cierra el menú al hacer clic en un enlace
+  header.querySelectorAll('.hm-menu a').forEach(a => {
+    a.addEventListener('click', () => {
+      toggle.setAttribute('aria-expanded', 'false');
+      menu.hidden = true;
+      dropBtn.setAttribute('aria-expanded', 'false');
+      sub.style.maxHeight = '0px';
+      dropItem.classList.remove('abierto');
+    });
+  });
+
+  // Cierra el menú si se agranda la pantalla a escritorio
+  window.addEventListener('resize', () => {
+    if (window.innerWidth >= 1025) {
+      toggle.setAttribute('aria-expanded', 'false');
+      menu.hidden = true;
+    }
+  });
+})();
+</script>
+
+    <!-- SCRIPT PARA OCULTAR EL HEADER AL BAJAR -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const header = document.querySelector('.hdr-movil');
+  if (!header) return;
+
+  let lastScrollY = window.scrollY;
+  const umbral = 60; 
+
+  window.addEventListener('scroll', () => {
+    if (window.innerWidth >= 1025) return;
+
+    const currentScrollY = window.scrollY;
+
+    if (currentScrollY < lastScrollY) {
+      header.classList.remove('hdr-oculto');
+    } 
+    else if (currentScrollY > lastScrollY && currentScrollY > umbral) {
+      header.classList.add('hdr-oculto');
+      
+      const toggle = header.querySelector('.hm-toggle');
+      const menu = header.querySelector('.hm-menu');
+      if (toggle && menu && !menu.hidden) {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.hidden = true;
+      }
+    }
+
+    lastScrollY = currentScrollY;
+  });
+});
+</script>
+
+
+<script>
+  // Redirigir a busqueda.html?q=... al pulsar Enter
+  ['buscadorMovil', 'buscadorPC'].forEach(id => {
+    const input = document.getElementById(id);
+    if (input) {
+      input.addEventListener('keydown', e => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const termino = e.target.value.trim();
+          if (termino.length > 0) {
+            window.location.href = 'busqueda.html?q=' + encodeURIComponent(termino);
+          }
+        }
+      });
+    }
+  });
+</script>
 </body>
 </html>

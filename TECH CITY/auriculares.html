@@ -471,15 +471,43 @@
                 <p>Hardware, periféricos y setups de alto rendimiento.</p>
             </div>
             <div class="footer-links">
-                <h4>Legal</h4>
+                <h4>Tienda</h4>
                 <ul>
-                    <li><a href="consumer/index.html">Derechos del consumidor</a></li>
-                    <li><a href="#">Términos de Servicio</a></li>
+                    <li><a href="index.html#seccion-productos">Todos los productos</a></li>
+                    <li><a href="mouse.html">Mouse Gamer</a></li>
+                    <li><a href="mando.html">Mando Pro</a></li>
+                    <li><a href="auriculares.html">Audífonos Gamers</a></li>
+                    <li><a href="teclado.html">Teclado Gamer</a></li>
+                    <li><a href="acce.html">Accesorios</a></li>
+                    <li><a href="comp.html">Componentes</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="https://wa.me/qr/MKHI67WXDVL7F1" target="_blank" rel="noopener">WhatsApp</a></li>
+                    <li><a href="garantia.html">Garantía</a></li>
+                    <li><a href="envios.html">Envíos</a></li>
+                    <li><a href="consumer.html">Derechos del consumidor</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
             <p>&copy; 2025 TECH CITY. Todos los derechos reservados.</p>
+            <span class="pixel-heart" aria-hidden="true">
+                <svg viewBox="0 0 11 10" width="14" height="13" fill="currentColor">
+                    <rect x="1" y="0" width="3" height="1"/>
+                    <rect x="7" y="0" width="3" height="1"/>
+                    <rect x="0" y="1" width="5" height="1"/>
+                    <rect x="6" y="1" width="5" height="1"/>
+                    <rect x="0" y="2" width="11" height="3"/>
+                    <rect x="1" y="5" width="9" height="1"/>
+                    <rect x="2" y="6" width="7" height="1"/>
+                    <rect x="3" y="7" width="5" height="1"/>
+                    <rect x="4" y="8" width="3" height="1"/>
+                    <rect x="5" y="9" width="1" height="1"/>
+                </svg>
+            </span>
         </div>
     </footer>
 
@@ -639,5 +667,22 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
 
 
+<script>
+  // Redirigir a busqueda.html?q=... al pulsar Enter
+  ['buscadorMovil', 'buscadorPC'].forEach(id => {
+    const input = document.getElementById(id);
+    if (input) {
+      input.addEventListener('keydown', e => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const termino = e.target.value.trim();
+          if (termino.length > 0) {
+            window.location.href = 'busqueda.html?q=' + encodeURIComponent(termino);
+          }
+        }
+      });
+    }
+  });
+</script>
 </body>
 </html>

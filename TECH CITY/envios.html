@@ -9,110 +9,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="icon" href="https://heathprg.github.io/gamehub.gh/TECH%20CITY/favicon.png">
     <meta property="og:title" content="Envíos y Entregas - TECH CITY" />
-    <style>
-      .tc-info-page {
-        max-width: 960px;
-        margin: 120px auto 70px;
-        padding: 0 20px;
-        color: #f2f2f7;
-        font-family: 'Montserrat', sans-serif;
-      }
-      .tc-info-hero {
-        background: linear-gradient(145deg, #17171f 0%, #101016 100%);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 18px;
-        padding: 36px 32px;
-        margin-bottom: 28px;
-      }
-      .tc-info-eyebrow {
-        display: inline-block;
-        font-size: 12px;
-        font-weight: 700;
-        letter-spacing: 1.5px;
-        text-transform: uppercase;
-        color: #00ff88;
-        margin-bottom: 10px;
-      }
-      .tc-info-hero h1 {
-        font-size: clamp(26px, 4vw, 38px);
-        font-weight: 800;
-        margin: 0 0 12px;
-        line-height: 1.15;
-      }
-      .tc-info-hero p {
-        color: #b8b8c7;
-        font-size: 15px;
-        line-height: 1.65;
-        margin: 0;
-      }
-      .tc-info-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-        gap: 18px;
-        margin-bottom: 24px;
-      }
-      .tc-info-card {
-        background: #15151d;
-        border: 1px solid rgba(255, 255, 255, 0.07);
-        border-radius: 14px;
-        padding: 24px;
-      }
-      .tc-info-card h2 {
-        font-size: 17px;
-        font-weight: 700;
-        margin: 0 0 10px;
-        color: #ffffff;
-      }
-      .tc-info-card p, .tc-info-card li {
-        font-size: 14px;
-        line-height: 1.65;
-        color: #b8b8c7;
-      }
-      .tc-info-card ul {
-        margin: 8px 0 0;
-        padding-left: 18px;
-      }
-      .tc-info-card li {
-        margin-bottom: 6px;
-      }
-      .tc-info-cta {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-        background: #15151d;
-        border: 1px solid rgba(0, 255, 136, 0.25);
-        border-radius: 14px;
-        padding: 22px 26px;
-      }
-      .tc-info-cta p {
-        margin: 0;
-        font-size: 14px;
-        color: #d4d4e0;
-      }
-      .tc-info-btn {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        background: #25d366;
-        color: #0b0b0f;
-        font-weight: 700;
-        font-size: 14px;
-        padding: 12px 20px;
-        border-radius: 10px;
-        text-decoration: none;
-        transition: transform 0.15s ease, opacity 0.15s ease;
-      }
-      .tc-info-btn:hover {
-        transform: translateY(-1px);
-        opacity: 0.92;
-      }
-      @media (max-width: 768px) {
-        .tc-info-page { margin-top: 135px; }
-        .tc-info-hero { padding: 26px 20px; }
-      }
-    </style>
 </head>
 <body>
 
@@ -145,7 +41,6 @@
           </ul>
         </nav>
         <div class="hdr-right">
-          <!-- BUSCADOR PC -->
           <div class="hdr-buscador">
             <span class="hdr-buscador-icon">
               <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -166,7 +61,6 @@
         <a class="hm-logo" href="index.html">
           <img src="cards/logo tech city big.png" alt="Tech City Logo">
         </a>
-
         <button type="button" class="hm-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="hmMenu">
           <span class="hm-bar"></span>
           <span class="hm-bar"></span>
@@ -174,7 +68,6 @@
         </button>
       </nav>
 
-      <!-- BUSCADOR FIJO EN EL HEADER MÓVIL -->
       <div class="hm-buscador-fijo">
         <div class="hm-buscador-input-wrapper">
           <span class="hm-buscador-icon">
@@ -187,14 +80,12 @@
         </div>
       </div>
 
-      <!-- Panel desplegable (Menú) -->
       <div class="hm-menu" id="hmMenu" hidden>
         <ul class="hm-lista">
           <li><a href="index.html#nuevos-lanzamientos">Nuevos lanzamientos</a></li>
-
           <li class="hm-item-drop">
             <button type="button" class="hm-drop-btn" aria-expanded="false">
-              Categorías 
+              Categorías
               <span class="hm-chevron">
                 <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
                   <polyline points="6 9 12 15 18 9"></polyline>
@@ -211,7 +102,6 @@
               <li><a href="comp.html">Componentes</a></li>
             </ul>
           </li>
-
           <li><a href="garantia.html">Garantía</a></li>
             <li><a
       href="https://wa.me/56135231?text=Hola%2C%20quiero%20comprar%20en%20Tech%20City."
@@ -227,7 +117,7 @@
             <a href="https://www.instagram.com/techcity.cuba/" target="_blank" rel="noopener" aria-label="Instagram">
               <img src="cards/isnta 2.png" alt="Instagram">
             </a>
-            <a href="https://wa.me/qr/MKHI67WXDVL7F1" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <a href="https://wa.me/56135231?text=Hola%2C%20quiero%20comprar%20en%20Tech%20City." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
               <img src="cards/whatsapp.png" alt="WhatsApp">
             </a>
             <a href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt" target="_blank" rel="noopener" aria-label="Grupo WhatsApp">
@@ -250,7 +140,7 @@
             <span><strong>Grupo de WhatsApp</strong><small>Ofertas exclusivas y novedades</small></span>
             <span class="cm-flecha">→</span>
           </a>
-          <a class="cm-item" href="https://wa.me/qr/MKHI67WXDVL7F1" target="_blank" rel="noopener">
+          <a class="cm-item" href="https://wa.me/56135231?text=Hola%2C%20quiero%20comprar%20en%20Tech%20City." target="_blank" rel="noopener noreferrer">
             <span><strong>WhatsApp</strong><small>Escríbenos directamente</small></span>
             <span class="cm-flecha">→</span>
           </a>
@@ -261,6 +151,82 @@
         </div>
       </div>
     </dialog>
+
+    <main class="tc-info-page">
+      <section class="tc-info-hero">
+        <span class="tc-info-eyebrow">// Envíos y Entregas</span>
+        <h1>Cómo recibes tu pedido</h1>
+        <p>Coordinamos la entrega de tus periféricos y componentes de forma directa por WhatsApp, con precios claros en USD y verificación antes de finalizar tu compra.</p>
+      </section>
+
+      <div class="tc-info-grid">
+        <article class="tc-info-card">
+          <h2>1. Reserva tu producto</h2>
+          <p>Elige el modelo y color que necesitas en el catálogo y escríbenos por WhatsApp para confirmar disponibilidad inmediata y el precio final en USD antes de coordinar.</p>
+        </article>
+
+        <article class="tc-info-card">
+          <h2>2. Coordinación de entrega</h2>
+          <ul>
+            <li><strong>Punto de entrega o mensajería:</strong> Acordamos contigo el horario y la opción más conveniente según tu ubicación.</li>
+            <li><strong>Seguimiento directo:</strong> Hablas directamente con nuestro equipo sin intermediarios hasta que tienes tu pedido en mano.</li>
+          </ul>
+        </article>
+
+        <article class="tc-info-card">
+          <h2>3. Revisión al momento</h2>
+          <p>Al recibir tu equipo puedes verificar que el modelo, color y estado físico coincidan con tu reserva, asegurando que todo llegue nuevo y en perfectas condiciones.</p>
+        </article>
+
+        <article class="tc-info-card">
+          <h2>4. Respaldo posventa</h2>
+          <p>Una vez entregado, tu compra queda cubierta por nuestra política de garantía frente a defectos de fábrica. Revisa todos los detalles en <a href="garantia.html" style="color:#00ff88;">Garantía</a>.</p>
+        </article>
+      </div>
+
+      <div class="tc-info-cta">
+        <p>¿Quieres consultar disponibilidad o coordinar la entrega de tu próximo setup?</p>
+        <a class="tc-info-btn" href="https://wa.me/56135231?text=Hola%2C%20quiero%20comprar%20en%20Tech%20City." target="_blank" rel="noopener noreferrer">Coordinar por WhatsApp</a>
+      </div>
+    </main>
+
+    <footer class="footer-techcity">
+        <div class="footer-contenido">
+            <div class="footer-brand">
+                <span class="footer-logo">TECH<span>CITY</span></span>
+                <p>Hardware, periféricos y setups de alto rendimiento. Eleva tu experiencia gamer con nosotros.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Tienda</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="mouse.html">Mouses</a></li>
+                    <li><a href="teclado.html">Teclados</a></li>
+                    <li><a href="auriculares.html">Audífonos</a></li>
+                    <li><a href="mando.html">Mandos Pro</a></li>
+                    <li><a href="acce.html">Accesorios</a></li>
+                    <li><a href="comp.html">Componentes</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="https://wa.me/56135231?text=Hola%2C%20quiero%20comprar%20en%20Tech%20City." target="_blank" rel="noopener noreferrer">Contacto</a></li>
+                    <li><a href="garantia.html">Garantía</a></li>
+                    <li><a href="envios.html">Envíos y Entregas</a></li>
+                    <li><a href="consumer.html">Derechos del consumidor</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 TECH CITY. Todos los derechos reservados.</p>
+            <p class="footer-hecho">Hecho con <svg class="pixel-heart" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5.75 4.5h5V7h2.5V4.5h5V7h2.5v5h-2.5v2.5h-2.5V17h-2.5v2.5h-2.5V17h-2.5v-2.5h-2.5V12h-2.5V7h2.5Z"/></svg> para gamers</p>
+        </div>
+    </footer>
+
     <script>
     (function () {
       var d = document.getElementById('modalComunidad');
@@ -403,38 +369,5 @@
       });
     })();
     </script>
-    <!-- SCRIPT PARA OCULTAR EL HEADER AL BAJAR -->
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  const header = document.querySelector('.hdr-movil');
-  if (!header) return;
-
-  let lastScrollY = window.scrollY;
-  const umbral = 60; 
-
-  window.addEventListener('scroll', () => {
-    if (window.innerWidth >= 1025) return;
-
-    const currentScrollY = window.scrollY;
-
-    if (currentScrollY < lastScrollY) {
-      header.classList.remove('hdr-oculto');
-    } 
-    else if (currentScrollY > lastScrollY && currentScrollY > umbral) {
-      header.classList.add('hdr-oculto');
-      
-      const toggle = header.querySelector('.hm-toggle');
-      const menu = header.querySelector('.hm-menu');
-      if (toggle && menu && !menu.hidden) {
-        toggle.setAttribute('aria-expanded', 'false');
-        menu.hidden = true;
-      }
-    }
-
-    lastScrollY = currentScrollY;
-  });
-});
-</script>
-
 </body>
 </html>
