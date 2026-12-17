@@ -677,7 +677,10 @@
                 document.getElementById('modalPrecio').innerText = precioProducto;
                 document.getElementById('modalImagen').src = imgProducto;
                 
-                const mensaje = `Hola, me interesa el siguiente producto:\n\n📦 *${nombreProducto}*\n💰 Precio: ${precioProducto}`;
+                const mensaje = `Hola, me interesa el siguiente producto:
+
+📦 *${nombreProducto}*
+💰 Precio: ${precioProducto}`;
                 const url = `https://wa.me/${phone}?text=${encodeURIComponent(mensaje)}`;
                 
                 btnFinal.href = url;
@@ -779,6 +782,15 @@
       contenedor.id = 'resultadosBusqueda';
       contenedor.className = 'resultados-busqueda';
 
+      function escapeTexto(str) {
+        return String(str || '')
+          .replaceAll('&', '&amp;')
+          .replaceAll('<', '&lt;')
+          .replaceAll('>', '&gt;')
+          .replaceAll('"', '&quot;')
+          .replaceAll("'", '&#039;');
+      }
+
       async function buscar(termino, wrapper) {
         const query = termino.toLowerCase().trim();
         if (query.length < 2) {
@@ -794,13 +806,13 @@
           contenedor.innerHTML = '<p class="sin-resultados">No se encontraron productos.</p>';
         } else {
           contenedor.innerHTML = filtrados.map(p => `
-            <a href="${p.link}" class="resultado-item">
-              <img src="${p.img}" alt="${p.nombre}">
+            <a href="${escapeTexto(p.link)}" class="resultado-item">
+              <img src="${escapeTexto(p.img)}" alt="${escapeTexto(p.nombre)}">
               <div>
-                <h4>${p.nombre}</h4>
+                <h4>${escapeTexto(p.nombre)}</h4>
                 <div class="resultado-precios">
-                  <span class="resultado-categoria">${p.categoria} |</span>
-                  <span class="resultado-precio">${p.precio}</span>
+                  <span class="resultado-categoria">${escapeTexto(p.categoria)} |</span>
+                  <span class="resultado-precio">${escapeTexto(p.precio)}</span>
                 </div>
               </div>
             </a>
@@ -810,12 +822,26 @@
         contenedor.style.display = 'block';
       }
 
+      function irABusqueda(termino) {
+        const limpio = String(termino || '').trim();
+        if (!limpio) return;
+        const urlBusqueda = new URL('../../busqueda.html', window.location.href);
+        urlBusqueda.searchParams.set('q', limpio);
+        window.location.href = urlBusqueda.href;
+      }
+
       ['buscadorMovil', 'buscadorPC'].forEach(id => {
         const input = document.getElementById(id);
         if (!input) return;
         input.addEventListener('input', e => {
           const wrapper = e.target.closest('.hdr-buscador') || e.target.closest('.hm-buscador-fijo');
-          buscar(e.target.value, wrapper);
+          if (wrapper) buscar(e.target.value, wrapper);
+        });
+        input.addEventListener('keydown', e => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            irABusqueda(e.target.value);
+          }
         });
       });
 
@@ -1069,7 +1095,6 @@
 
       cargarReseñas(PRODUCT_ID);
     </script>
-
 
 
 </body></html>

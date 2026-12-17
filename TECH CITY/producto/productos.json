@@ -4377,5 +4377,77 @@
     "colorPickerTipo": "NEO",
     "masVendido": false,
     "rutaOriginal": "G:\\TECH CITY 2.0\\tech city 2026\\producto\\wukong 8bitdo wireless\\index.html"
+  },
+  {
+    "id": "sad",
+    "carpeta": "sad",
+    "archivo": "index.html",
+    "nombre": "sad",
+    "precio": "313.00",
+    "marca": "qwewqe",
+    "categoria": "Mouse",
+    "descripcion": "saddsa",
+    "imagenes": [
+      "producto.webp"
+    ],
+    "caracteristicas": [
+      "asdasd"
+    ],
+    "especificaciones": [
+      "cas"
+    ],
+    "garantia": "",
+    "softwareNombre": "",
+    "softwareLink": "dsad",
+    "colorPickerTipo": "NEO",
+    "rutaOriginal": "G:\\TECH CITY 2.0\\tech city 2026\\producto\\sad\\index.html"
+  },
+  {
+    "id": "dsads",
+    "carpeta": "dsads",
+    "archivo": "index.html",
+    "nombre": "dsads",
+    "precio": "1.00",
+    "marca": "Logitech",
+    "categoria": "Mouse",
+    "descripcion": "asd",
+    "imagenes": [
+      "producto.webp"
+    ],
+    "caracteristicas": [
+      "asd"
+    ],
+    "especificaciones": [
+      "asd"
+    ],
+    "garantia": "1",
+    "softwareNombre": "1",
+    "softwareLink": "1",
+    "colorPickerTipo": "NEO",
+    "rutaOriginal": "G:\\TECH CITY 2.0\\tech city 2026\\producto\\dsads\\index.html"
+  },
+  {
+    "id": "sa",
+    "carpeta": "sa",
+    "archivo": "index.html",
+    "nombre": "sa",
+    "precio": "11.00",
+    "marca": "22",
+    "categoria": "Mouse",
+    "descripcion": "asd",
+    "imagenes": [
+      "producto.webp"
+    ],
+    "caracteristicas": [
+      "asd"
+    ],
+    "especificaciones": [
+      "sad"
+    ],
+    "garantia": "dsa",
+    "softwareNombre": "asd",
+    "softwareLink": "sad",
+    "colorPickerTipo": "NEO",
+    "rutaOriginal": "G:\\TECH CITY 2.0\\tech city 2026\\producto\\sa\\index.html"
   }
 ]
