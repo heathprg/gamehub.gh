@@ -1651,3 +1651,12 @@ footer ul li a:hover { color: #fff; }
 .btn-descarga svg {
     flex-shrink: 0;
 }
+
+@media screen and (max-width: 1024px) {
+  #buscadorMovil,
+  #buscadorPC,
+  .hm-buscador-fijo input,
+  .hdr-buscador input {
+    font-size: 16px !important;
+  }
+}

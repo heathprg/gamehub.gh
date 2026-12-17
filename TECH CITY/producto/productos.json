@@ -4449,5 +4449,43 @@
     "softwareLink": "sad",
     "colorPickerTipo": "NEO",
     "rutaOriginal": "G:\\TECH CITY 2.0\\tech city 2026\\producto\\sa\\index.html"
+  },
+  {
+    "id": "rapoo-9050s",
+    "carpeta": "rapoo-9050s",
+    "archivo": "index.html",
+    "nombre": "Rapoo 9050S",
+    "precio": "45.00",
+    "marca": "Rapoo",
+    "categoria": "Mouse",
+    "descripcion": "Combo inalámbrico ultradelgado de teclado compacto y mouse silencioso recargable (hasta 2400 DPI) con conexión 2.4 GHz y Bluetooth para varios dispositivos.",
+    "imagenes": [
+      "producto.webp",
+      "producto 2.webp",
+      "producto 3.webp",
+      "producto 4.webp",
+      "producto 5.webp",
+      "producto 6.webp",
+      "producto 7.webp"
+    ],
+    "caracteristicas": [
+      "Conectividad inalámbrica multimodo: 2.4 GHz y Bluetooth",
+      "Cambio rápido entre múltiples dispositivos conectados",
+      "Diseño ultradelgado y compacto con teclas tipo tijera",
+      "Mouse con clics silenciosos y DPI ajustable hasta 2400",
+      "Compatible con Windows y Mac"
+    ],
+    "especificaciones": [
+      "Conexión: 2.4 GHz / Bluetooth",
+      "DPI máximo: 2400 DPI",
+      "Botones del mouse: 6 botones",
+      "Teclado: 87 teclas con accesos multimedia Fn",
+      "Grosor ultradelgado: hasta 5.3 mm en teclado"
+    ],
+    "garantia": "",
+    "softwareNombre": "",
+    "softwareLink": "",
+    "colorPickerTipo": "NEO",
+    "rutaOriginal": "G:\\TECH CITY 2.0\\tech city 2026\\producto\\rapoo-9050s\\index.html"
   }
 ]
