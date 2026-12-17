@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TECH CITY</title>
-    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="header.css"> 
     <link rel="icon" href="favicon.png"> 
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
     <meta property="og:title" content="TECH CITY - Tienda Online de Periféricos y PC Gamer " />
@@ -14,17 +15,126 @@
 </head>
 
 <body>
-    <header>
-        <nav>
-            <div class="logo">
-                <a href="index.html"><img src="cards/logo tech city big.png" alt=""></a>
-            </div>
-            <ul>
-                <li><a href="https://www.instagram.com/techcity.cuba/"><img src="cards/isnta 2.png" alt=""></a></li>
-                <li><a href="https://wa.me/qr/MKHI67WXDVL7F1"><img src="cards/whatsapp.png"></a></li>
-                <li><a href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt"><img src="cards/icono de grupo.png"></a></li>
-            </ul>
+        <!-- HEADER PC -->
+    <div class="hdr-pc">
+      <div class="hdr-in">
+        <a class="hdr-logo" href="index.html"><img src="cards/logo tech city big.png" alt="Tech City"></a>
+        <nav class="hdr-menu" aria-label="Principal">
+          <ul>
+            <li><a href="index.html#nuevos-lanzamientos">Nuevos lanzamientos</a></li>
+            <li class="has-drop">
+              <a href="index.html#seccion-productos" aria-haspopup="true">Categorías</a>
+              <ul class="hdr-drop">
+                <li><a href="index.html#seccion-productos">Todos los productos</a></li>
+                <li><a href="mouse.html">Mouse Gamer</a></li>
+                <li><a href="mando.html">Mando Pro</a></li>
+                <li><a href="auriculares.html">Audífonos Gamers</a></li>
+                <li><a href="teclado.html">Teclado Gamer</a></li>
+                <li><a href="acce.html">Accesorios</a></li>
+                <li><a href="comp.html">Componentes</a></li>
+              </ul>
+            </li>
+            <li><a href="garantia.html">Garantía</a></li>
+            <li><a
+      href="https://wa.me/56135231?text=Hola%2C%20quiero%20comprar%20en%20Tech%20City."
+      target="_blank"
+      rel="noopener noreferrer"
+    >Contacto
+    </a></li>
+          </ul>
         </nav>
+        <div class="hdr-right">
+          <!-- BUSCADOR PC -->
+          <div class="hdr-buscador">
+            <span class="hdr-buscador-icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10.5" cy="10.5" r="7.5"></circle>
+                <line x1="16" y1="16" x2="21" y2="21"></line>
+              </svg>
+            </span>
+            <input type="text" id="buscadorPC" placeholder="Buscar..." aria-label="Buscar producto">
+          </div>
+          <button type="button" class="hdr-btn" data-abrir-comunidad aria-haspopup="dialog">Comunidad</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- HEADER MÓVIL -->
+    <header class="hdr-movil">
+      <nav class="hm-nav">
+        <a class="hm-logo" href="index.html">
+          <img src="cards/logo tech city big.png" alt="Tech City Logo">
+        </a>
+
+        <button type="button" class="hm-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="hmMenu">
+          <span class="hm-bar"></span>
+          <span class="hm-bar"></span>
+          <span class="hm-bar"></span>
+        </button>
+      </nav>
+
+      <!-- BUSCADOR FIJO EN EL HEADER MÓVIL -->
+      <div class="hm-buscador-fijo">
+        <div class="hm-buscador-input-wrapper">
+          <span class="hm-buscador-icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="10.5" cy="10.5" r="7.5"></circle>
+              <line x1="16" y1="16" x2="21" y2="21"></line>
+            </svg>
+          </span>
+          <input type="text" id="buscadorMovil" placeholder="Buscar producto..." aria-label="Buscar producto">
+        </div>
+      </div>
+
+      <!-- Panel desplegable (Menú) -->
+      <div class="hm-menu" id="hmMenu" hidden>
+        <ul class="hm-lista">
+          <li><a href="index.html#nuevos-lanzamientos">Nuevos lanzamientos</a></li>
+
+          <li class="hm-item-drop">
+            <button type="button" class="hm-drop-btn" aria-expanded="false">
+              Categorías 
+              <span class="hm-chevron">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <ul class="hm-sub">
+              <li><a href="index.html#seccion-productos">Todos los productos</a></li>
+              <li><a href="mouse.html">Mouse Gamer</a></li>
+              <li><a href="mando.html">Mando Pro</a></li>
+              <li><a href="auriculares.html">Audífonos Gamers</a></li>
+              <li><a href="teclado.html">Teclado Gamer</a></li>
+              <li><a href="acce.html">Accesorios</a></li>
+              <li><a href="comp.html">Componentes</a></li>
+            </ul>
+          </li>
+
+          <li><a href="garantia.html">Garantía</a></li>
+            <li><a
+      href="https://wa.me/56135231?text=Hola%2C%20quiero%20comprar%20en%20Tech%20City."
+      target="_blank"
+      rel="noopener noreferrer"
+    >Contacto
+    </a></li>
+        </ul>
+
+        <div class="hm-footer">
+          <button type="button" class="hm-btn-comunidad" data-abrir-comunidad>Comunidad</button>
+          <div class="hm-social">
+            <a href="https://www.instagram.com/techcity.cuba/" target="_blank" rel="noopener" aria-label="Instagram">
+              <img src="cards/isnta 2.png" alt="Instagram">
+            </a>
+            <a href="https://wa.me/qr/MKHI67WXDVL7F1" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <img src="cards/whatsapp.png" alt="WhatsApp">
+            </a>
+            <a href="https://chat.whatsapp.com/Cs2niCskC5A2WHtbV6OVJS?mode=wwt" target="_blank" rel="noopener" aria-label="Grupo WhatsApp">
+              <img src="cards/icono de grupo.png" alt="Grupo WhatsApp">
+            </a>
+          </div>
+        </div>
+      </div>
     </header>
 
     <main>
