@@ -379,11 +379,25 @@
 
    <section class="product-container">
       <div class="product-gallery">
-        <div class="galeria-scroll" id="galeriaScroll"><img src="producto.webp" alt="Vista 1" class="main-image active"><img src="producto 2.webp" alt="Vista 2" class="main-image "><img src="producto 3.webp" alt="Vista 3" class="main-image "><img src="producto 4.webp" alt="Vista 4" class="main-image "><img src="producto 5.webp" alt="Vista 5" class="main-image "><img src="producto 6.webp" alt="Vista 6" class="main-image "></div>
-        <div class="thumbnails-scroll">
-          <div class="thumbnails"><img src="producto.webp" alt="Vista 1" class="thumb active"><img src="producto 2.webp" alt="Vista 2" class="thumb "><img src="producto 3.webp" alt="Vista 3" class="thumb "><img src="producto 4.webp" alt="Vista 4" class="thumb "><img src="producto 5.webp" alt="Vista 5" class="thumb "><img src="producto 6.webp" alt="Vista 6" class="thumb "></div>
+      <div class="galeria-scroll" id="galeriaScroll">
+        <img src="producto.webp" alt="Vista 1" class="main-image active">
+        <img src="producto 2.webp" alt="Vista 2" class="main-image">
+        <img src="producto 3.webp" alt="Vista 3" class="main-image">
+        <img src="producto 4.webp" alt="Vista 4" class="main-image">
+        <img src="producto 5.webp" alt="Vista 5" class="main-image">
+        <img src="producto 6.webp" alt="Vista 6" class="main-image">
+      </div>
+      <div class="thumbnails-scroll">
+        <div class="thumbnails">
+        <img src="producto.webp" alt="Vista 1" class="thumb active">
+        <img src="producto 2.webp" alt="Vista 2" class="thumb">
+        <img src="producto 3.webp" alt="Vista 3" class="thumb">
+        <img src="producto 4.webp" alt="Vista 4" class="thumb">
+        <img src="producto 5.webp" alt="Vista 5" class="thumb">
+        <img src="producto 6.webp" alt="Vista 6" class="thumb">
         </div>
       </div>
+    </div>
 
       <div class="product-info">
         <h2 class="product-title">Rcege | Alfombrilla Gamer XL</h2>
@@ -424,12 +438,9 @@
           <button class="tab" data-tab="promociones">Extra</button>
         </div>
 
-        <div class="tab-content" id="caracteristicas"><ul><li>Superficie de tela optimizada: diseñada para precisión y control en sensores ópticos y láser.</li><li>Base de goma antideslizante: asegura estabilidad incluso en sesiones intensas de juego.</li><li>Bordes reforzados: costuras resistentes que previenen el desgaste y deformación.</li><li>Diseño XL: cubre teclado y mouse para máxima comodidad.</li><li>Dimensiones: 31.5 x 15.8 pulgadas</li></ul></div>
-        <div class="tab-content" id="especificaciones" style="display: none;"><ul><li>Marca: Rcege</li><li>Tipo: Alfombrilla XL Gamer</li><li>Material: Tela y goma</li><li>Espesor: 3 mm</li><li>Compatibilidad: Todos los sensores de mouse</li></ul></div>
-        <div class="tab-content" id="promociones" style="display: none;"><ul class="lista-extra">
-        <li id="texto-garantia"> Garantía: 3 meses ✅</li>
-        <li>🎁 Envío gratis (Para entregas a menos de 10km): ✅</li>
-        <li>💳 Pago por transferencia disponible: ❌ </li></ul></div>
+        <div class="tab-content" id="caracteristicas" style="display:block;"><ul><li>Superficie de tela optimizada: diseñada para precisión y control en sensores ópticos y láser.</li><li>Base de goma antideslizante: asegura estabilidad incluso en sesiones intensas de juego.</li><li>Bordes reforzados: costuras resistentes que previenen el desgaste y deformación.</li><li>Diseño XL: cubre teclado y mouse para máxima comodidad.</li><li>Dimensiones: 31.5 x 15.8 pulgadas</li></ul></div>
+        <div class="tab-content" id="especificaciones" style="display:none;"><ul><li>Marca: Rcege</li><li>Tipo: Alfombrilla XL Gamer</li><li>Material: Tela y goma</li><li>Espesor: 3 mm</li><li>Compatibilidad: Todos los sensores de mouse</li></ul></div>
+        <div class="tab-content" id="promociones" style="display: none;"><ul class="lista-extra"><li id="texto-garantia"> Garantía: 3 meses ✅</li><li>🎁 Envío gratis (Para entregas a menos de 10km): ✅</li><li>💳 Pago por transferencia disponible: ❌ </li></ul></div>
       </div>
    </section>
 
@@ -900,11 +911,15 @@
     })();
     </script>
 
-    <script type="module">
-      import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
-
-      const SUPABASE_URL = 'https://gzvtzmvgcnvygbmmgyhx.supabase.co';
+    <script>
+    (function () {
+      const SUPABASE_URL = 'https://tech-city-gw.xupastack.com';
       const SUPABASE_ANON_KEY = 'sb_publishable_J0desPbIol1F0vYDkzFeGQ_iAlVn3sc';
+
+      const HEADERS_BASE = {
+        'apikey': SUPABASE_ANON_KEY,
+        'Authorization': 'Bearer ' + SUPABASE_ANON_KEY
+      };
 
       const AVATAR_OPTIONS = [
         { id: 'avatares-mb', label: 'avatares mb', src: '../../avatares/avatares%20mb.webp' },
@@ -929,8 +944,6 @@
       const PRODUCT_ID = (rawProductId && rawProductId !== 'ID_DEL_PRODUCTO')
         ? rawProductId
         : (slugDesdeRuta || slugDesdeTitulo || 'producto');
-
-      const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
       function getAvatarById(avatarId) {
         return AVATAR_OPTIONS.find((a) => a.id === avatarId) || AVATAR_OPTIONS[0];
@@ -966,69 +979,72 @@
         `).join('');
       }
 
-      export async function cargarReseñas(productId) {
+      async function cargarReseñas(productId) {
         const listaEl = document.getElementById('reviews-list');
         const countEl = document.getElementById('reviews-count');
         const avgStarsEl = document.getElementById('reviews-avg-stars');
         const topStarsEl = document.getElementById('top-reviews-stars');
         const topCountEl = document.getElementById('top-reviews-count');
 
-        const { data, error } = await supabase
-          .from('reviews')
-          .select('id, author_name, avatar_id, rating, comment, created_at')
-          .eq('product_id', productId)
-          .order('created_at', { ascending: false });
+        const url = `${SUPABASE_URL}/rest/v1/reviews?select=id,author_name,avatar_id,rating,comment,created_at&product_id=eq.${encodeURIComponent(productId)}&order=created_at.desc`;
 
-        if (error) {
-          console.error('Error cargando reseñas:', error.message);
+        try {
+          const res = await fetch(url, { headers: HEADERS_BASE });
+          if (!res.ok) {
+            const txt = await res.text();
+            throw new Error(`HTTP ${res.status}: ${txt}`);
+          }
+          const data = await res.json();
+
+          if (!data || data.length === 0) {
+            avgStarsEl.textContent = '☆☆☆☆☆';
+            countEl.textContent = '0 reseñas';
+            if (topStarsEl) topStarsEl.textContent = '☆☆☆☆☆';
+            if (topCountEl) topCountEl.textContent = '0 reseñas';
+            listaEl.innerHTML = '<p class="resenas-vacio">Aún no hay reseñas para este producto. ¡Sé el primero en opinar!</p>';
+            return [];
+          }
+
+          const promedio = data.reduce((acc, r) => acc + Number(r.rating || 0), 0) / data.length;
+          const redondeado = Math.round(promedio);
+          const estrellasTexto = '★'.repeat(redondeado) + '☆'.repeat(5 - redondeado);
+          const resumenTexto = `${promedio.toFixed(1)} (${data.length} ${data.length === 1 ? 'reseña' : 'reseñas'})`;
+          avgStarsEl.textContent = estrellasTexto;
+          countEl.textContent = resumenTexto;
+          if (topStarsEl) topStarsEl.textContent = estrellasTexto;
+          if (topCountEl) topCountEl.textContent = resumenTexto;
+
+          listaEl.innerHTML = data
+            .map((r) => {
+              const estrellas = '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
+              const avatar = getAvatarById(r.avatar_id);
+              return `
+                <article class="resena-item">
+                  <div class="resena-item-top">
+                    <div class="resena-autor-wrap">
+                      <img class="resena-avatar-img" src="${escapeHtml(avatar.src)}" alt="${escapeHtml(avatar.label)}">
+                      <span class="resena-autor">${escapeHtml(r.author_name)}</span>
+                    </div>
+                    <span class="resena-fecha">${escapeHtml(formatearFecha(r.created_at))}</span>
+                  </div>
+                  <div class="resena-estrellas" aria-label="${r.rating} de 5 estrellas">${estrellas}</div>
+                  <p class="resena-comentario">${escapeHtml(r.comment)}</p>
+                </article>
+              `;
+            })
+            .join('');
+
+          return data;
+        } catch (err) {
+          console.error('Error cargando reseñas:', err);
           listaEl.innerHTML = '<p class="resenas-vacio">No se pudieron cargar las reseñas en este momento.</p>';
           countEl.textContent = 'Sin datos';
           if (topCountEl) topCountEl.textContent = 'Sin datos';
           return [];
         }
-
-        if (!data || data.length === 0) {
-          avgStarsEl.textContent = '☆☆☆☆☆';
-          countEl.textContent = '0 reseñas';
-          if (topStarsEl) topStarsEl.textContent = '☆☆☆☆☆';
-          if (topCountEl) topCountEl.textContent = '0 reseñas';
-          listaEl.innerHTML = '<p class="resenas-vacio">Aún no hay reseñas para este producto. ¡Sé el primero en opinar!</p>';
-          return [];
-        }
-
-        const promedio = data.reduce((acc, r) => acc + Number(r.rating || 0), 0) / data.length;
-        const redondeado = Math.round(promedio);
-        const estrellasTexto = '★'.repeat(redondeado) + '☆'.repeat(5 - redondeado);
-        const resumenTexto = `${promedio.toFixed(1)} (${data.length} ${data.length === 1 ? 'reseña' : 'reseñas'})`;
-        avgStarsEl.textContent = estrellasTexto;
-        countEl.textContent = resumenTexto;
-        if (topStarsEl) topStarsEl.textContent = estrellasTexto;
-        if (topCountEl) topCountEl.textContent = resumenTexto;
-
-        listaEl.innerHTML = data
-          .map((r) => {
-            const estrellas = '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
-            const avatar = getAvatarById(r.avatar_id);
-            return `
-              <article class="resena-item">
-                <div class="resena-item-top">
-                  <div class="resena-autor-wrap">
-                    <img class="resena-avatar-img" src="${escapeHtml(avatar.src)}" alt="${escapeHtml(avatar.label)}">
-                    <span class="resena-autor">${escapeHtml(r.author_name)}</span>
-                  </div>
-                  <span class="resena-fecha">${escapeHtml(formatearFecha(r.created_at))}</span>
-                </div>
-                <div class="resena-estrellas" aria-label="${r.rating} de 5 estrellas">${estrellas}</div>
-                <p class="resena-comentario">${escapeHtml(r.comment)}</p>
-              </article>
-            `;
-          })
-          .join('');
-
-        return data;
       }
 
-      export async function enviarReseña({ productId, authorName, avatarId, rating, comment }) {
+      async function enviarReseña({ productId, authorName, avatarId, rating, comment }) {
         const cleanName = authorName.trim();
         const cleanComment = comment.trim();
         const numericRating = Number(rating);
@@ -1038,19 +1054,25 @@
           throw new Error('Completa todos los campos con una calificación válida del 1 al 5.');
         }
 
-        const { error } = await supabase.from('reviews').insert([
-          {
-            product_id: productId,
-            author_name: cleanName,
-            avatar_id: cleanAvatar,
-            rating: numericRating,
-            comment: cleanComment,
-            approved: false
-          }
-        ]);
+        const url = `${SUPABASE_URL}/rest/v1/reviews`;
+        const headers = {
+          ...HEADERS_BASE,
+          'Content-Type': 'application/json'
+        };
 
-        if (error) {
-          throw new Error(error.message);
+        const body = JSON.stringify([{
+          product_id: productId,
+          author_name: cleanName,
+          avatar_id: cleanAvatar,
+          rating: numericRating,
+          comment: cleanComment,
+          approved: false
+        }]);
+
+        const res = await fetch(url, { method: 'POST', headers, body });
+        if (!res.ok) {
+          const txt = await res.text();
+          throw new Error(`HTTP ${res.status}: ${txt}`);
         }
       }
 
@@ -1093,6 +1115,7 @@
       }
 
       cargarReseñas(PRODUCT_ID);
+    })();
     </script>
 
 
