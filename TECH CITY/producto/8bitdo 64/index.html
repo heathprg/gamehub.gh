@@ -1030,10 +1030,11 @@
           throw new Error('Completa todos los campos con una calificación válida del 1 al 5.');
         }
 
+        const url = `${SUPABASE_URL}/rest/v1/reviews`;
         const headers = {
-  ...HEADERS_BASE,
-  'Content-Type': 'application/json'
-};
+          ...HEADERS_BASE,
+          'Content-Type': 'application/json'
+        };
 
         const body = JSON.stringify([{
           product_id: productId,
