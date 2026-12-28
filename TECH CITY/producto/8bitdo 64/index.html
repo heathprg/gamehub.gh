@@ -906,11 +906,15 @@
     })();
     </script>
 
-    <script type="module">
-      import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.0/+esm';;
-
+    <script>
+    (function () {
       const SUPABASE_URL = 'https://tech-city-gw.xupastack.com';
       const SUPABASE_ANON_KEY = 'sb_publishable_J0desPbIol1F0vYDkzFeGQ_iAlVn3sc';
+
+      const HEADERS_BASE = {
+        'apikey': SUPABASE_ANON_KEY,
+        'Authorization': 'Bearer ' + SUPABASE_ANON_KEY
+      };
 
       const AVATAR_OPTIONS = [
         { id: 'avatares-mb', label: 'avatares mb', src: '../../avatares/avatares%20mb.webp' },
@@ -923,20 +927,12 @@
       const seccionResenas = document.getElementById('seccion-resenas');
       const rawProductId = seccionResenas?.dataset.productId?.trim();
       const slugDesdeRuta = decodeURIComponent(window.location.pathname.split('/').filter(Boolean).slice(-2, -1)[0] || '')
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, '-')
-        .replace(/^-|-$/g, '');
+        .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       const slugDesdeTitulo = document.title
-        .replace(/\s*-\s*TECH CITY.*/i, '')
-        .trim()
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, '-')
-        .replace(/^-|-$/g, '');
+        .replace(/\s*-\s*TECH CITY.*/i, '').trim().toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       const PRODUCT_ID = (rawProductId && rawProductId !== 'ID_DEL_PRODUCTO')
-        ? rawProductId
-        : (slugDesdeRuta || slugDesdeTitulo || 'producto');
-
-      const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+        ? rawProductId : (slugDesdeRuta || slugDesdeTitulo || 'producto');
 
       function getAvatarById(avatarId) {
         return AVATAR_OPTIONS.find((a) => a.id === avatarId) || AVATAR_OPTIONS[0];
@@ -944,26 +940,18 @@
 
       function escapeHtml(str) {
         return String(str)
-          .replaceAll('&', '&amp;')
-          .replaceAll('<', '&lt;')
-          .replaceAll('>', '&gt;')
-          .replaceAll('"', '&quot;')
-          .replaceAll("'", '&#039;');
+          .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+          .replaceAll('"', '&quot;').replaceAll("'", '&#039;');
       }
 
       function formatearFecha(iso) {
         if (!iso) return '';
-        return new Date(iso).toLocaleDateString('es-ES', {
-          year: 'numeric',
-          month: 'short',
-          day: 'numeric'
-        });
+        return new Date(iso).toLocaleDateString('es-ES', { year: 'numeric', month: 'short', day: 'numeric' });
       }
 
       function renderSelectorAvatares() {
         const contenedor = document.getElementById('avatar-selector');
         if (!contenedor || contenedor.children.length > 0) return;
-
         contenedor.innerHTML = AVATAR_OPTIONS.map((av, idx) => `
           <label class="avatar-opcion" title="${escapeHtml(av.label)}">
             <input type="radio" name="avatar_choice" value="${escapeHtml(av.id)}" ${idx === 0 ? 'checked' : ''}>
@@ -972,47 +960,42 @@
         `).join('');
       }
 
-      export async function cargarReseñas(productId) {
+      async function cargarReseñas(productId) {
         const listaEl = document.getElementById('reviews-list');
         const countEl = document.getElementById('reviews-count');
         const avgStarsEl = document.getElementById('reviews-avg-stars');
         const topStarsEl = document.getElementById('top-reviews-stars');
         const topCountEl = document.getElementById('top-reviews-count');
 
-        const { data, error } = await supabase
-          .from('reviews')
-          .select('id, author_name, avatar_id, rating, comment, created_at')
-          .eq('product_id', productId)
-          .order('created_at', { ascending: false });
+        const url = `${SUPABASE_URL}/rest/v1/reviews?select=id,author_name,avatar_id,rating,comment,created_at&product_id=eq.${encodeURIComponent(productId)}&order=created_at.desc`;
 
-        if (error) {
-          console.error('Error cargando reseñas:', error.message);
-          listaEl.innerHTML = '<p class="resenas-vacio">No se pudieron cargar las reseñas en este momento.</p>';
-          countEl.textContent = 'Sin datos';
-          if (topCountEl) topCountEl.textContent = 'Sin datos';
-          return [];
-        }
+        try {
+          const res = await fetch(url, { headers: HEADERS_BASE });
+          if (!res.ok) {
+            const txt = await res.text();
+            throw new Error(`HTTP ${res.status}: ${txt}`);
+          }
+          const data = await res.json();
 
-        if (!data || data.length === 0) {
-          avgStarsEl.textContent = '☆☆☆☆☆';
-          countEl.textContent = '0 reseñas';
-          if (topStarsEl) topStarsEl.textContent = '☆☆☆☆☆';
-          if (topCountEl) topCountEl.textContent = '0 reseñas';
-          listaEl.innerHTML = '<p class="resenas-vacio">Aún no hay reseñas para este producto. ¡Sé el primero en opinar!</p>';
-          return [];
-        }
+          if (!data || data.length === 0) {
+            avgStarsEl.textContent = '☆☆☆☆☆';
+            countEl.textContent = '0 reseñas';
+            if (topStarsEl) topStarsEl.textContent = '☆☆☆☆☆';
+            if (topCountEl) topCountEl.textContent = '0 reseñas';
+            listaEl.innerHTML = '<p class="resenas-vacio">Aún no hay reseñas para este producto. ¡Sé el primero en opinar!</p>';
+            return;
+          }
 
-        const promedio = data.reduce((acc, r) => acc + Number(r.rating || 0), 0) / data.length;
-        const redondeado = Math.round(promedio);
-        const estrellasTexto = '★'.repeat(redondeado) + '☆'.repeat(5 - redondeado);
-        const resumenTexto = `${promedio.toFixed(1)} (${data.length} ${data.length === 1 ? 'reseña' : 'reseñas'})`;
-        avgStarsEl.textContent = estrellasTexto;
-        countEl.textContent = resumenTexto;
-        if (topStarsEl) topStarsEl.textContent = estrellasTexto;
-        if (topCountEl) topCountEl.textContent = resumenTexto;
+          const promedio = data.reduce((acc, r) => acc + Number(r.rating || 0), 0) / data.length;
+          const redondeado = Math.round(promedio);
+          const estrellasTexto = '★'.repeat(redondeado) + '☆'.repeat(5 - redondeado);
+          const resumenTexto = `${promedio.toFixed(1)} (${data.length} ${data.length === 1 ? 'reseña' : 'reseñas'})`;
+          avgStarsEl.textContent = estrellasTexto;
+          countEl.textContent = resumenTexto;
+          if (topStarsEl) topStarsEl.textContent = estrellasTexto;
+          if (topCountEl) topCountEl.textContent = resumenTexto;
 
-        listaEl.innerHTML = data
-          .map((r) => {
+          listaEl.innerHTML = data.map((r) => {
             const estrellas = '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
             const avatar = getAvatarById(r.avatar_id);
             return `
@@ -1028,13 +1011,16 @@
                 <p class="resena-comentario">${escapeHtml(r.comment)}</p>
               </article>
             `;
-          })
-          .join('');
-
-        return data;
+          }).join('');
+        } catch (err) {
+          console.error('Error cargando reseñas:', err);
+          listaEl.innerHTML = '<p class="resenas-vacio">No se pudieron cargar las reseñas en este momento.</p>';
+          countEl.textContent = 'Sin datos';
+          if (topCountEl) topCountEl.textContent = 'Sin datos';
+        }
       }
 
-      export async function enviarReseña({ productId, authorName, avatarId, rating, comment }) {
+      async function enviarReseña({ productId, authorName, avatarId, rating, comment }) {
         const cleanName = authorName.trim();
         const cleanComment = comment.trim();
         const numericRating = Number(rating);
@@ -1044,19 +1030,26 @@
           throw new Error('Completa todos los campos con una calificación válida del 1 al 5.');
         }
 
-        const { error } = await supabase.from('reviews').insert([
-          {
-            product_id: productId,
-            author_name: cleanName,
-            avatar_id: cleanAvatar,
-            rating: numericRating,
-            comment: cleanComment,
-            approved: false
-          }
-        ]);
+        const url = `${SUPABASE_URL}/rest/v1/reviews`;
+        const headers = {
+          ...HEADERS_BASE,
+          'Content-Type': 'application/json',
+          'Prefer': 'return=minimal'
+        };
 
-        if (error) {
-          throw new Error(error.message);
+        const body = JSON.stringify([{
+          product_id: productId,
+          author_name: cleanName,
+          avatar_id: cleanAvatar,
+          rating: numericRating,
+          comment: cleanComment,
+          approved: false
+        }]);
+
+        const res = await fetch(url, { method: 'POST', headers, body });
+        if (!res.ok) {
+          const txt = await res.text();
+          throw new Error(`HTTP ${res.status}: ${txt}`);
         }
       }
 
@@ -1099,7 +1092,7 @@
       }
 
       cargarReseñas(PRODUCT_ID);
+    })();
     </script>
-
 
 </body></html>
